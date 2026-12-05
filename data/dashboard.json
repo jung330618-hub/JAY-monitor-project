@@ -1,26 +1,18 @@
 {
   "todayStats": {
-    "total": 4,
-    "positive": 2,
+    "total": 7,
+    "positive": 7,
     "negative": 0,
-    "neutral": 2
+    "neutral": 0
   },
   "allTimeStats": {
-    "total": 3231,
-    "positive": 1179,
+    "total": 3261,
+    "positive": 1198,
     "negative": 123,
-    "neutral": 1929,
+    "neutral": 1940,
     "avg_score": 0.64
   },
   "trend": [
-    {
-      "date": "2026-11-20",
-      "total": 107,
-      "positive": 9,
-      "negative": 2,
-      "neutral": 26,
-      "avg_score": 0.57
-    },
     {
       "date": "2026-11-21",
       "total": 23,
@@ -64,10 +56,10 @@
     {
       "date": "2026-11-26",
       "total": 95,
-      "positive": 32,
+      "positive": 44,
       "negative": 5,
-      "neutral": 18,
-      "avg_score": 0.69
+      "neutral": 29,
+      "avg_score": 0.7
     },
     {
       "date": "2026-11-27",
@@ -124,9 +116,115 @@
       "negative": 0,
       "neutral": 2,
       "avg_score": 0.69
+    },
+    {
+      "date": "2026-12-05",
+      "total": 7,
+      "positive": 7,
+      "negative": 0,
+      "neutral": 0,
+      "avg_score": 0.83
     }
   ],
   "recentArticles": [
+    {
+      "id": 3645,
+      "title": "周杰倫-太陽之子",
+      "link": "https://www.youtube.com/playlist?list=PLsg9gOJRoTdKD-HokvY7wUcVL51iY_3WX",
+      "source": "Tavily (www.youtube.com)",
+      "snippet": "周杰倫-太陽之子 ; 太陽之子 · 2.9M views ; 西西里 · 3.5M views ; 那天下雨了 · 10M views ; 湘女多情 · 2.7M views ; 誰稀罕 · 3.4M views",
+      "published_at": "2026-12-05T08:18:36.817Z",
+      "collected_at": "2026-12-05 08:18:54",
+      "sentiment": "正面",
+      "sentiment_score": 0.8,
+      "summary": "YouTube平台上整理了周杰倫經典歌曲的觀看次數與熱門作品資訊。",
+      "category": "其他",
+      "analyzed": 1
+    },
+    {
+      "id": 3646,
+      "title": "周杰伦唱片 - Top 1000件周杰伦唱片 - 2026年12月更新 - 淘宝Taobao｜天猫Tmall",
+      "link": "https://www.taobao.com/list/product/wap/%E5%91%A8%E6%9D%B0%E4%BC%A6%E5%94%B1%E7%89%87.htm",
+      "source": "Tavily (www.taobao.com)",
+      "snippet": "品质保障 ￥ 168 4.9 收藏宝贝 官方正版 JAY周杰伦新专辑 太阳之子 黑胶唱片LP/CD碟+歌词本周边 正版专辑计入销量 ￥ 238 4.9 收藏宝贝 官方正版 JAY周杰伦专辑 八度空间 半岛铁盒 环球版 CD唱片歌词本 正版专辑计入销量 ￥ 100 4.9 收藏宝贝 正版 JAY周杰伦专辑无与伦比演唱会精选歌曲车载唱片CD+七里香MV 特选29首经典歌曲 ￥ 68 4.9 收藏宝贝 JAY周杰伦专辑 太阳之子 台版正版全套车载唱片CD歌词本生日礼物 ￥ 73 4.8 收藏宝贝 原装台版进口碟 周杰伦七里香专辑 JAY CD+DVD 歌词本 环球唱片 ￥ 200 4.9 收藏宝贝 官方正版Jay周杰伦第十五专辑 最伟大的作品 平装版CD唱片+歌词本 正版杰威尔防伪标 ￥ 80 4.9 收藏宝贝 官方正版 JAY周杰伦第四张专辑 叶惠美 CD唱片+写真歌词本 环球版 正版杰威尔防伪标 ￥ 100 4.9 收藏宝贝 周杰伦周边jay黑胶唱片蓝牙音响嘉年华演唱会生日圣诞礼物定制 黑胶唱片音响 ￥ 128 4.9 收藏宝贝 正版唱片 JAY周杰伦专辑 最伟大的作品 [...] 超级立减活动价 ￥ 248 5.0 收藏宝贝 官方正版 Jay周杰伦实体专辑 范特西 简单爱 CD唱片碟+歌词本周边 正版专辑计入销量 ￥ 100 4.9 收藏宝贝 官方正版Jay周杰伦专辑全套实体唱片周边生日礼物车载CD碟 范特西 官方正版 周杰伦专辑全套 ￥ 82 4.9 收藏宝贝 官方正版 JAY周杰伦第六张专辑 十一月的萧邦 夜曲 CD唱片+歌词本 9人说“声音音质不错” ￥ 100 4.9 收藏宝贝 正版唱片 JAY周杰伦专辑 第三张唱片 八度空间 CD+VCD 湖南金蜂版 ￥ 70 4.9 收藏宝贝 官方正版 JAY周杰伦专辑 太阳之子 黑胶唱片 赠预购卡+透光海报 珍藏级双黑胶制式原声音质 ￥ 498 4.9 收藏宝贝 官方正版 JAY 周杰伦 2026新专辑《太阳之子》CD 实体唱片周边 官方正版授权计销量 ￥ 218 4.9 收藏宝贝 官方正版JAY周杰伦黑胶唱片专辑太阳之子歌曲合集礼物周边车载CD 正版专辑计入销量 ￥ 100 4.9 收藏宝贝 台版 JAY周杰伦实体专辑正版全套CD汽车载歌曲黑胶唱片周边范特西 台版珍藏 品质保障 ￥ 168 4.9 收藏宝贝 [...] JAY周杰伦专辑 最伟大的作品 车载碟片CD+歌词本 平装版 4人说“音质非常好” ￥ 85 4.9 正在加载,请稍候...",
+      "published_at": "Mon, 30 Nov 2026 21:00:00 GMT",
+      "collected_at": "2026-12-05 08:18:54",
+      "sentiment": "正面",
+      "sentiment_score": 0.8,
+      "summary": "電商平台熱銷周杰倫歷年專輯與新專輯實體唱片、黑膠及周邊商品。",
+      "category": "其他",
+      "analyzed": 1
+    },
+    {
+      "id": 3647,
+      "title": "周杰倫結婚11年仍超寵妻！昆凌同框2國際巨星 他「1舉動」低調放閃",
+      "link": "https://tw.news.yahoo.com/%E5%91%A8%E6%9D%B0%E5%80%AB%E7%B5%90%E5%A9%9A11%E5%B9%B4%E4%BB%8D%E8%B6%85%E5%AF%B5%E5%A6%BB-%E6%98%86%E5%87%8C%E5%90%8C%E6%A1%862%E5%9C%8B%E9%9A%9B%E5%B7%A8%E6%98%9F-%E4%BB%96-1%E8%88%89%E5%8B%95-%E4%BD%8E%E8%AA%BF%E6%94%BE%E9%96%83-110600270.html",
+      "source": "Tavily (tw.news.yahoo.com)",
+      "snippet": "值得一提的是，周杰倫雖然沒有陪著昆凌一起參加時尚活動，卻始終關注老婆的動態。當昆凌分享與凱莉米洛的合照後，他隨即轉發到自己的IG限時動態，沒有刻意寫下甜言蜜語，卻用實際行動替老婆留下紀錄。夫妻倆結婚多年，仍不時透過社群展現好感情，這回一個簡單的轉發動作，也被粉絲視為甜蜜放閃。\n\n周杰倫與昆凌近期都在澳洲，夫妻倆透過社群低調放閃。圖／翻攝hannah_quinlivan、jaychou IG\n\n## 出道26週年迎喜事！周杰倫澳洲開唱倒數\n\n事實上，周杰倫此次前往澳洲，也與即將登場的演唱會有關。他預計11月21日在雪梨舉辦「嘉年華2」演唱會，近期已提前抵達當地準備演出，工作之餘還與化妝師杜哥等好友一起逛街、喝咖啡，享受難得的悠閒時光。\n\n此外，熱愛網球的他日前參加國際網球總會ITF賽事，與台灣選手王宇佐、詹佳蓉搭檔，分別拿下男子雙打及混合雙打亞軍，沒想到賽前唯一帶去的球拍竟突然斷線，讓他只能臨時借球拍上場，意外插曲也成為另一個話題。\n\n周杰倫與昆凌近期都在澳洲，夫妻倆透過社群低調放閃。圖／翻攝hannah_quinlivan、jaychou IG [...] # 周杰倫結婚11年仍超寵妻！昆凌同框2國際巨星 他「1舉動」低調放閃\n\n周杰倫與昆凌近期都在澳洲，周杰倫還轉發老婆與凱莉米洛的合照，低調放閃。圖／翻攝自hannah_quinlivan、jaychou IG\n\n華語天王周杰倫與昆凌結婚11年，夫妻倆依舊甜蜜，近日兩人雙雙現身澳洲，雖然各自有工作行程，卻不忘透過社群互相支持。昆凌受邀參加精品時尚活動，驚喜與澳洲流行天后凱莉米洛（Kylie Minogue）合照，沒想到周杰倫看到老婆的美照後，也忍不住在IG限時動態轉發，低調卻甜蜜的舉動，讓粉絲再度見識到天王寵妻的一面。\n\n## 昆凌同框2國際巨星！周杰倫隔空放閃\n\n昆凌這趟澳洲行可說是星光熠熠，她現身雪梨出席香奈兒2026／27度假系列時裝秀，以黑色針織裙裝搭配高馬尾造型亮相，展現優雅氣質。除了與凱莉米洛留下難得合影，她先前也在活動中巧遇曾主演電影《芭比》的好萊塢女星瑪格羅比（Margot Robbie），更與台灣歌手周興哲一起自拍，3人夢幻同框掀起討論。昆凌接連與國際巨星合照，讓不少網友驚呼連連，大讚「大嫂好漂亮」、「昆凌氣質真的太好」！ [...] 更多鏡報報導周杰倫出賽前突發意外！「唯一球拍突斷線」急借拍　親揭錯失冠軍原因獨家／「南台灣小姑娘」爆霸凌傳聞！團員排擠內幕曝光　蕭玉芬揭合體無望真相獨家／44歲甜心女神慘遭劈腿！男友「開她的車載小三」　蕭玉芬1舉動怒斬戀情金城武爆隱居北海道務農！陳昇吐「人在台灣三芝」　聽秘婚傳言：長太帥不容易吧\n\n## 其他人也在看\n\n王耀慶斬斷25年青梅竹馬情！吳尊16歲初戀秘婚9年護愛妻　黃渤苦追高中舞伴13年才娶回家\n\n### 王耀慶斬斷25年青梅竹馬情！吳尊16歲初戀秘婚9年護愛妻　黃渤苦追高中舞伴13年才娶回家\n\n52歲男神王耀慶近日驚傳與國、高中同班的青梅竹馬妻子郭晏青結束逾25年婚姻，昔日從校服走到婚紗的深情佳話畫下句點，令外界不勝唏噓。\n\n楊祐寧老婆Melinda遭爆狂抄歐美名媛！穿搭、夫妻照都撞款　網質疑就遭封鎖狠酸：根本另一個人活\n\n### 楊祐寧老婆Melinda遭爆狂抄歐美名媛！穿搭、夫妻照都撞款　網質疑就遭封鎖狠酸：根本另一個人活",
+      "published_at": "Fri, 06 Nov 2026 11:06:00 GMT",
+      "collected_at": "2026-12-05 08:18:54",
+      "sentiment": "正面",
+      "sentiment_score": 0.9,
+      "summary": "周杰倫在澳洲備戰演唱會之餘，不僅透過IG轉發老婆昆凌的美照低調放閃，展現結婚11年的好感情，還參與網球賽事拿下雙打亞軍。",
+      "category": "生活",
+      "analyzed": 1
+    },
+    {
+      "id": 3648,
+      "title": "Stream BaiQiang He | Listen to 周杰倫精選85首 playlist online for free on SoundCloud",
+      "link": "https://m.soundcloud.com/baiqiang-he/sets/85a1",
+      "source": "Tavily (m.soundcloud.com)",
+      "snippet": "- 周杰伦 Jay Chou - 东风破 Dong Feng Po(Cover)Oscar Francois16652:0511y周杰伦 Jay Chou - 东风破 Dong Feng Po(Cover)\n- Jay Chou - 以父之名 coverdreamy1292851:063yJay Chou - 以父之名 cover\n- 她的睫毛 (Jay Chou cover)eujune5053:4810y她的睫毛 (Jay Chou cover)\n- 周杰倫 Jay Chou 愛情廢柴 Failure at loveChristian Choi4704:384y周杰倫 Jay Chou 愛情廢柴 Failure at love\n- Jay Chou 周杰倫【止戰之殤 Wounds Of War】(Drums)Bibliotheca814:376yJay Chou 周杰倫【止戰之殤 Wounds Of War】(Drums)\n- Fa Ru Xue (髮 如 雪) Jay ChouCốm Hương50391:4811yFa Ru Xue (髮 如 雪) Jay Chou [...] - Jay Chou 周杰伦- Xing Qing 星晴 (cover by ivan)ivan huang18.7K4:1513yJay Chou 周杰伦- Xing Qing 星晴 (cover by ivan)\n- Jay Chou - Sicily (Dugong Jr Remix)Dugong Jr7853:161moJay Chou - Sicily (Dugong Jr Remix)\n- jay chou-黑色幽默Purple Hui2114:3512yjay chou-黑色幽默\n- keainürenmetic6183:247ykeainüren\n- 周杰倫 - 反方向的鐘 (Vacance.ZEN mix version) (Jay Chou cover)Vacance.ZEN48772:1914y周杰倫 - 反方向的鐘 (Vacance.ZEN mix version) (Jay Chou cover)\n- simple love (簡單愛) - jay chouvy45972:411ysimple love (簡單愛) - jay chou [...] - Jay Chou - 开不了口 (Piano Cover)Khoo Teng Hoong20434:1714yJay Chou - 开不了口 (Piano Cover)\n- Absurd TRAX - HKCR - 10/9/2019Absurd TRAX7411:01:157yAbsurd TRAX - HKCR - 10/9/2019\n- (Jay Chou cover) 半岛铁盒 Peninsula Ironbox學融12742:215y(Jay Chou cover) 半岛铁盒 Peninsula Ironbox\n- (cover) Trở về quá khứ |回到過去| 🌸 Châu Kiệt Luân |周杰倫 Jay Chou|hgj4283771:026y(cover) Trở về quá khứ |回到過去| 🌸 Châu Kiệt Luân |周杰倫 Jay Chou|",
+      "published_at": "2026-12-05T08:18:44.296Z",
+      "collected_at": "2026-12-05 08:18:54",
+      "sentiment": "正面",
+      "sentiment_score": 0.7,
+      "summary": "SoundCloud平台上有許多周杰倫經典歌曲的精選播放清單與翻唱作品，展現其音樂的廣泛影響力。",
+      "category": "其他",
+      "analyzed": 1
+    },
+    {
+      "id": 3649,
+      "title": "Jay Chou shocks fans with $58k dinner in Sydney | The Straits Times",
+      "link": "https://www.straitstimes.com/life/entertainment/jay-chou-shocks-netizens-after-reportedly-spending-over-58k-on-dinner",
+      "source": "Tavily (www.straitstimes.com)",
+      "snippet": "AI generated\n\nTaiwanese singer-songwriter Jay Chou has left netizens stunned after reportedly splashing out a fortune on a lavish dinner.\n\nIn a recent Instagram story, the 47-year-old gave fans a glimpse of his meal, which featured an elaborate sashimi spread and four bottles of premium red wine.\n\nThe wine collection alone was said to be worth between NT$1.5 million (S$58,000) and NT$2 million, according to Chinese-language newspaper Sin Chew Daily. [...] According to reports, Chou recently purchased two new works of art by Austrian artist Egon Schiele, but the prices have not been disclosed.\n\nOne of the paintings, Frauenbildnis Mit Blauem Und Grunem Halstuch (Portrait Of A Woman With Blue And Green Scarf), was last sold for US$1.92 million (S$2.46 million) earlier in 2026. It remains unknown how much Chou paid for it.\n\nIn May, Chou forked out US$20 million on a 1924 oil painting, The Morning Session, by French artist Henri Matisse. [...] - Jay Chou reportedly spent between NT$1.5 million and NT$2 million on wine for a Sydney dinner, including a Domaine de la Romanee-Conti bottle worth over NT$1 million.\n- He also shared a visit to the Art Gallery of New South Wales, where he admired a 1956 Picasso painting.\n- Netizens discussed his lavish taste, while reports said he bought two Egon Schiele works and a US$20 million Matisse painting through Sotheby’s.\n\nAI generated",
+      "published_at": "Wed, 11 Nov 2026 02:50:00 GMT",
+      "collected_at": "2026-12-05 08:18:54",
+      "sentiment": "正面",
+      "sentiment_score": 0.7,
+      "summary": "周杰倫近日在澳洲雪梨享用價值不菲的高檔晚餐與名酒，並被報導砸重金收藏多幅知名藝術品，引發網友熱烈討論其奢華品味。",
+      "category": "生活",
+      "analyzed": 1
+    },
+    {
+      "id": 3650,
+      "title": "广州嘉年华2026周杰伦世界巡回演唱会_百度百科",
+      "link": "https://baike.baidu.com/item/%E5%B9%BF%E5%B7%9E%E5%98%89%E5%B9%B4%E5%8D%8E2026%E5%91%A8%E6%9D%B0%E4%BC%A6%E4%B8%96%E7%95%8C%E5%B7%A1%E5%9B%9E%E6%BC%94%E5%94%B1%E4%BC%9A/68613851",
+      "source": "Tavily (baike.baidu.com)",
+      "snippet": "订阅更新\n\n订阅更新\n\n0有用+1\n\n“广州嘉年华2026\n\n周杰伦世界巡回演唱会”是计划于2026年在广州举办的周杰伦“嘉年华”世界巡回演唱会，主办方为广州宝辉文化发展有限公司\\[1-3]。该演唱会经文化和旅游部审批通过，演出名称为“时光机广州嘉年华2026周杰伦世界巡回演唱会”，拟于2026年12月4日至6日在广州天河体育中心举办三场，系周杰伦时隔10年重返广州开唱\\[7-8]\\。\n\n中文名\n\n时光机广州嘉年华2026周杰伦世界巡回演唱会\n\n活动类型\n\n演唱会\n\n演出地点\n\n广州天河体育中心\n\n演出时间\n\n2026年12月4日至6日\n\n## 演出筹划\n\n播报\n\n编辑\n\n2026年4月7日，演唱会具体信息未正式公布，主办方\n\n广州宝辉文化发展有限公司首次发布严正声明，澄清网络、社交媒体及各类非官方渠道传播的演出合作、时间地点、票价、预售链接等均为不实信息，并提醒歌迷提高警惕。\\[1-2]\\[4-5] [...] 2026年7月13日，广州宝辉文化发展有限公司获得“时光机广州嘉年华2026周杰伦世界巡回演唱会”的演出活动行政许可（编号440100522026001073），演出地址为广州天河体育中心体育场，计划演出时间为2026年12月4日至6日；2026年7月14日完成该项目行政许可变更（编号440100522026001088），演出地址与时间不变。\n\n\\\n\n## 组织机构\n\n播报\n\n编辑\n\n## 演出行程\n\n播报\n\n编辑\n\n2026年7月14日，文化和旅游部官网显示该演唱会审批通过，演出名称为“时光机广州嘉年华2026周杰伦世界巡回演唱会”，举办地点为广州天河体育中心体育场\n\n\\[7-9]。\n\n## 演出影响\n\n播报\n\n编辑\n\n“广州下半年超20场演唱会官宣”相关报道列出该演出，并强调“时隔10年， 广州嘉年华2026周杰伦世界巡回演唱会图片广州嘉年华2026周杰伦世界巡回演唱会图片广州嘉年华2026周杰伦世界巡回演唱会图片\n\n周杰伦重返广州开唱”“三场连开”\\[13-14]。\n\n广州嘉年华2026周杰伦世界巡回演唱会图册",
+      "published_at": "Mon, 13 Jul 2026 00:00:00 GMT",
+      "collected_at": "2026-12-05 08:18:54",
+      "sentiment": "正面",
+      "sentiment_score": 0.9,
+      "summary": "周杰倫「嘉年華」世界巡回演唱會正式獲批，計畫於2026年12月在廣州天河體育中心連開三場，為時隔10年重返廣州開唱。",
+      "category": "演唱會",
+      "analyzed": 1
+    },
+    {
+      "id": 3651,
+      "title": "周杰倫台灣粉絲後援會 on Instagram: \"🎉 杰迷們！周杰倫《嘉年華 II》福州站官宣啦！ 💜🔥 2027 年又有新的城市可以跟著杰倫一起唱歌啦！😍 這次福州站的專屬主題叫做 「幸福」 ❤️ 延續《嘉年華 II》「一城一名」的概念，每一站都有…\"",
+      "link": "https://www.instagram.com/p/DfoWxUUmYzk",
+      "source": "Tavily (www.instagram.com)",
+      "snippet": "# 周杰倫台灣粉絲後援會 on Instagram: \"🎉 杰迷們！周杰倫《嘉年華 II》福州站官宣啦！ 💜🔥 2027 年又有新的城市可以跟著杰倫一起唱歌啦！😍 這次福州站的專屬主題叫做 「幸福」 ❤️ 延續《嘉年華 II》「一城一名」的概念，每一站都有…\"\n\n🎉 杰迷們！周杰倫《嘉年華 II》福州站官宣啦！ 💜🔥\n\n2027 年又有新的城市可以跟著杰倫一起唱歌啦！😍\n\n這次福州站的專屬主題叫做 「幸福」 ❤️\n\n延續《嘉年華 II》「一城一名」的概念，每一站都有屬於自己的名字與回憶！\n\n而這次，杰倫要把「幸福」帶到福州啦！🥹\n\n🎤 周杰倫《嘉年華 II》世界巡迴演唱會\n📍 福州站｜幸福福州嘉年華\n📅 2027/3/26（五）、3/27（六）、3/28（日）\n🏟️ 福州海峽奧林匹克體育中心體育場\n\n每次看到新的城市官宣，身為杰迷真的都會跟著興奮起來！💕\n\n最期待的就是演唱會現場，大家一起揮著螢光棒、跟著杰倫大合唱的那種感動！\n\n不管在哪個城市，只要杰倫的音樂響起，我們杰迷就像又聚在一起了！💜\n\n📣 福州的杰迷們，準備好了嗎？\n台灣有沒有杰迷也打算衝福州站的？🙋‍♀️ [...] 留言讓我們知道，一起期待這場屬於杰迷的幸福嘉年華！🎶\n\n#周杰倫 #JayChou #嘉年華II #周杰倫演唱會 #周杰倫台灣粉絲後援會 \n@jaychou\n\n[Image: Photo by 周杰倫台灣粉絲後援會 on November 11, 2026.]\n\n[Image: Photo by 周杰倫台灣粉絲後援會 on November 11, 2026. May be an image of poster, costume and text.]\n\n[Image: Photo by 周杰倫台灣粉絲後援會 on November 11, 2026. May be an image of poster, magazine, concert and text.]\n\n[Image: Photo by 周杰倫台灣粉絲後援會 on November 11, 2026. May be an image of poster and text.] [...] - Author: @jaychou_taiwan.club (周杰倫台灣粉絲後援會) (verified)\n- Posted: 2026-11-12T05:56:30+00:00\n- Type: carousel_container\n- Tagged: @jaychou, @jaychou\n- Mentions: @jaychou\n- Hashtags: #周杰倫 #jaychou #嘉年華ii #周杰倫演唱會 #周杰倫台灣粉絲後援會\n- Likes: 896\n- Comments: 15\n- Slides: 6",
+      "published_at": "Thu, 12 Nov 2026 05:56:30 GMT",
+      "collected_at": "2026-12-05 08:18:54",
+      "sentiment": "正面",
+      "sentiment_score": 1,
+      "summary": "周杰倫官方宣佈《嘉年華 II》世界巡迴演唱會福州站將於2027年3月舉辦，主題為「幸福」，引發粉絲高度期待與興奮。",
+      "category": "演唱會",
+      "analyzed": 1
+    },
     {
       "id": 3641,
       "title": "周杰伦 Jay-MS 歌迷组织 on Instagram: \"周杰倫《蘭亭序·武漢·嘉年華II》2027世界巡回演唱會正式官宣！ 🗓 演出日期：2027年4月9日—11日 📍 演出地點：武漢體育中心主體育場 還記得去年9月武漢站終場時, 杰倫哥說過：「希望下一次…\"",
@@ -448,122 +546,31 @@
       "summary": "Jay - YouTube",
       "category": "其他",
       "analyzed": 1
-    },
-    {
-      "id": 3623,
-      "title": "周杰倫 Jay-MS 歌迷組織 on Facebook: \"周杰倫《蘭亭序·武漢·嘉年華II》2027世界巡回演唱會正式官宣！ 🗓 演出日期：2027年4月9日—11日 📍 演出地點：武漢體育中心主體育場 還記得去年9月武漢站終場時, 杰倫哥說過：「希望下一次…\"",
-      "link": "https://www.facebook.com/jaychoums/posts/%E5%91%A8%E6%9D%B0%E5%80%AB%E8%98%AD%E4%BA%AD%E5%BA%8F%E6%AD%A6%E6%BC%A2%E5%98%89%E5%B9%B4%E8%8F%AFii2027%E4%B8%96%E7%95%8C%E5%B7%A1%E5%9B%9E%E6%BC%94%E5%94%B1%E6%9C%83%E6%AD%A3%E5%BC%8F%E5%AE%98%E5%AE%A3-%E6%BC%94%E5%87%BA%E6%97%A5%E6%9C%9F2027%E5%B9%B44%E6%9C%889%E6%97%A511%E6%97%A5-%E6%BC%94%E5%87%BA%E5%9C%B0%E9%BB%9E%E6%AD%A6%E6%BC%A2%E9%AB%94%E8%82%B2%E4%B8%AD%E5%BF%83%E4%B8%BB%E9%AB%94%E8%82%B2%E5%A0%B4%E9%82%84%E8%A8%98%E5%BE%97%E5%8E%BB%E5%B9%B49%E6%9C%88%E6%AD%A6%E6%BC%A2%E7%AB%99%E7%B5%82%E5%A0%B4%E6%99%82-%E6%9D%B0%E5%80%AB%E5%93%A5%E8%AA%AA%E9%81%8E%E5%B8%8C/1703538207797418",
-      "source": "Tavily (www.facebook.com)",
-      "snippet": "# 周杰倫 Jay-MS 歌迷組織 on Facebook: \"周杰倫《蘭亭序·武漢·嘉年華II》2027世界巡回演唱會正式官宣！ 🗓 演出日期：2027年4月9日—11日 📍 演出地點：武漢體育中心主體育場 還記得去年9月武漢站終場時, 杰倫哥說過：「希望下一次…\"\n\n周杰倫《蘭亭序·武漢·嘉年華II》2027世界巡回演唱會正式官宣！\n\n🗓 演出日期：2027年4月9日—11日  \n📍 演出地點：武漢體育中心主體育場\n\n還記得去年9月武漢站終場時, 杰倫哥說過：「希望下一次回到武漢不會太久。」\n如今, 這份約定終於在2027年4月如約兌現！\n\n從一句期待到再次相見, 從一場嘉年華到三天的音樂盛宴。\n\n這一次, 以《蘭亭序》為名, 在江城武漢續寫屬於杰迷與周杰倫的音樂故事。\n\n「無關風月, 我題序等你回。」\n\n一序蘭亭, 三天嘉年華。四月武漢, 讓我們再次相聚, 在熟悉的旋律中萬人合唱, 把等待化作最熱烈的回應！❤️\n\n這場盛宴, 等你入席！\n\nJay Chou 周杰倫 #周杰倫 #嘉年華II #蘭亭序武漢 #蘭亭序 #武漢 [...] [Image: May be an image of text]\n\n- Author: 周杰倫 Jay-MS 歌迷組織\n- Posted: 2026-11-16T12:38:46+00:00\n- Shared link: \n- Links: \n- Reactions: 175\n- Comment count: 2\n- Shares: 23\n- Privacy: Public\n\n## Comments\n\n- 馮媛臻: 我會去看杰倫老師演唱會",
-      "published_at": "Mon, 16 Nov 2026 12:38:46 GMT",
-      "collected_at": "2026-12-01 16:32:14",
-      "sentiment": "正面",
-      "sentiment_score": 0.7,
-      "summary": "周杰倫 Jay-MS 歌迷組織 on Facebook: \"周杰倫《蘭亭序·武漢·嘉年華II》2027世界巡回演唱會正式官宣！ 🗓 演出日期：2027年4月9日—11日 📍 演出地點：武漢體育中心主體育場 還記得去年9月武漢站終場時, 杰倫哥說過：「希望下一次…\"",
-      "category": "演唱會",
-      "analyzed": 1
-    },
-    {
-      "id": 3624,
-      "title": "周杰伦 Jay-MS 歌迷组织 on Instagram: \"周杰倫《幸福·福州·嘉年華II》2027世界巡回演唱會正式官宣！ 一城一名, 以「幸福」獻禮福州！ 📅 演出日期：2027年3月26日、27日、28日 📍 演出地點：福州海峽奧林匹克體育中心體育場 「…\"",
-      "link": "https://www.instagram.com/p/DfpBHGuTZlF",
-      "source": "Tavily (www.instagram.com)",
-      "snippet": "# 周杰伦 Jay-MS 歌迷组织 on Instagram: \"周杰倫《幸福·福州·嘉年華II》2027世界巡回演唱會正式官宣！ 一城一名, 以「幸福」獻禮福州！ 📅 演出日期：2027年3月26日、27日、28日 📍 演出地點：福州海峽奧林匹克體育中心體育場 「…\"\n\n周杰倫《幸福·福州·嘉年華II》2027世界巡回演唱會正式官宣！\n一城一名, 以「幸福」獻禮福州！\n\n📅 演出日期：2027年3月26日、27日、28日 \n📍 演出地點：福州海峽奧林匹克體育中心體育場\n\n「一城一名」專屬定制概念，福州站以「幸福」為主題。\n閩都煙火, 青春旋律, 熟悉的歌聲, 承載著一代人的青春回憶。\n有些旋律, 听的是歌, 想起的却是青春。\n\n從年少時的單曲循環, 到如今的萬人大合唱, \n杰倫哥的音樂, 早已成為我們生命中不可或缺的一部分。\n\n這一次, 讓周氏音樂帶我們來到有福之州, \n把青春唱成回憶, 把相聚變成幸福！\n\n三月福州, 和杰倫哥一起幸福赴約！❤️\n\n@jaychou #周杰倫 #嘉年華II #幸福福州 #說好的幸福呢 [...] [Image: Photo by 周杰伦 Jay-MS 歌迷组织 on November 12, 2026. May be an image of poster, costume and text.]\n\n- Author: @jaychou_jayms (周杰伦 Jay-MS 歌迷组织)\n- Posted: 2026-11-12T12:13:00+00:00\n- Type: feed\n- Tagged: @jaychou\n- Mentions: @jaychou\n- Hashtags: #周杰倫 #嘉年華ii #幸福福州 #說好的幸福呢\n- Likes: 1180\n- Comments: 5",
-      "published_at": "Thu, 12 Nov 2026 12:13:00 GMT",
-      "collected_at": "2026-12-01 16:32:14",
-      "sentiment": "正面",
-      "sentiment_score": 0.95,
-      "summary": "周杰倫《幸福·福州·嘉年華II》2027世界巡回演唱會正式官宣，以「幸福」為主題獻禮福州，引發歌迷對青春回憶的共鳴。",
-      "category": "演唱會",
-      "analyzed": 1
-    },
-    {
-      "id": 3625,
-      "title": "周杰倫演唱會「2800元只能看大螢幕」 歌迷傻眼：花錢看直播？",
-      "link": "https://tw.news.yahoo.com/%E5%91%A8%E6%9D%B0%E5%80%AB%E6%BC%94%E5%94%B1%E6%9C%83-2800%E5%85%83%E5%8F%AA%E8%83%BD%E7%9C%8B%E5%A4%A7%E8%9E%A2%E5%B9%95-%E6%AD%8C%E8%BF%B7%E5%82%BB%E7%9C%BC-%E8%8A%B1%E9%8C%A2%E7%9C%8B%E7%9B%B4%E6%92%AD-123003344.html",
-      "source": "Tavily (tw.news.yahoo.com)",
-      "snippet": "# 周杰倫演唱會「2800元只能看大螢幕」 歌迷傻眼：花錢看直播？\n\n周杰倫2027年世界巡迴演唱會武漢站最低價人民幣580元的座位，因只能透過大螢幕觀看演出，引發歌迷討論。（圖／翻攝自微博、周杰倫IG）\n\n周杰倫2027年世界巡迴演唱會武漢站將於4月9日至11日，在武漢體育中心主體育場登場，沒想到門票資訊曝光後，最低價人民幣580元（約新台幣2865元）的看台票，因被標註為「大螢幕觀演區，僅能觀看大螢幕」，引發歌迷熱議。有人認為只要能感受現場氣氛就值得，但也有人質疑根本是花錢進場看直播。\n\n綜合陸媒報導，周杰倫「嘉年華2027世界巡迴演唱會」武漢站將於4月9日至11日，在武漢體育中心主體育場連唱三天。根據票務平台公布的資訊，武漢站看台票價分為人民幣580元、780元、1080元及1380元，內場票則有1880元、2080元及2380元；其中，最低價的580元票區因座位受到設備遮擋，無法直接看見主舞台及周杰倫，只能透過場館螢幕觀看演出，於是特別註明「大螢幕觀演區，僅支持看大螢幕」。\n\n周杰倫2027年世界巡迴演唱會武漢站最低價人民幣580元只能看大螢幕。（圖／翻攝自微博） [...] 消息曝光後引發熱議，網友看法不一。支持者認為，主辦單位已經在售票頁面清楚標示限制，消費者可以自行評估是否購買，對部分歌迷來說，演唱會不一定要看見歌手，也可以去體驗現場音響、燈光，以及和數萬名觀眾一起合唱的氣氛，且只要花人民幣580元就能進場感受周杰倫的演出，仍有一定吸引力。\n\n不過，也有人認為，演唱會最重要的就是親眼看見歌手和舞台，如果進場後只能盯著大螢幕，和在家看直播並沒有太大差別，即使主辦方事先告知，也不代表這樣的座位安排沒有爭議。事實上，周杰倫過去在廈門、廣州等地的演出，也曾出現類似票種。\n\n對此，中國演出行業協會相關團體標準指出，針對視線受到嚴重遮擋的座位，原則上建議不要列入正常售票區，但如果仍要販售，應在售票時清楚說明、提醒消費者。此外，廣東省消費者委員會先前曾調查104場演唱會，也發現其中84場、約80.8%的演出，在售票時沒有明確提醒座位可能有視線遮擋問題。 [...] 日 期：2026年11月30日公司名稱：大東電(1623)主 旨：大東電董事會決議買回庫藏股發言人：江美虹說 明：1.董事會決議日期:115/11/302.買回股份目的:轉讓股份予員工3.買回股份種類:普通股4.買回股份總金額上限(元):3,474,598,1525.預定買回之期間:115/12/01~116/01/316.預定買回之數量(股):1,500,0007.買回區間價格(元):130.00~237.00，公司股價低於區間價格下限，將繼續買回8.買回方式:自集中交易市場買回9.預定買回股份占公司已發行股份總數之比率(%):2.2710.申報時已持有本公司股份之累積股數(股):011.申報前五年內買回公司股份之情形:無買回12.已申報買回但未執行完畢之情形:無13.董事會決議買回股份之會議紀錄:討論事項一案由：本公司115年度第一次買回庫藏股並轉讓員工討論案，提請",
-      "published_at": "Wed, 18 Nov 2026 12:30:03 GMT",
-      "collected_at": "2026-12-01 16:32:14",
-      "sentiment": "負面",
-      "sentiment_score": 0.25,
-      "summary": "周杰倫演唱會武漢站最低價門票僅能透過大螢幕觀看演出，引發歌迷質疑「花錢看直播」的爭議。",
-      "category": "演唱會",
-      "analyzed": 1
-    },
-    {
-      "id": 3626,
-      "title": "周董演唱會最低票價580元 「只能看大螢幕」？網吵翻 | 中港最吸睛 | 娛樂 | 世界新聞網",
-      "link": "https://www.worldjournal.com/wj/story/121233/9884235",
-      "source": "Tavily (www.worldjournal.com)",
-      "snippet": "# 周董演唱會最低票價580元 「只能看大螢幕」？網吵翻\n\n周杰倫演唱會580元的看台票因「僅支持看大螢幕」引熱議。（取材自Instagra...\n\n### AI摘要\n\n## 文章摘要整理：\n\n周杰倫武漢演唱會最低580元票區因標示為「大螢幕觀演區」引發熱議，支持者認為事先告知即可自行選擇，反對者則質疑花錢進場卻看不到本人是否合理。\n\n花費580元人民幣買演唱會門票，進場後卻只能盯著大螢幕看演出？天王周杰倫「嘉年華2027世界巡迴演唱會」武漢站近日宣布將於2027年4月連唱3天，沒想到開賣前，最低價580元的看台票竟因「僅支持看大螢幕」登上熱搜，引爆歌迷論戰。有人認為花錢買的是現場氣氛，也有人質疑，連舞台和歌手都看不清楚，究竟值不值得？\n\n爭議來自武漢站票務頁面的購票須知。官方特別註明，580元票區屬於「大螢幕觀演區」，因座位位置及場館設備遮擋，觀眾幾乎無法直接看見主舞台，只能透過場館大螢幕欣賞演出。換句話說，花錢進場不代表看得到周杰倫本人，這項提醒也讓不少歌迷在開票前就打起退堂鼓。 [...] 支持者則認為，既然主辦方事先清楚標示，消費者可以自行決定，沒有必要過度批評。對「氛圍派」而言，演唱會不只是看歌手唱歌，更重要的是現場音響、燈光，以及與數萬名歌迷一起合唱的感動。有人直言，在家看直播和親臨現場完全是兩回事，580元能參與周杰倫演唱會，仍有一定吸引力；也有歌迷指出，周杰倫演出時偶爾會走到延伸舞台與觀眾互動，並非完全沒有機會看到本人。\n\n但反對聲音同樣強烈。「觀演派」認為，演唱會最基本的價值就是看見歌手和舞台，花580元進場，最後卻只能盯著螢幕，難免讓人覺得像花錢看現場直播。也有人質疑，即使主辦單位已經事先告知，並不代表這種安排就合理。\n\n周杰倫過去在廈門、廣州等地也曾推出類似票種，事前標示雖讓消費者有選擇空間，卻也凸顯市場兩難：一票難求下，主辦方如何在票價、場地利用與觀眾體驗間取得平衡，更值得深思。\n\n### 精華 FAQ [...] ### 精華 FAQ\n\n- 因為票務頁面註明該票區屬於「大螢幕觀演區」，觀眾幾乎無法直接看到主舞台，只能透過大螢幕看演出，讓不少人質疑花錢進場卻看不到本人。\n- 支持者認為主辦方已事先清楚標示，消費者可自行決定是否購買；他們也強調演唱會重點不只看歌手，還包含現場音響、燈光與萬人合唱的氛圍。\n- 文章指出，在一票難求的情況下，主辦方必須在票價設定、場地利用與觀眾體驗之間取得平衡；即使事前告知風險，也仍可能引發對演唱會價值的討論。\n\n周杰倫",
-      "published_at": "Tue, 17 Nov 2026 06:28:00 GMT",
-      "collected_at": "2026-12-01 16:32:14",
-      "sentiment": "中性",
-      "sentiment_score": 0.5,
-      "summary": "周董演唱會最低票價580元 「只能看大螢幕」？網吵翻 | 中港最吸睛 | 娛樂 | 世界新聞網",
-      "category": "演唱會",
-      "analyzed": 1
-    },
-    {
-      "id": 3627,
-      "title": "周杰伦「嘉年华Ⅱ」悉尼演唱会门票",
-      "link": "https://www.veritickets.com/zh-CN/shows/categoryId-12207",
-      "source": "Tavily (www.veritickets.com)",
-      "snippet": "Image 1\n\nImage 2: Veritickets\n\n演唱会\n\n音乐节\n\n体育赛事\n\n演出情报\n\n客服\n\n消息\n\n简体中文 / USD\n\n设置 语言 和 货币\n\n登录 / 注册\n\n演唱会\n\n# 周杰伦「嘉年华Ⅱ」世界巡回演唱会 2026-2027\n\nImage 3: 周杰伦「嘉年华Ⅱ」世界巡回演唱会 2026-2027\n\nImage 4\n\n无票必赔，最高退一赔一\n\n无票必赔\n\n票品保真\n\n贴心客服\n\nImage 5\n\n客服咨询\n\n联系我们\n\nImage 6: WhatsAppWhatsApp\n\nImage 7: 企业微信企业微信\n\nImage 8: LineLine\n\n演出场次 演出介绍\n\n## 演出场次\n\n所有场次时间均以演出城市所在时区时间展示\n\n11月\n\n21\n\n### 悉尼 周杰伦「嘉年华Ⅱ」世界巡回演唱会 2026-2027 门票\n\n悉尼\n\nENGIE Stadium\n\n-\n\n收起\n\n2026.11.21.周六\n\n1月\n\n8 - 10\n\n### 新加坡 周杰伦「嘉年华Ⅱ」世界巡回演唱会 2026-2027 门票\n\n新加坡\n\n新加坡国家体育场\n\n-\n\n选择场次\n\n1月 [...] -\n\n选择场次\n\n1月\n\n23\n\n### 吉隆坡 周杰伦「嘉年华Ⅱ」世界巡回演唱会 2026-2027 门票\n\n吉隆坡\n\nTM Stadium Nasional\n\n-\n\n选择场次\n\n## 演出介绍\n\n-\n\n## 当前演唱会已结束\n\n您访问的演唱会已结束。不过别担心，我们为您准备了更多精彩演唱会，欢迎查看！\n\n探索更多演唱会\n\n联系我们\n\n用户咨询：service@mail.veritickets.com\n\n商务/团购：business@mail.veritickets.com\n\n下载我们的App\n\nImage 9\n\nImage 10\n\n公司\n\n帮助中心商家招募关于 Veritickets\n\n合作伙伴\n\nImage 11: alipayHKImage 12: TMAllGlobal\n\n支付方式\n\nImage 13: Visa\n\nImage 14: Mastercard\n\nImage 15: JCB\n\nImage 16: unionPay\n\nImage 17: AMEX\n\nImage 18: Alipay\n\nImage 19: Alipay HK [...] Image 20: WeChatPay\n\nImage 21: ApplePay\n\nImage 22: GrabPay（Singapore）\n\nImage 23: JKOPay\n\nImage 24: Octopus\n\nImage 25: Veritickets©2025 - 2026 Veritickets. 版权所有\n\n公司：FUNTEE PTE. LTD.87 SERANGOON ROAD 新加坡\n\n隐私政策 | Cookie政策 | Privacy Preference Center\n\nVeritickets是一家独立运营的二手票务交易平台。我们为买家和卖家提供平台，交易全球各地现场活动的门票。所有票价均取决于当前市场价格，通常高于票面价格。我们与任何场馆、团队、表演者或活动组织方均无关联。请阅读《用户服务协议》和《隐私政策》了解更多信息。",
-      "published_at": "Sat, 21 Nov 2026 00:00:00 GMT",
-      "collected_at": "2026-12-01 16:32:14",
-      "sentiment": "中性",
-      "sentiment_score": 0.6,
-      "summary": "周杰伦「嘉年华Ⅱ」悉尼演唱会门票",
-      "category": "其他",
-      "analyzed": 1
-    },
-    {
-      "id": 3628,
-      "title": "2026年 十一月 必聽新歌 🎧 KKBOX華語單曲排行週榜｜甲乙丙丁,總會有人、海屿你、斷送青春愛錯人、跳楼机、會呼吸的痛｜周杰倫、王嘉尔、周興哲、林俊傑、G.E.M.鄧紫棋｜2026十月新歌",
-      "link": "https://www.youtube.com/watch?v=PyJNGscMW7s",
-      "source": "Tavily (www.youtube.com)",
-      "snippet": "# 2026年 十一月 必聽新歌 🎧 KKBOX華語單曲排行週榜｜甲乙丙丁,總會有人、海屿你、斷送青春愛錯人、跳楼机、會呼吸的痛｜周杰倫、王嘉尔、周興哲、林俊傑、G.E.M.鄧紫棋｜2026十月新歌\n\n2026年 十一月 必聽新歌 🎧 KKBOX華語單曲排行週榜｜甲乙丙丁,總會有人、海屿你、斷送青春愛錯人、跳楼机、會呼吸的痛｜周杰倫、王嘉尔、周興哲、林俊傑、G.E.M.鄧紫棋｜2026十月新歌\n\n   • 2026年 十一月 必聽新歌 🎧 KKBOX華語單曲排行週榜｜甲乙丙丁,總會有人、海...\n\n- Author: 4kTQ-music\n- Channel: \n- Published: 2026-11-04\n- View count: 8,285 views\n\n## Related\n\n- \n- \n- \n- \n- \n- \n- \n- \n- \n- \n- \n- \n- \n- \n- \n- \n- \n- \n- \n-",
-      "published_at": "Wed, 04 Nov 2026 00:00:00 GMT",
-      "collected_at": "2026-12-01 16:32:14",
-      "sentiment": "中性",
-      "sentiment_score": 0.5,
-      "summary": "這則資訊是關於2026年11月KKBOX華語單曲排行週榜，其中提及周杰倫等歌手的必聽新歌。",
-      "category": "新歌",
-      "analyzed": 1
-    },
-    {
-      "id": 3629,
-      "title": "稻香 (歌曲) - 維基百科，自由的百科全書",
-      "link": "https://zh.wikipedia.org/zh-hant/%E7%A8%BB%E9%A6%99_(%E6%AD%8C%E6%9B%B2)",
-      "source": "Tavily (zh.wikipedia.org)",
-      "snippet": "1. ^ 周杰伦《稻香》歌曲. mojinggeci.com. 2008-09-25 \\[2009-07-06]. （原始內容存檔於2009-01-22）.\n2. ^ 周杰伦为汶川大地震创作《稻香》 港台当年捐款超过200亿. 多維新聞. 2021-05-12 \\[2021-05-20]. （原始內容存檔於2021-05-20） （中文（簡體））.\n3. ^ 周杰伦新歌《稻香》遭恶搞变《肉香》. 網易. 2008-11-05 \\[2009-07-06]. （原始內容存檔於2010-07-24）.\n4. ^ 人大女生演绎手语版《稻香》走红网络. 新華網. 2008-11-30 \\[2009-07-06]. （原始內容存檔於2009-10-23）.\n5. ^ 【司徒主唱】~稻香~（来自朗朗的正能量）\\_人力VOCALOID\\_鬼畜\\_bilibili\\_哔哩哔哩. \\[2017-06-12]. （原始內容存檔於2019-08-15）. [...] # 稻香 (歌曲)\n\n本頁使用了標題或全文手工轉換\n\n| 稻香 |  |\n---|\n| 周杰倫的單曲 |  |\n| 收錄於專輯《魔傑座》 |  |\n| 發行日期 | 2008年10月15日 |\n| 時長 | 3:42 |\n| 唱片公司 | 杰威爾音樂 |\n| 作曲 | 周杰倫 |\n| 作詞 | 周杰倫 |\n| 音樂影片 |  |\n| YouTube上的〈稻香〉 |  |\n\n〈稻香〉是周杰倫專輯《魔傑座》的主打歌，由周杰倫填詞作曲。這首歌曲內容上的靈感很多來源於周杰倫自小的生活經驗，歌曲的創作來源是有感於當時在電視上看見有關天災的報導，加上身邊不少朋友常陷在困難的負面情緒裡[\\[1\\]](#cite_note-1)。在2013年周杰倫接受《南方人物周刊》訪談時，周杰倫說該歌曲是在汶川大地震與2007年—2008年環球金融危機等的背景下創作的打氣之作[\\[2\\]](#cite_note-2)。\n\n## 改編\n\n[編輯]\n\n## 參考文獻\n\n[編輯] [...] 6. ^ 14名初中生用杯子“敲出”《稻香》：排练一个月，反响不错. 搜狐. 2018-03-12 \\[2018-06-13]. （原始內容存檔於2018-06-13）.\n7. ^ 厦门六中合唱团和周杰伦同台演出 周董：唱得比我好. 新浪網. 2018-04-01 \\[2018-06-13]. （原始內容存檔於2018-06-13）.",
-      "published_at": "Mon, 06 Jul 2009 10:26:34 GMT",
-      "collected_at": "2026-12-01 16:32:14",
-      "sentiment": "中性",
-      "sentiment_score": 0.5,
-      "summary": "稻香 (歌曲) - 維基百科，自由的百科全書",
-      "category": "新歌",
-      "analyzed": 1
     }
   ],
   "latestReport": {
-    "id": 255,
-    "report_date": "2026-12-04",
-    "total_articles": 4,
-    "positive_count": 2,
+    "id": 256,
+    "report_date": "2026-12-05",
+    "total_articles": 7,
+    "positive_count": 7,
     "negative_count": 0,
-    "neutral_count": 2,
-    "daily_summary": "周杰倫近期話題不斷，全新專輯《太陽之子》數位全面發行，狂賣破250萬張、銷售額逾4.6億，氣勢如虹。首波主打MV〈湘女多情〉空降YouTube日榜第一，但因使用演唱會片段引發歌迷熱議。此外，嘉年華世界巡迴演唱會陸續官宣福州與武漢站，並慶祝出道26週年，展現天王持續制霸華語樂壇的強大影響力。",
-    "key_events": [
-      "新專輯太陽之子大賣",
-      "新歌MV引發歌迷熱議",
-      "官宣多場世界巡演"
-    ],
-    "created_at": "2026-12-04 01:27:02"
+    "neutral_count": 0,
+    "daily_summary": "今日共搜集 50 篇周杰倫相關新聞。",
+    "key_events": "周杰倫-太陽之子、周杰伦唱片 - Top 1000件周杰伦唱片 - 2026年12月更新 - 淘宝Taobao｜天猫Tmall、周杰倫結婚11年仍超寵妻！昆凌同框2國際巨星 他「1舉動」低調放閃",
+    "created_at": "2026-12-05 08:19:47"
   },
   "recentReports": [
+    {
+      "id": 256,
+      "report_date": "2026-12-05",
+      "total_articles": 7,
+      "positive_count": 7,
+      "negative_count": 0,
+      "neutral_count": 0,
+      "daily_summary": "今日共搜集 50 篇周杰倫相關新聞。",
+      "key_events": "周杰倫-太陽之子、周杰伦唱片 - Top 1000件周杰伦唱片 - 2026年12月更新 - 淘宝Taobao｜天猫Tmall、周杰倫結婚11年仍超寵妻！昆凌同框2國際巨星 他「1舉動」低調放閃",
+      "created_at": "2026-12-05 08:19:47"
+    },
     {
       "id": 255,
       "report_date": "2026-12-04",
@@ -637,17 +644,6 @@
         "女兒MV萌現身"
       ],
       "created_at": "2026-11-28 08:21:34"
-    },
-    {
-      "id": 249,
-      "report_date": "2026-11-27",
-      "total_articles": 34,
-      "positive_count": 9,
-      "negative_count": 4,
-      "neutral_count": 17,
-      "daily_summary": "今日共搜集 50 篇周杰倫相關新聞。",
-      "key_events": "事業、家庭兩全！周杰倫兩度恐慌症上身 他鬆口：有點恐怖 - 鏡週刊Mirror Media、Quick Style、周杰倫夢幻聯動 賦予〈聖徒〉視覺生命力 | 青年日報 - LINE TODAY、周杰倫「太陽之子」專輯發片36小時捷報連連！ - Play Music 音樂網",
-      "created_at": "2026-11-27 08:59:49"
     }
   ]
 }
