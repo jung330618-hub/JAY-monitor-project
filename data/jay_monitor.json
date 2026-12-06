@@ -46460,11 +46460,11 @@
       "snippet": "SPEAK UP: Coachella Music Festival rocks the world with various superstars (2/2) 科切拉音樂節巨星炸翻舞台（下）  Taipei Times",
       "published_at": "2026-04-10T07:00:00.000Z",
       "collected_at": "2026-11-24 10:20:03",
-      "sentiment": null,
-      "sentiment_score": null,
-      "summary": null,
-      "category": null,
-      "analyzed": 0
+      "sentiment": "正面",
+      "sentiment_score": 0.8,
+      "summary": "台北時報報導科切拉音樂節眾多巨星炸翻舞台的盛況，提及周杰倫等國際巨星的演出魅力。",
+      "category": "演唱會",
+      "analyzed": 1
     },
     {
       "id": 3320,
@@ -46474,11 +46474,11 @@
       "snippet": "遭爆電梯摸女助理屁股！周杰倫開記者會澄清　驚吐「1句話」全網笑翻  三立娛樂星聞",
       "published_at": "2026-10-28T07:00:00.000Z",
       "collected_at": "2026-11-24 10:20:03",
-      "sentiment": null,
-      "sentiment_score": null,
-      "summary": null,
-      "category": null,
-      "analyzed": 0
+      "sentiment": "中性",
+      "sentiment_score": 0.5,
+      "summary": "遭爆電梯摸女助理屁股！周杰倫開記者會澄清　驚吐「1句話」全網笑翻 - 三立娛樂星聞",
+      "category": "其他",
+      "analyzed": 1
     },
     {
       "id": 3321,
@@ -46488,11 +46488,11 @@
       "snippet": "ETtoday新聞雲. . 【周杰倫被嗆「咬字不清楚」 「混好久演藝圈」他笑：報意思】  Facebook",
       "published_at": "2026-05-21T07:00:00.000Z",
       "collected_at": "2026-11-24 10:20:03",
-      "sentiment": null,
-      "sentiment_score": null,
-      "summary": null,
-      "category": null,
-      "analyzed": 0
+      "sentiment": "中性",
+      "sentiment_score": 0.5,
+      "summary": "ETtoday新聞雲. . 【周杰倫被嗆「咬字不清楚」 「混好久演藝圈」他笑：報意思】 - Facebook",
+      "category": "其他",
+      "analyzed": 1
     },
     {
       "id": 3322,
@@ -46502,11 +46502,11 @@
       "snippet": "頂級豪奢慶生／天王生日趴排場超狂 妻「包下球場」寵尪手段曝光  鏡週刊Mirror Media",
       "published_at": "2026-10-26T07:00:00.000Z",
       "collected_at": "2026-11-24 10:20:03",
-      "sentiment": null,
-      "sentiment_score": null,
-      "summary": null,
-      "category": null,
-      "analyzed": 0
+      "sentiment": "中性",
+      "sentiment_score": 0.5,
+      "summary": "頂級豪奢慶生／天王生日趴排場超狂 妻「包下球場」寵尪手段曝光 - 鏡週刊Mirror Media",
+      "category": "其他",
+      "analyzed": 1
     },
     {
       "id": 3323,
@@ -46516,11 +46516,11 @@
       "snippet": "【〈說了再見〉粉絲飄唱「了~~~」 周杰倫忍不住噴笑喊卡XD】 真的太好笑XDDD (#起啵)  Facebook",
       "published_at": "2026-06-30T07:00:00.000Z",
       "collected_at": "2026-11-24 10:20:03",
-      "sentiment": null,
-      "sentiment_score": null,
-      "summary": null,
-      "category": null,
-      "analyzed": 0
+      "sentiment": "中性",
+      "sentiment_score": 0.5,
+      "summary": "【〈說了再見〉粉絲飄唱「了~~~」 周杰倫忍不住噴笑喊卡XD】 真的太好笑XDDD (#起啵) - Facebook",
+      "category": "其他",
+      "analyzed": 1
     },
     {
       "id": 3324,
@@ -46530,11 +46530,11 @@
       "snippet": "周杰倫「零偽裝」現身墨爾本街頭 琴聲引路人頻回頭卻沒認出天王  鏡週刊Mirror Media",
       "published_at": "2026-10-16T07:00:00.000Z",
       "collected_at": "2026-11-24 10:20:03",
-      "sentiment": null,
-      "sentiment_score": null,
-      "summary": null,
-      "category": null,
-      "analyzed": 0
+      "sentiment": "中性",
+      "sentiment_score": 0.5,
+      "summary": "周杰倫「零偽裝」現身墨爾本街頭 琴聲引路人頻回頭卻沒認出天王 - 鏡週刊Mirror Media",
+      "category": "其他",
+      "analyzed": 1
     },
     {
       "id": 3325,
@@ -46544,11 +46544,11 @@
       "snippet": "JAY CHOU周杰倫 新專輯 【太陽之子】- 02 西西里  YouTube",
       "published_at": "2026-03-24T07:00:00.000Z",
       "collected_at": "2026-11-24 10:20:03",
-      "sentiment": null,
-      "sentiment_score": null,
-      "summary": null,
-      "category": null,
-      "analyzed": 0
+      "sentiment": "中性",
+      "sentiment_score": 0.5,
+      "summary": "JAY CHOU周杰倫 新專輯 【太陽之子】- 02 西西里 - YouTube",
+      "category": "新歌",
+      "analyzed": 1
     },
     {
       "id": 3326,
@@ -46558,11 +46558,11 @@
       "snippet": "天團BIGBANG慶功GD缺席 周杰倫提醒阿Ken直送鳳梨酥  鏡週刊Mirror Media",
       "published_at": "2026-10-11T07:00:00.000Z",
       "collected_at": "2026-11-24 10:20:03",
-      "sentiment": null,
-      "sentiment_score": null,
-      "summary": null,
-      "category": null,
-      "analyzed": 0
+      "sentiment": "中性",
+      "sentiment_score": 0.5,
+      "summary": "天團BIGBANG慶功GD缺席 周杰倫提醒阿Ken直送鳳梨酥 - 鏡週刊Mirror Media",
+      "category": "其他",
+      "analyzed": 1
     },
     {
       "id": 3327,
@@ -46572,11 +46572,11 @@
       "snippet": "周杰倫 Jay Chou【黑色幽默 Dark Humor】-Official Music Video  JUKSY 街星",
       "published_at": "2026-10-09T13:19:23.000Z",
       "collected_at": "2026-11-24 10:20:03",
-      "sentiment": null,
-      "sentiment_score": null,
-      "summary": null,
-      "category": null,
-      "analyzed": 0
+      "sentiment": "中性",
+      "sentiment_score": 0.5,
+      "summary": "周杰倫 Jay Chou【黑色幽默 Dark Humor】-Official Music Video - JUKSY 街星",
+      "category": "其他",
+      "analyzed": 1
     },
     {
       "id": 3328,
@@ -46586,11 +46586,11 @@
       "snippet": "周杰倫 Jay Chou【鬥牛 Basketball Match】-Official Music Video  JUKSY 街星",
       "published_at": "2026-09-18T02:23:47.000Z",
       "collected_at": "2026-11-24 10:20:03",
-      "sentiment": null,
-      "sentiment_score": null,
-      "summary": null,
-      "category": null,
-      "analyzed": 0
+      "sentiment": "正面",
+      "sentiment_score": 0.8,
+      "summary": "JUKSY街星分享周杰倫經典歌曲《鬥牛》官方音樂錄影帶。",
+      "category": "其他",
+      "analyzed": 1
     },
     {
       "id": 3329,
@@ -48196,11 +48196,11 @@
       "snippet": "周杰倫再推新歌〈愛琴海〉MV 曝歌名差點被取為「希臘拖鞋」  鏡週刊Mirror Media",
       "published_at": "2026-04-06T07:00:00.000Z",
       "collected_at": "2026-11-26 08:49:33",
-      "sentiment": null,
-      "sentiment_score": null,
-      "summary": null,
-      "category": null,
-      "analyzed": 0
+      "sentiment": "正面",
+      "sentiment_score": 0.8,
+      "summary": "周杰倫推出新歌〈愛琴海〉MV，並透露原本差點將歌名取為「希臘拖鞋」的趣事。",
+      "category": "新歌",
+      "analyzed": 1
     },
     {
       "id": 3444,
@@ -48210,11 +48210,11 @@
       "snippet": "求婚片段曝光！周杰倫《I Do》MV揭古堡驚喜內幕 私藏婚禮盛況首公開  Yahoo新聞",
       "published_at": "2026-04-01T07:00:00.000Z",
       "collected_at": "2026-11-26 08:49:33",
-      "sentiment": null,
-      "sentiment_score": null,
-      "summary": null,
-      "category": null,
-      "analyzed": 0
+      "sentiment": "正面",
+      "sentiment_score": 0.9,
+      "summary": "周杰倫曝光《I Do》MV，首度公開私藏的古堡求婚與婚禮盛況畫面。",
+      "category": "生活",
+      "analyzed": 1
     },
     {
       "id": 3445,
@@ -48224,11 +48224,11 @@
       "snippet": "黃珌JunJ〈要好好的〉新歌上線 早餐店周杰倫拚歌手夢  Yahoo新聞",
       "published_at": "2026-08-10T07:00:00.000Z",
       "collected_at": "2026-11-26 08:49:33",
-      "sentiment": null,
-      "sentiment_score": null,
-      "summary": null,
-      "category": null,
-      "analyzed": 0
+      "sentiment": "中性",
+      "sentiment_score": 0.5,
+      "summary": "新人歌手黃珌JunJ發行新歌，因外型神似周杰倫而被稱為「早餐店周杰倫」並勇敢追逐歌手夢。",
+      "category": "其他",
+      "analyzed": 1
     },
     {
       "id": 3446,
@@ -48238,11 +48238,11 @@
       "snippet": "周杰倫推新歌首曝光求婚昆凌細節 包英國古堡請臨記做戲險些告吹  香港01",
       "published_at": "2026-03-25T07:00:00.000Z",
       "collected_at": "2026-11-26 08:49:33",
-      "sentiment": null,
-      "sentiment_score": null,
-      "summary": null,
-      "category": null,
-      "analyzed": 0
+      "sentiment": "正面",
+      "sentiment_score": 0.8,
+      "summary": "周杰倫推出新歌並首次曝光當年包下英國古堡向昆凌求婚的浪漫細節。",
+      "category": "新歌",
+      "analyzed": 1
     },
     {
       "id": 3447,
@@ -48252,11 +48252,11 @@
       "snippet": "周杰倫新歌MV致敬世界名畫！　導演是他…發片記者會藏愛妻密碼  ETtoday星光雲| ETtoday新聞雲",
       "published_at": "2026-03-18T07:00:00.000Z",
       "collected_at": "2026-11-26 08:49:33",
-      "sentiment": null,
-      "sentiment_score": null,
-      "summary": null,
-      "category": null,
-      "analyzed": 0
+      "sentiment": "正面",
+      "sentiment_score": 0.9,
+      "summary": "周杰倫發布新歌MV致敬世界名畫，記者會內容充滿話題與愛妻密碼。",
+      "category": "新歌",
+      "analyzed": 1
     },
     {
       "id": 3448,
@@ -48266,11 +48266,11 @@
       "snippet": "亞洲天王周杰倫與好友共同主持的戶外實境旅遊節目《周遊記》第4季即將在浙江衛視上線，節目官方日前在微博釋出「站點預告」，把101的地理位置標註為「中國台北」，大吃台灣豆腐。沒想到周杰倫還把這張圖轉發到IG的限時動態上，瞬間引起台派網友炸鍋，認為周杰倫是在表態認同這個矮化名稱。 我是廣告 請繼續往下閱讀 周杰倫拍《周遊記4》台灣消失變「中國台北」 《周遊記4》由浙江廣電集團製播，11月28日將在浙江衛 ...",
       "published_at": "2026-11-25T11:15:00.000Z",
       "collected_at": "2026-11-26 08:49:33",
-      "sentiment": null,
-      "sentiment_score": null,
-      "summary": null,
-      "category": null,
-      "analyzed": 0
+      "sentiment": "負面",
+      "sentiment_score": 0.2,
+      "summary": "周杰倫轉發《周遊記4》預告片，因地理位置被標註為「中國台北」而引发台灣網友的不滿與爭議。",
+      "category": "爭議",
+      "analyzed": 1
     },
     {
       "id": 3449,
@@ -48280,11 +48280,11 @@
       "snippet": "南韓天團BTS成員j-hope日前結束高雄演唱會，在社群平台曬出20張台灣行花絮照與道地美食，更驚喜以周杰倫經典神曲〈晴天〉作為背景音樂，掀起台韓網友熱議。兩人過去因G-Dragon牽線有過交集，周杰倫在南韓演藝圈擁有超高人氣，與多位巨星交情深厚，此次夢幻聯動再度展現華語天王與韓流巨星的跨國好交情。",
       "published_at": "2026-11-25T16:35:00.000Z",
       "collected_at": "2026-11-26 08:49:33",
-      "sentiment": null,
-      "sentiment_score": null,
-      "summary": null,
-      "category": null,
-      "analyzed": 0
+      "sentiment": "正面",
+      "sentiment_score": 0.9,
+      "summary": "南韓BTS成員j-hope在社群平台曬出高雄行花絮並以周杰倫神曲〈晴天〉配樂，展現跨國好交情。",
+      "category": "生活",
+      "analyzed": 1
     },
     {
       "id": 3450,
@@ -48294,11 +48294,11 @@
       "snippet": "亞洲天王周杰倫的戶外實境旅遊節目《周遊記》第4季即將上線，怎料官方在「站點預告」中，將101的地理位置標註為「中國台北」，加上周杰倫本人也轉發相關預告，瞬間引發大批台灣網友討論。《周遊記》由周杰倫與好友共同主持，以「無腳本」實境旅遊為主軸，融入周杰倫音樂、魔術表演與文化探索，並邀請多位音樂人、藝人好 ...",
       "published_at": "2026-11-25T13:26:00.000Z",
       "collected_at": "2026-11-26 08:49:33",
-      "sentiment": null,
-      "sentiment_score": null,
-      "summary": null,
-      "category": null,
-      "analyzed": 0
+      "sentiment": "負面",
+      "sentiment_score": 0.2,
+      "summary": "周杰倫《周遊記4》官方預告將台北101標註為「中國台北」並獲周杰倫轉發，引發台灣網友熱議與不滿。",
+      "category": "爭議",
+      "analyzed": 1
     },
     {
       "id": 3451,
@@ -48308,11 +48308,11 @@
       "snippet": "由天王周杰倫（周董）攜手好友阿Ken、杜國璋、陳冠廷等共同主持，跨越世界各個城市拍攝的全新戶外實境互動綜藝《周遊記》第四季，即將於11月28日登陸浙江衛視，節目預告出爐，不僅搶先解鎖多位大咖嘉賓，還曝光節目取景地點，周杰倫今（25日）在IG轉發多則宣傳預告，其中台北著名地標台北101旁標註著「中國台北」，引發網友熱議。",
       "published_at": "2026-11-25T07:28:32.000Z",
       "collected_at": "2026-11-26 08:49:33",
-      "sentiment": null,
-      "sentiment_score": null,
-      "summary": null,
-      "category": null,
-      "analyzed": 0
+      "sentiment": "中性",
+      "sentiment_score": 0.5,
+      "summary": "周杰倫主持的《周遊記》第四季即將開播，宣傳預告中台北101被標註「中國台北」引發網友熱議。",
+      "category": "影視",
+      "analyzed": 1
     },
     {
       "id": 3452,
@@ -48322,11 +48322,11 @@
       "snippet": "天王周杰倫「周董」和他的快樂夥伴們阿ken、杜哥、罐頭、冠霖共同主持的實境節目《周遊記4》，將於11月28日正式首播。節目到世界各地旅遊，還有不少嘉賓助陣像是周杰倫好友林書豪、林俊傑等人將驚喜現身。節目方也曝光本季周遊站點，其中有台灣知名地標「台北101」，然而官方圖片上竟標示為「中國台北」，讓許多網友無法接受，覺得又被對岸吃豆腐了。",
       "published_at": "2026-11-25T11:59:00.000Z",
       "collected_at": "2026-11-26 08:49:33",
-      "sentiment": null,
-      "sentiment_score": null,
-      "summary": null,
-      "category": null,
-      "analyzed": 0
+      "sentiment": "負面",
+      "sentiment_score": 0.2,
+      "summary": "周杰倫轉發《周遊記4》預告，因官方圖片將台北101標示為「中國台北」而引發網友爭議。",
+      "category": "爭議",
+      "analyzed": 1
     },
     {
       "id": 3453,
@@ -48336,11 +48336,11 @@
       "snippet": "韓國天團BTS（防彈少年團）上週（11/19-11/22）結束高雄3場演唱會後，似乎比台灣ARMY（粉絲名）還難以戒斷！柾國日前公開「高雄感性」Vlog，選用台灣吉他演奏家董運昌的〈碧海藍天〉當配樂，影片觀看次數已突破4800萬，沒想到j-hope也很懂選歌，25日在IG一口氣公開20張高雄行照片，從演唱會、逛夜市到吃牛肉麵都有，搭配音樂的還是周杰倫的經典歌曲〈晴天〉。事實上，周杰倫與j-hope ...",
       "published_at": "2026-11-25T13:07:00.000Z",
       "collected_at": "2026-11-26 08:49:33",
-      "sentiment": null,
-      "sentiment_score": null,
-      "summary": null,
-      "category": null,
-      "analyzed": 0
+      "sentiment": "正面",
+      "sentiment_score": 0.9,
+      "summary": "韓國天團BTS成員j-hope在IG分享高雄行照片，貼文配樂使用周杰倫經典歌曲〈晴天〉，引發話題。",
+      "category": "生活",
+      "analyzed": 1
     },
     {
       "id": 3454,
@@ -48350,11 +48350,11 @@
       "snippet": "有網友引用浙江衛視播出的《周遊記4》周遊站點預告圖，並在社群平台發文標記周杰倫，沒想到周杰倫隨後也將貼文轉發至自己的社群限時動態。由於圖片中台北101被冠上「中國台北」字樣，讓不少台灣網友看了相當不是滋味，質疑節目為何如此標示。",
       "published_at": "2026-11-25T14:45:00.000Z",
       "collected_at": "2026-11-26 08:49:33",
-      "sentiment": null,
-      "sentiment_score": null,
-      "summary": null,
-      "category": null,
-      "analyzed": 0
+      "sentiment": "負面",
+      "sentiment_score": 0.2,
+      "summary": "周杰倫轉發《周遊記4》節目預告圖，因圖中台北101被標記為「中國台北」而引起台灣網友質疑與爭議。",
+      "category": "爭議",
+      "analyzed": 1
     },
     {
       "id": 3455,
@@ -48364,11 +48364,11 @@
       "snippet": "周杰倫（前）最近陸續發出許多和新節目相關內容。（翻攝自IG）〔娛樂頻道／綜合報導〕「周董」周杰倫與快樂小夥伴一起拍攝的實境節目《周遊記4》，即將在11月28日首播，最近預告也提到，包括周董好友林書豪，還有林俊傑等多位嘉賓也會現身節目，不過今（25日）節目方面在社群宣傳時，貼出本季節目周遊站點預告時， ...",
       "published_at": "2026-11-25T13:53:00.000Z",
       "collected_at": "2026-11-26 08:49:33",
-      "sentiment": null,
-      "sentiment_score": null,
-      "summary": null,
-      "category": null,
-      "analyzed": 0
+      "sentiment": "中性",
+      "sentiment_score": 0.5,
+      "summary": "又吃台灣豆腐？周杰倫新節目上檔前 101地標遭標示「中國台北」",
+      "category": "其他",
+      "analyzed": 1
     },
     {
       "id": 3456,
@@ -48378,11 +48378,11 @@
       "snippet": "華語流行天王周杰倫日前現身澳洲雪梨，為其代言的瑞士鐘表品牌TUDOR站台造勢。周杰倫於11月20日率先造訪位於市中心King Street的TUDOR專門店，出席品牌舉辦的專屬見面會，當晚活動轉往雪梨塔83樓的Bar 83舉行私人酒會，讓與會賓客在俯瞰雪梨港與城市夜景的同時近距離互動，展現親切魅力0距離。",
       "published_at": "2026-11-25T04:57:00.000Z",
       "collected_at": "2026-11-26 08:49:33",
-      "sentiment": null,
-      "sentiment_score": null,
-      "summary": null,
-      "category": null,
-      "analyzed": 0
+      "sentiment": "正面",
+      "sentiment_score": 0.9,
+      "summary": "周杰倫現身澳洲雪梨出席代言腕錶品牌的見面會與私人酒會，展現親和力與好品味。",
+      "category": "代言",
+      "analyzed": 1
     },
     {
       "id": 3457,
@@ -48392,11 +48392,11 @@
       "snippet": "▲林書豪在周杰倫的貼文底下留言。（圖／翻攝自周杰倫IG） 記者曾筠淇／綜合報導 天王周杰倫22日分享自己參與「帝舵表」（TUDOR）活動的照片，沒想到貼文底下卻出現一則留言，「你嘴巴好像黏住了，不知道怎麼笑嗎？」許多網友留意到帳號名以後，就忍不住笑出來，「全世界真的只有林書豪能嘴周」、「好可愛，當小帳號互罵哈哈哈」。 周杰倫PO文，林書豪開嘴 周杰倫昨日在IG貼出一系列參加「帝舵表」（TUDOR） ...",
       "published_at": "2026-11-22T22:23:00.000Z",
       "collected_at": "2026-11-26 08:49:33",
-      "sentiment": null,
-      "sentiment_score": null,
-      "summary": null,
-      "category": null,
-      "analyzed": 0
+      "sentiment": "正面",
+      "sentiment_score": 0.8,
+      "summary": "林書豪在周杰倫的IG帥照貼文底下幽默留言吐槽，互動逗趣引發網友熱烈討論與笑聲。",
+      "category": "代言",
+      "analyzed": 1
     },
     {
       "id": 3458,
@@ -48406,11 +48406,11 @@
       "snippet": "周杰倫與林書豪兩人私下是交情深厚的好友，時常會互相鬥嘴、互虧，近日林書豪最新一篇貼文在針對 NBA 球星柯瑞（Stephen Curry）的比賽表現進行分析，沒想到竟然又吸引到周杰倫本人留言回應虧「怕沒人留言給你」，讓林書豪忍不住回嗆「你是不是每天沒事做？」再度笑翻眾多網友。",
       "published_at": "2026-11-12T12:59:00.000Z",
       "collected_at": "2026-11-26 08:49:33",
-      "sentiment": null,
-      "sentiment_score": null,
-      "summary": null,
-      "category": null,
-      "analyzed": 0
+      "sentiment": "中性",
+      "sentiment_score": 0.5,
+      "summary": "周杰倫、林書豪社群隔空互嗆笑翻網友！豪哥狠虧周董「你是不是每天沒事做？」",
+      "category": "其他",
+      "analyzed": 1
     },
     {
       "id": 3459,
@@ -48420,11 +48420,11 @@
       "snippet": "也有眼尖粉絲發現，J-Hope為高雄場準備的舞台服裝藏有驚喜，服裝上的燙布圖樣印有台北101、九份、鵝鑾鼻、龍虎塔、龍騰斷橋，以及台中國家歌劇院等台灣知名景點，J-Hope的細心舉動，讓許多ARMY直呼感動。此外，J-Hope也在IG限時動態分享台灣粉絲手持應援牌的照片，上面寫著「J-Hope會愛你一輩子」。",
       "published_at": "2026-11-25T08:55:00.000Z",
       "collected_at": "2026-11-26 08:49:33",
-      "sentiment": null,
-      "sentiment_score": null,
-      "summary": null,
-      "category": null,
-      "analyzed": 0
+      "sentiment": "正面",
+      "sentiment_score": 0.7,
+      "summary": "J-Hope突曬20張高雄照！「台灣限定舞台服」藏巧思 背景音樂竟是周杰倫神曲",
+      "category": "其他",
+      "analyzed": 1
     },
     {
       "id": 3460,
@@ -51112,6 +51112,48 @@
       "sentiment_score": 1,
       "summary": "周杰倫官方宣佈《嘉年華 II》世界巡迴演唱會福州站將於2027年3月舉辦，主題為「幸福」，引發粉絲高度期待與興奮。",
       "category": "演唱會",
+      "analyzed": 1
+    },
+    {
+      "id": 3652,
+      "title": "周杰倫廣州演唱會粉絲擠爆！多人強闖場地保全攔不住 警方緊急介入",
+      "link": "https://tw.news.yahoo.com/%E5%91%A8%E6%9D%B0%E5%80%AB%E5%BB%A3%E5%B7%9E%E6%BC%94%E5%94%B1%E6%9C%83%E7%B2%89%E7%B5%B2%E6%93%A0%E7%88%86-%E5%A4%9A%E4%BA%BA%E5%BC%B7%E9%97%96%E5%A0%B4%E5%9C%B0%E4%BF%9D%E5%85%A8%E6%94%94%E4%B8%8D%E4%BD%8F-%E8%AD%A6%E6%96%B9%E7%B7%8A%E6%80%A5%E4%BB%8B%E5%85%A5-074900524.html",
+      "source": "Tavily (tw.news.yahoo.com)",
+      "snippet": "除了現場演唱會熱度持續延燒，周杰倫近期在數位音樂市場的成績同樣亮眼。Spotify公布2026年台灣年度音樂榜單，他第8度拿下最受歡迎台灣歌手及組合冠軍，再次證明跨世代的音樂影響力；Apple Music日前公布2026年中國大陸年度百大熱門歌曲，周杰倫更憑藉〈晴天〉、〈擱淺〉及〈七里香〉包辦榜單前三名，3首作品發行至今都已超過20年，依然受到大批聽眾喜愛。從演唱會門票開賣前超過254萬人登記想看，到經典歌曲多年後仍霸榜，周杰倫的市場號召力顯然不受時間影響。此次廣州演唱會首場卻發生闖入事件，也讓外界開始關注大型演出現場的人流管理及安全維護。\n\n周杰倫自2000年推出首張個人專輯《Jay》正式出道，至今縱橫華語樂壇26年，從〈可愛女人〉、〈雙截棍〉到〈晴天〉、〈七里香〉，一首首作品陪伴不同世代成長，即使音樂市場不斷變化，新生代歌手接連崛起，他依舊穩坐華語樂壇天王地位。這次睽違10年重返廣州，原本就是歌迷期待已久的重要演出，沒想到首場便發生意外插曲。目前警方已介入處理，後續相關情況仍有待進一步釐清，而接下來12月5日、6日的演出，也讓歌迷更加關注現場秩序與安全措施。 [...] 根據中國媒體報導，演唱會期間有多名網友在社群平台上傳現場影片，畫面中可見有人試圖強行跨越場地圍欄，保全人員發現後立即上前阻止，但現場一度陷入混亂，仍有部分人士成功闖入。一名目擊者受訪時透露，當時保全已經全力阻擋，否則恐怕會有更多人闖入。廣州市天河南派出所也證實警方已介入處理，不過實際闖入人數及後續處置情況，目前尚未對外公布。周杰倫此次「嘉年華」世界巡迴演唱會廣州站，從12月4日至6日一連舉辦3場，這也是他繼2016年「地表最強」巡演後，睽違10年再度在廣州舉辦個人演唱會。由於演唱會消息早已引起高度關注，今年9月正式官宣時，兩大售票平台累計就有超過254萬人登記「想看」，門票競爭相當激烈。演出結束後，場館周邊也湧現大量人潮，廣州地鐵針對鄰近場館的部分車站實施人流管制，足見天王登場帶來的驚人吸引力。\n\n周杰倫傳出近日在廣州演唱會，粉絲擠爆現場甚至還硬闖。（圖／杰威爾提供） [...] # 周杰倫廣州演唱會粉絲擠爆！多人強闖場地保全攔不住 警方緊急介入\n\n周杰倫傳出近日在廣州演唱會，粉絲擠爆現場甚至還硬闖。（圖／杰威爾提供）\n\n天王周杰倫出道26年人氣依舊驚人，暌違10年重返廣州開唱，昨（4日）晚間在天河體育中心舉辦首場演出，沒想到現場竟爆發多人強行闖入事件，即使保全全力阻攔，仍有人成功突破圍欄，驚動警方介入處理。消息曝光後迅速登上微博熱搜，周杰倫演唱會的超強號召力與現場安全問題也引發討論。",
+      "published_at": "Sat, 05 Dec 2026 07:49:00 GMT",
+      "collected_at": "2026-12-06 08:02:36",
+      "sentiment": "中性",
+      "sentiment_score": 0.5,
+      "summary": "周杰倫廣州演唱會人氣爆棚吸引百萬人登記，但首場演出發生粉絲強闖場館的安管插曲，警方已介入處理。",
+      "category": "演唱會",
+      "analyzed": 1
+    },
+    {
+      "id": 3653,
+      "title": "【沒有新歌的唱片行】精華篇 11.07 周杰倫《Jay》發行周年紀念# ...",
+      "link": "https://www.youtube.com/watch?v=KBYi-zE3N84",
+      "source": "Tavily (www.youtube.com)",
+      "snippet": "00:22 DJ Wind / Opening ; 01:13 周杰倫/ 可愛女人 ; 05:37 周杰倫/ 娘子 ; 10:58 周杰倫/ 黑色幽默 ; 16:15 周杰倫/ 星晴",
+      "published_at": "Sun, 15 Nov 2026 08:00:00 GMT",
+      "collected_at": "2026-12-06 08:02:36",
+      "sentiment": "正面",
+      "sentiment_score": 0.8,
+      "summary": "節目紀念周杰倫首張同名專輯《Jay》發行周年，並播放多首經典曲目。",
+      "category": "其他",
+      "analyzed": 1
+    },
+    {
+      "id": 3654,
+      "title": "库库",
+      "link": "https://kuku.baidu.com/landing/tscp_doc/9f6efa1a47234233dae5aae74385219b",
+      "source": "Tavily (kuku.baidu.com)",
+      "snippet": "办公 日常 新建任务 团队 专家 · 技能 · 连接器 资料库 知识广场 自动化任务 远程连接 研报 会议助理 项目 对话 专业办公 教育科研 选择项目 AI 专家 AI 工具 内容由AI生成 请核实重要信息",
+      "published_at": "Wed, 02 Dec 2026 20:00:00 GMT",
+      "collected_at": "2026-12-06 08:02:36",
+      "sentiment": "中性",
+      "sentiment_score": 0.5,
+      "summary": "與周杰倫無實質關聯的AI辦公工具系統頁面內容。",
+      "category": "其他",
       "analyzed": 1
     }
   ],
@@ -54573,6 +54615,17 @@
       "daily_summary": "今日共搜集 50 篇周杰倫相關新聞。",
       "key_events": "周杰倫-太陽之子、周杰伦唱片 - Top 1000件周杰伦唱片 - 2026年12月更新 - 淘宝Taobao｜天猫Tmall、周杰倫結婚11年仍超寵妻！昆凌同框2國際巨星 他「1舉動」低調放閃",
       "created_at": "2026-12-05 08:19:47"
+    },
+    {
+      "id": 257,
+      "report_date": "2026-12-06",
+      "total_articles": 3,
+      "positive_count": 1,
+      "negative_count": 0,
+      "neutral_count": 2,
+      "daily_summary": "今日共搜集 50 篇周杰倫相關新聞。",
+      "key_events": "周杰倫廣州演唱會粉絲擠爆！多人強闖場地保全攔不住 警方緊急介入、【沒有新歌的唱片行】精華篇 11.07 周杰倫《Jay》發行周年紀念# ...、库库",
+      "created_at": "2026-12-06 08:03:06"
     }
   ],
   "notification_logs": [
@@ -58243,11 +58296,25 @@
       "message": "每日報告",
       "status": "成功",
       "sent_at": "2026-12-05 08:19:49"
+    },
+    {
+      "id": 525,
+      "channel": "Line",
+      "message": "每日報告",
+      "status": "成功",
+      "sent_at": "2026-12-06 08:03:07"
+    },
+    {
+      "id": 526,
+      "channel": "Telegram",
+      "message": "每日報告",
+      "status": "成功",
+      "sent_at": "2026-12-06 08:03:09"
     }
   ],
   "_meta": {
-    "nextArticleId": 3652,
-    "nextReportId": 257,
-    "nextLogId": 525
+    "nextArticleId": 3655,
+    "nextReportId": 258,
+    "nextLogId": 527
   }
 }

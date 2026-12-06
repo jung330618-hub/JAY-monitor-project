@@ -1,26 +1,18 @@
 {
   "todayStats": {
-    "total": 7,
-    "positive": 7,
+    "total": 3,
+    "positive": 1,
     "negative": 0,
-    "neutral": 0
+    "neutral": 2
   },
   "allTimeStats": {
-    "total": 3261,
-    "positive": 1198,
-    "negative": 123,
-    "neutral": 1940,
+    "total": 3291,
+    "positive": 1210,
+    "negative": 127,
+    "neutral": 1954,
     "avg_score": 0.64
   },
   "trend": [
-    {
-      "date": "2026-11-21",
-      "total": 23,
-      "positive": 13,
-      "negative": 1,
-      "neutral": 9,
-      "avg_score": 0.66
-    },
     {
       "date": "2026-11-22",
       "total": 87,
@@ -40,10 +32,10 @@
     {
       "date": "2026-11-24",
       "total": 82,
-      "positive": 13,
+      "positive": 15,
       "negative": 0,
-      "neutral": 35,
-      "avg_score": 0.61
+      "neutral": 43,
+      "avg_score": 0.6
     },
     {
       "date": "2026-11-25",
@@ -56,10 +48,10 @@
     {
       "date": "2026-11-26",
       "total": 95,
-      "positive": 44,
-      "negative": 5,
-      "neutral": 29,
-      "avg_score": 0.7
+      "positive": 53,
+      "negative": 9,
+      "neutral": 33,
+      "avg_score": 0.68
     },
     {
       "date": "2026-11-27",
@@ -124,9 +116,59 @@
       "negative": 0,
       "neutral": 0,
       "avg_score": 0.83
+    },
+    {
+      "date": "2026-12-06",
+      "total": 3,
+      "positive": 1,
+      "negative": 0,
+      "neutral": 2,
+      "avg_score": 0.6
     }
   ],
   "recentArticles": [
+    {
+      "id": 3652,
+      "title": "周杰倫廣州演唱會粉絲擠爆！多人強闖場地保全攔不住 警方緊急介入",
+      "link": "https://tw.news.yahoo.com/%E5%91%A8%E6%9D%B0%E5%80%AB%E5%BB%A3%E5%B7%9E%E6%BC%94%E5%94%B1%E6%9C%83%E7%B2%89%E7%B5%B2%E6%93%A0%E7%88%86-%E5%A4%9A%E4%BA%BA%E5%BC%B7%E9%97%96%E5%A0%B4%E5%9C%B0%E4%BF%9D%E5%85%A8%E6%94%94%E4%B8%8D%E4%BD%8F-%E8%AD%A6%E6%96%B9%E7%B7%8A%E6%80%A5%E4%BB%8B%E5%85%A5-074900524.html",
+      "source": "Tavily (tw.news.yahoo.com)",
+      "snippet": "除了現場演唱會熱度持續延燒，周杰倫近期在數位音樂市場的成績同樣亮眼。Spotify公布2026年台灣年度音樂榜單，他第8度拿下最受歡迎台灣歌手及組合冠軍，再次證明跨世代的音樂影響力；Apple Music日前公布2026年中國大陸年度百大熱門歌曲，周杰倫更憑藉〈晴天〉、〈擱淺〉及〈七里香〉包辦榜單前三名，3首作品發行至今都已超過20年，依然受到大批聽眾喜愛。從演唱會門票開賣前超過254萬人登記想看，到經典歌曲多年後仍霸榜，周杰倫的市場號召力顯然不受時間影響。此次廣州演唱會首場卻發生闖入事件，也讓外界開始關注大型演出現場的人流管理及安全維護。\n\n周杰倫自2000年推出首張個人專輯《Jay》正式出道，至今縱橫華語樂壇26年，從〈可愛女人〉、〈雙截棍〉到〈晴天〉、〈七里香〉，一首首作品陪伴不同世代成長，即使音樂市場不斷變化，新生代歌手接連崛起，他依舊穩坐華語樂壇天王地位。這次睽違10年重返廣州，原本就是歌迷期待已久的重要演出，沒想到首場便發生意外插曲。目前警方已介入處理，後續相關情況仍有待進一步釐清，而接下來12月5日、6日的演出，也讓歌迷更加關注現場秩序與安全措施。 [...] 根據中國媒體報導，演唱會期間有多名網友在社群平台上傳現場影片，畫面中可見有人試圖強行跨越場地圍欄，保全人員發現後立即上前阻止，但現場一度陷入混亂，仍有部分人士成功闖入。一名目擊者受訪時透露，當時保全已經全力阻擋，否則恐怕會有更多人闖入。廣州市天河南派出所也證實警方已介入處理，不過實際闖入人數及後續處置情況，目前尚未對外公布。周杰倫此次「嘉年華」世界巡迴演唱會廣州站，從12月4日至6日一連舉辦3場，這也是他繼2016年「地表最強」巡演後，睽違10年再度在廣州舉辦個人演唱會。由於演唱會消息早已引起高度關注，今年9月正式官宣時，兩大售票平台累計就有超過254萬人登記「想看」，門票競爭相當激烈。演出結束後，場館周邊也湧現大量人潮，廣州地鐵針對鄰近場館的部分車站實施人流管制，足見天王登場帶來的驚人吸引力。\n\n周杰倫傳出近日在廣州演唱會，粉絲擠爆現場甚至還硬闖。（圖／杰威爾提供） [...] # 周杰倫廣州演唱會粉絲擠爆！多人強闖場地保全攔不住 警方緊急介入\n\n周杰倫傳出近日在廣州演唱會，粉絲擠爆現場甚至還硬闖。（圖／杰威爾提供）\n\n天王周杰倫出道26年人氣依舊驚人，暌違10年重返廣州開唱，昨（4日）晚間在天河體育中心舉辦首場演出，沒想到現場竟爆發多人強行闖入事件，即使保全全力阻攔，仍有人成功突破圍欄，驚動警方介入處理。消息曝光後迅速登上微博熱搜，周杰倫演唱會的超強號召力與現場安全問題也引發討論。",
+      "published_at": "Sat, 05 Dec 2026 07:49:00 GMT",
+      "collected_at": "2026-12-06 08:02:36",
+      "sentiment": "中性",
+      "sentiment_score": 0.5,
+      "summary": "周杰倫廣州演唱會人氣爆棚吸引百萬人登記，但首場演出發生粉絲強闖場館的安管插曲，警方已介入處理。",
+      "category": "演唱會",
+      "analyzed": 1
+    },
+    {
+      "id": 3653,
+      "title": "【沒有新歌的唱片行】精華篇 11.07 周杰倫《Jay》發行周年紀念# ...",
+      "link": "https://www.youtube.com/watch?v=KBYi-zE3N84",
+      "source": "Tavily (www.youtube.com)",
+      "snippet": "00:22 DJ Wind / Opening ; 01:13 周杰倫/ 可愛女人 ; 05:37 周杰倫/ 娘子 ; 10:58 周杰倫/ 黑色幽默 ; 16:15 周杰倫/ 星晴",
+      "published_at": "Sun, 15 Nov 2026 08:00:00 GMT",
+      "collected_at": "2026-12-06 08:02:36",
+      "sentiment": "正面",
+      "sentiment_score": 0.8,
+      "summary": "節目紀念周杰倫首張同名專輯《Jay》發行周年，並播放多首經典曲目。",
+      "category": "其他",
+      "analyzed": 1
+    },
+    {
+      "id": 3654,
+      "title": "库库",
+      "link": "https://kuku.baidu.com/landing/tscp_doc/9f6efa1a47234233dae5aae74385219b",
+      "source": "Tavily (kuku.baidu.com)",
+      "snippet": "办公 日常 新建任务 团队 专家 · 技能 · 连接器 资料库 知识广场 自动化任务 远程连接 研报 会议助理 项目 对话 专业办公 教育科研 选择项目 AI 专家 AI 工具 内容由AI生成 请核实重要信息",
+      "published_at": "Wed, 02 Dec 2026 20:00:00 GMT",
+      "collected_at": "2026-12-06 08:02:36",
+      "sentiment": "中性",
+      "sentiment_score": 0.5,
+      "summary": "與周杰倫無實質關聯的AI辦公工具系統頁面內容。",
+      "category": "其他",
+      "analyzed": 1
+    },
     {
       "id": 3645,
       "title": "周杰倫-太陽之子",
@@ -504,62 +546,31 @@
       "summary": "周杰倫與Spotify獨家合作的《最偉大的作品》Enhanced Album已正式上線，為歌迷帶來睽違六年的驚喜。",
       "category": "新歌",
       "analyzed": 1
-    },
-    {
-      "id": 3620,
-      "title": "范特西 - 维基百科，自由的百科全书",
-      "link": "https://zh.wikipedia.org/zh-cn/%E8%8C%83%E7%89%B9%E8%A5%BF",
-      "source": "Tavily (zh.wikipedia.org)",
-      "snippet": "在其他项目中\n\n 维基数据项目\n\n外观\n\n本页使用了标题或全文手工转换\n\n维基百科，自由的百科全书\n\n| 范特西 |\n\n| 周杰伦的录音室专辑 |\n| 发行日期 | 2001年9月14日 |\n| 类型 | 华语流行音乐 |\n| 时长 | 39:30 |\n| 唱片公司 | BMG \"博德曼音乐 (台湾)\") |\n| 制作人 | 周杰伦 |\n| 周杰伦专辑年表 |\n| |  |  |  |  ---  | 周杰伦 \"周杰伦 (专辑)\") （2000年） | 范特西 （2001年） | 范特西Plus （2001年） | |\n\n《范特西》是台湾歌手周杰伦第二张录音室专辑，由台湾博德曼音乐 \"博德曼音乐 (台湾)\")于2001年9月14日发行。专辑名《范特西》来自英文“Fantasy”音译。\n\n## 曲目\n\n[编辑]\n\n全碟作曲：周杰伦　全碟制作人：周杰伦\n\n| CD | [...] | 奖项 | 提名 | 结果 |\n| 最佳流行音乐演唱专辑奖 \"最佳国语专辑奖 (金曲奖)\") | 《范特西》 | 获奖 |\n| 最佳音乐录影带奖 \"最佳音乐录影带奖 (金曲奖)\") | 《开不了口》 | 提名 |\n| 最佳作曲人奖 \"最佳作曲人奖 (金曲奖)\") | 周杰伦〈爱在西元前〉 | 获奖 |\n| 最佳作词人奖 \"最佳作词人奖 (金曲奖)\") | 方文山〈威廉古堡〉 | 获奖 |\n| 方文山〈爱在西元前〉 | 提名 |\n| 方文山〈上海一九四三〉 | 提名 |\n| 最佳编曲人奖 \"最佳编曲人奖 (金曲奖)\") | 锺兴民〈双截棍〉 | 获奖 |\n| 洪敬尧〈威廉古堡〉 | 提名 |\n| 最佳专辑制作人奖 \"最佳专辑制作人奖 (金曲奖)\") | 周杰伦《范特西》 | 获奖 |\n| 最佳国语男演唱人奖 \"最佳国语男歌手奖 (金曲奖)\") | 周杰伦《范特西》 | 提名 |\n\n## 奖项\n\n[编辑] [...] | 录音室专辑 |  杰伦 \"杰伦 (专辑)\")  范特西  八度空间 \"八度空间 (专辑)\")  叶惠美  七里香 \"七里香 (专辑)\")  11月的萧邦  依然范特西  我很忙  魔杰座  跨时代  惊叹号 \"惊叹号 (专辑)\")  12新作  哎呦，不错哦  周杰伦的床边故事  最伟大的作品  太阳之子 \"太阳之子 (专辑)\") |\n| 迷你专辑 |  范特西Plus  寻找周杰伦  霍元甲  黄金甲 |\n| 现场专辑 |  The One演唱会 \"The One演唱会 (周杰伦专辑)\")  无与伦比演唱会  2007世界巡回演唱会  超时代  魔天伦世界巡回演唱会  地表最强世界巡回演唱会 |\n| 原声带专辑 |  不能说的·秘密 电影原声带  天台 电影原声带 \"天台 (电影)\") |\n| 独立单曲 |  千山万水  天地一斗  纽约地铁 \"纽约地铁 (歌曲)\")（样本唱片） |\n| 巡回演唱会 |  范特西  The One  无与伦比  2007世界巡演  超时代  魔天伦  地表最强  嘉年华  嘉年华II |",
-      "published_at": "Sat, 13 Jun 2026 00:00:00 GMT",
-      "collected_at": "2026-12-01 16:32:14",
-      "sentiment": "正面",
-      "sentiment_score": 0.9,
-      "summary": "維基百科條目詳細介紹了周杰倫的第二張錄音室專輯《范特西》，該專輯於2001年發行，並榮獲多項金曲獎，奠定其在華語樂壇的經典地位。",
-      "category": "新歌",
-      "analyzed": 1
-    },
-    {
-      "id": 3621,
-      "title": "JAY CHOU",
-      "link": "https://m.youtube.com/playlist?list=PL2j6RalmiXbpDvcZ3B2A41lylJM0WSVJk",
-      "source": "Tavily (m.youtube.com)",
-      "snippet": "JAY CHOU ; 煙花易冷 · 8.3M views ; 青花瓷 · 31M views ; 夜曲 · 45M views ; 擱淺 · 60M views ; 一路向北 · 39M views",
-      "published_at": "2026-12-01T16:32:05.785Z",
-      "collected_at": "2026-12-01 16:32:14",
-      "sentiment": "正面",
-      "sentiment_score": 0.9,
-      "summary": "此資訊顯示周杰倫多首經典歌曲在YouTube上擁有極高的觀看次數，證明其音樂的持續影響力與受歡迎程度。",
-      "category": "其他",
-      "analyzed": 1
-    },
-    {
-      "id": 3622,
-      "title": "Jay - YouTube",
-      "link": "https://m.youtube.com/playlist?list=PL1rxZjC_nmgPwUV3A4RMUB4i3joev0WFY",
-      "source": "Tavily (m.youtube.com)",
-      "snippet": "About Press Copyright Contact us Creators Advertise Developers Terms Privacy Policy & Safety How YouTube works Test new features © 2026 Google LLC Jay - YouTube",
-      "published_at": "Mon, 23 Nov 2026 16:00:00 GMT",
-      "collected_at": "2026-12-01 16:32:14",
-      "sentiment": "中性",
-      "sentiment_score": 0.5,
-      "summary": "Jay - YouTube",
-      "category": "其他",
-      "analyzed": 1
     }
   ],
   "latestReport": {
-    "id": 256,
-    "report_date": "2026-12-05",
-    "total_articles": 7,
-    "positive_count": 7,
+    "id": 257,
+    "report_date": "2026-12-06",
+    "total_articles": 3,
+    "positive_count": 1,
     "negative_count": 0,
-    "neutral_count": 0,
+    "neutral_count": 2,
     "daily_summary": "今日共搜集 50 篇周杰倫相關新聞。",
-    "key_events": "周杰倫-太陽之子、周杰伦唱片 - Top 1000件周杰伦唱片 - 2026年12月更新 - 淘宝Taobao｜天猫Tmall、周杰倫結婚11年仍超寵妻！昆凌同框2國際巨星 他「1舉動」低調放閃",
-    "created_at": "2026-12-05 08:19:47"
+    "key_events": "周杰倫廣州演唱會粉絲擠爆！多人強闖場地保全攔不住 警方緊急介入、【沒有新歌的唱片行】精華篇 11.07 周杰倫《Jay》發行周年紀念# ...、库库",
+    "created_at": "2026-12-06 08:03:06"
   },
   "recentReports": [
+    {
+      "id": 257,
+      "report_date": "2026-12-06",
+      "total_articles": 3,
+      "positive_count": 1,
+      "negative_count": 0,
+      "neutral_count": 2,
+      "daily_summary": "今日共搜集 50 篇周杰倫相關新聞。",
+      "key_events": "周杰倫廣州演唱會粉絲擠爆！多人強闖場地保全攔不住 警方緊急介入、【沒有新歌的唱片行】精華篇 11.07 周杰倫《Jay》發行周年紀念# ...、库库",
+      "created_at": "2026-12-06 08:03:06"
+    },
     {
       "id": 256,
       "report_date": "2026-12-05",
@@ -629,21 +640,6 @@
       "daily_summary": "今日共搜集 50 篇周杰倫相關新聞。",
       "key_events": "影／周杰倫〈湘女多情〉MV竟是「演唱會片段」 歌迷傻眼超失望 他親曝原因了！ - Yahoo新聞、周杰倫《太陽之子》CD哪裡預購？3大通路連結、簡易流程一目了然| 娛樂 - NOWnews今日新聞、周杰倫《太陽之子》懶人包每日追星時程、專輯預購一次看| 娛樂 - NOWnews今日新聞",
       "created_at": "2026-11-29 07:53:51"
-    },
-    {
-      "id": 250,
-      "report_date": "2026-11-28",
-      "total_articles": 31,
-      "positive_count": 8,
-      "negative_count": 4,
-      "neutral_count": 18,
-      "daily_summary": "周杰倫近期話題不斷，新專輯《太陽之子》成績斐然，數位銷量屢創新高。他與挪威舞團Quick Style合作新歌〈聖徒〉MV引發熱議，女兒們也驚喜現身其中。然而，其新節目《周遊記4》因台北101被標註「中國台北」而引發廣泛爭議。此外，周杰倫獲百大帥哥入圍，並傳出名字將用於新AI晶片，展現其在多領域的影響力。",
-      "key_events": [
-        "新專輯銷售告捷",
-        "《周遊記4》陷爭議",
-        "女兒MV萌現身"
-      ],
-      "created_at": "2026-11-28 08:21:34"
     }
   ]
 }
