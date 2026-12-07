@@ -46600,11 +46600,11 @@
       "snippet": "周杰倫上海大師賽打球獲全場尖叫！ 與阿卡拉茲相見歡還送金色球鞋  鏡週刊Mirror Media",
       "published_at": "2026-10-08T07:00:00.000Z",
       "collected_at": "2026-11-24 10:20:03",
-      "sentiment": null,
-      "sentiment_score": null,
-      "summary": null,
-      "category": null,
-      "analyzed": 0
+      "sentiment": "正面",
+      "sentiment_score": 0.9,
+      "summary": "周杰倫在上海大師賽打球引發全場尖叫，並與網球名將阿卡拉茲相見歡且互贈禮物。",
+      "category": "生活",
+      "analyzed": 1
     },
     {
       "id": 3330,
@@ -46614,11 +46614,11 @@
       "snippet": "Jay Chou 周杰倫【Aurora in July 七月的極光】Official Music Video  YouTube",
       "published_at": "2026-05-19T07:00:00.000Z",
       "collected_at": "2026-11-24 10:20:03",
-      "sentiment": null,
-      "sentiment_score": null,
-      "summary": null,
-      "category": null,
-      "analyzed": 0
+      "sentiment": "正面",
+      "sentiment_score": 0.9,
+      "summary": "周杰倫推出新歌曲《七月的極光》官方音樂錄影帶。",
+      "category": "新歌",
+      "analyzed": 1
     },
     {
       "id": 3331,
@@ -46628,11 +46628,11 @@
       "snippet": "印鈔機再度發威！周杰倫首登鳥巢開唱 吸金14.45億台幣  鏡週刊Mirror Media",
       "published_at": "2026-06-29T07:00:00.000Z",
       "collected_at": "2026-11-24 10:20:03",
-      "sentiment": null,
-      "sentiment_score": null,
-      "summary": null,
-      "category": null,
-      "analyzed": 0
+      "sentiment": "正面",
+      "sentiment_score": 0.95,
+      "summary": "周杰倫首登鳥巢開唱展現強大吸金能力，票房高達14.45億台幣。",
+      "category": "演唱會",
+      "analyzed": 1
     },
     {
       "id": 3332,
@@ -46642,11 +46642,11 @@
       "snippet": "章若楠朝聖周杰倫鳥巢演唱會 「背書包紮麻花辮」秒變迷妹  Yahoo新聞",
       "published_at": "2026-06-27T07:00:00.000Z",
       "collected_at": "2026-11-24 10:20:03",
-      "sentiment": null,
-      "sentiment_score": null,
-      "summary": null,
-      "category": null,
-      "analyzed": 0
+      "sentiment": "正面",
+      "sentiment_score": 0.85,
+      "summary": "演員章若楠化身迷妹造型朝聖周杰倫鳥巢演唱會。",
+      "category": "演唱會",
+      "analyzed": 1
     },
     {
       "id": 3333,
@@ -46656,11 +46656,11 @@
       "snippet": "周杰倫全新巡迴演唱會來了！老搭檔擔任總監　新專輯最後倒數3首未完成  三立新聞",
       "published_at": "2026-02-11T08:00:00.000Z",
       "collected_at": "2026-11-24 10:20:03",
-      "sentiment": null,
-      "sentiment_score": null,
-      "summary": null,
-      "category": null,
-      "analyzed": 0
+      "sentiment": "正面",
+      "sentiment_score": 0.9,
+      "summary": "周杰倫即將舉辦全新巡迴演唱會，新專輯也正如火如荼地進行最後製作階段。",
+      "category": "演唱會",
+      "analyzed": 1
     },
     {
       "id": 3334,
@@ -46670,11 +46670,11 @@
       "snippet": "周杰倫《七里香》22週年！演唱會永遠不能點 背後驚人原因曝光  TVBS新聞網",
       "published_at": "2026-08-03T07:00:00.000Z",
       "collected_at": "2026-11-24 10:20:03",
-      "sentiment": null,
-      "sentiment_score": null,
-      "summary": null,
-      "category": null,
-      "analyzed": 0
+      "sentiment": "正面",
+      "sentiment_score": 0.7,
+      "summary": "周杰倫經典歌曲《七里香》迎來22週年，演唱會無法點唱的驚人原因曝光引發關注。",
+      "category": "演唱會",
+      "analyzed": 1
     },
     {
       "id": 3335,
@@ -46684,11 +46684,11 @@
       "snippet": "周杰倫《嘉年華II》杭州登場 製作成本超過5億台幣 吸引15萬人搶看  鏡週刊Mirror Media",
       "published_at": "2026-04-03T07:00:00.000Z",
       "collected_at": "2026-11-24 10:20:03",
-      "sentiment": null,
-      "sentiment_score": null,
-      "summary": null,
-      "category": null,
-      "analyzed": 0
+      "sentiment": "正面",
+      "sentiment_score": 0.9,
+      "summary": "周杰倫《嘉年華II》杭州演唱會盛大登場，製作成本破5億台幣並吸引15萬人次觀賞。",
+      "category": "演唱會",
+      "analyzed": 1
     },
     {
       "id": 3336,
@@ -46698,11 +46698,11 @@
       "snippet": "等了半年...周杰倫演唱會真的來了！ 4月正式起跑「首站地點曝光」  LINE TODAY",
       "published_at": "2026-02-13T08:00:00.000Z",
       "collected_at": "2026-11-24 10:20:03",
-      "sentiment": null,
-      "sentiment_score": null,
-      "summary": null,
-      "category": null,
-      "analyzed": 0
+      "sentiment": "正面",
+      "sentiment_score": 0.9,
+      "summary": "周杰倫演唱會確定於4月正式起跑，首站地點已曝光。",
+      "category": "演唱會",
+      "analyzed": 1
     },
     {
       "id": 3337,
@@ -46712,11 +46712,11 @@
       "snippet": "豪砸5億開唱！周杰倫杭州「14米機甲」震撼曝光　小女兒Jacinda塞車急瘋狂喊：「他說要等我耶！」  鏡週刊Mirror Media",
       "published_at": "2026-04-03T07:00:00.000Z",
       "collected_at": "2026-11-24 10:20:03",
-      "sentiment": null,
-      "sentiment_score": null,
-      "summary": null,
-      "category": null,
-      "analyzed": 0
+      "sentiment": "中性",
+      "sentiment_score": 0.5,
+      "summary": "豪砸5億開唱！周杰倫杭州「14米機甲」震撼曝光　小女兒Jacinda塞車急瘋狂喊：「他說要等我耶！」 - 鏡週刊Mirror Media",
+      "category": "其他",
+      "analyzed": 1
     },
     {
       "id": 3338,
@@ -46726,11 +46726,11 @@
       "snippet": "師徒世紀破冰？ 周杰倫現蹤吳宗憲演唱會  噓！星聞",
       "published_at": "2026-03-28T07:00:00.000Z",
       "collected_at": "2026-11-24 10:20:03",
-      "sentiment": null,
-      "sentiment_score": null,
-      "summary": null,
-      "category": null,
-      "analyzed": 0
+      "sentiment": "中性",
+      "sentiment_score": 0.6,
+      "summary": "師徒世紀破冰？ 周杰倫現蹤吳宗憲演唱會 - 噓！星聞",
+      "category": "演唱會",
+      "analyzed": 1
     },
     {
       "id": 3339,
@@ -46740,11 +46740,11 @@
       "snippet": "周杰倫、GD再度同框！現身BIGBANG大巨蛋演唱會 4人後台合照曝光  FTNN 新聞網",
       "published_at": "2026-10-10T07:00:00.000Z",
       "collected_at": "2026-11-24 10:20:03",
-      "sentiment": null,
-      "sentiment_score": null,
-      "summary": null,
-      "category": null,
-      "analyzed": 0
+      "sentiment": "正面",
+      "sentiment_score": 0.9,
+      "summary": "周杰倫與GD再度同框現身大巨蛋演唱會，後台合照曝光引發關注。",
+      "category": "演唱會",
+      "analyzed": 1
     },
     {
       "id": 3340,
@@ -46754,11 +46754,11 @@
       "snippet": "黃曉明1句話惹議 周杰倫演唱會狂讚昆凌 遭轟大男人  世界新聞網",
       "published_at": "2026-06-29T07:00:00.000Z",
       "collected_at": "2026-11-24 10:20:03",
-      "sentiment": null,
-      "sentiment_score": null,
-      "summary": null,
-      "category": null,
-      "analyzed": 0
+      "sentiment": "負面",
+      "sentiment_score": 0.3,
+      "summary": "周杰倫在演唱會上稱讚昆凌的言論遭外界批評為大男人。",
+      "category": "爭議",
+      "analyzed": 1
     },
     {
       "id": 3341,
@@ -46768,11 +46768,11 @@
       "snippet": "周杰倫開唱豪砸5億創紀錄　震撼場面曝光  鏡週刊Mirror Media",
       "published_at": "2026-04-04T07:00:00.000Z",
       "collected_at": "2026-11-24 10:20:03",
-      "sentiment": null,
-      "sentiment_score": null,
-      "summary": null,
-      "category": null,
-      "analyzed": 0
+      "sentiment": "中性",
+      "sentiment_score": 0.5,
+      "summary": "周杰倫開唱豪砸5億創紀錄　震撼場面曝光 - 鏡週刊Mirror Media",
+      "category": "其他",
+      "analyzed": 1
     },
     {
       "id": 3342,
@@ -46782,11 +46782,11 @@
       "snippet": "周杰倫發片五月天超挺！阿信、怪獸一搭一唱　演唱會直接幫忙廣告  三立新聞",
       "published_at": "2026-03-26T07:00:00.000Z",
       "collected_at": "2026-11-24 10:20:03",
-      "sentiment": null,
-      "sentiment_score": null,
-      "summary": null,
-      "category": null,
-      "analyzed": 0
+      "sentiment": "中性",
+      "sentiment_score": 0.6,
+      "summary": "周杰倫發片五月天超挺！阿信、怪獸一搭一唱　演唱會直接幫忙廣告 - 三立新聞",
+      "category": "演唱會",
+      "analyzed": 1
     },
     {
       "id": 3343,
@@ -46796,11 +46796,11 @@
       "snippet": "澳門日報電子版  澳門日報",
       "published_at": "2026-06-30T07:00:00.000Z",
       "collected_at": "2026-11-24 10:20:03",
-      "sentiment": null,
-      "sentiment_score": null,
-      "summary": null,
-      "category": null,
-      "analyzed": 0
+      "sentiment": "中性",
+      "sentiment_score": 0.5,
+      "summary": "關於周杰倫的澳門日報電子版新聞資訊。",
+      "category": "其他",
+      "analyzed": 1
     },
     {
       "id": 3344,
@@ -46810,11 +46810,11 @@
       "snippet": "周杰倫大巨蛋演唱會落幕逾1年 粉絲突收「黃牛票調查公文」傻眼  TVBS新聞網",
       "published_at": "2026-01-08T08:00:00.000Z",
       "collected_at": "2026-11-24 10:20:03",
-      "sentiment": null,
-      "sentiment_score": null,
-      "summary": null,
-      "category": null,
-      "analyzed": 0
+      "sentiment": "中性",
+      "sentiment_score": 0.6,
+      "summary": "周杰倫大巨蛋演唱會落幕逾1年 粉絲突收「黃牛票調查公文」傻眼 - TVBS新聞網",
+      "category": "演唱會",
+      "analyzed": 1
     },
     {
       "id": 3345,
@@ -46824,11 +46824,11 @@
       "snippet": "山寨周杰倫開演唱會還接代言！杰威爾緊急回應11字　網：杰倫宇宙太強大  三立娛樂星聞",
       "published_at": "2025-12-20T08:00:00.000Z",
       "collected_at": "2026-11-24 10:20:03",
-      "sentiment": null,
-      "sentiment_score": null,
-      "summary": null,
-      "category": null,
-      "analyzed": 0
+      "sentiment": "中性",
+      "sentiment_score": 0.6,
+      "summary": "山寨周杰倫開演唱會還接代言！杰威爾緊急回應11字　網：杰倫宇宙太強大 - 三立娛樂星聞",
+      "category": "演唱會",
+      "analyzed": 1
     },
     {
       "id": 3346,
@@ -46838,11 +46838,11 @@
       "snippet": "看完周杰倫演唱會1年！他曝收文化局公文「遭檢舉黃牛」 釣一排苦主| 華視新聞  LINE TODAY",
       "published_at": "2026-01-09T08:00:00.000Z",
       "collected_at": "2026-11-24 10:20:03",
-      "sentiment": null,
-      "sentiment_score": null,
-      "summary": null,
-      "category": null,
-      "analyzed": 0
+      "sentiment": "中性",
+      "sentiment_score": 0.6,
+      "summary": "看完周杰倫演唱會1年！他曝收文化局公文「遭檢舉黃牛」 釣一排苦主| 華視新聞 - LINE TODAY",
+      "category": "演唱會",
+      "analyzed": 1
     },
     {
       "id": 3347,
@@ -46852,11 +46852,11 @@
       "snippet": "周杰倫演唱會紀念收藏卡1/21限量上市！超稀有親簽卡、兌換卡以及獨家花絮卡，趕緊帶回家- 社會新聞  PChome Online 新聞",
       "published_at": "2026-01-21T08:00:00.000Z",
       "collected_at": "2026-11-24 10:20:03",
-      "sentiment": null,
-      "sentiment_score": null,
-      "summary": null,
-      "category": null,
-      "analyzed": 0
+      "sentiment": "中性",
+      "sentiment_score": 0.6,
+      "summary": "周杰倫演唱會紀念收藏卡1/21限量上市！超稀有親簽卡、兌換卡以及獨家花絮卡，趕緊帶回家- 社會新聞 - PChome Online 新聞",
+      "category": "演唱會",
+      "analyzed": 1
     },
     {
       "id": 3348,
@@ -46866,11 +46866,11 @@
       "snippet": "看周杰倫演唱會收公文「被誤當黃牛」　文化局：可提出佐證釐清  ETtoday新聞雲",
       "published_at": "2026-01-09T08:00:00.000Z",
       "collected_at": "2026-11-24 10:20:03",
-      "sentiment": null,
-      "sentiment_score": null,
-      "summary": null,
-      "category": null,
-      "analyzed": 0
+      "sentiment": "中性",
+      "sentiment_score": 0.5,
+      "summary": "民眾因看周杰倫演唱會收到公文被誤認為黃牛，文化局表示可提出佐證來釐清。",
+      "category": "演唱會",
+      "analyzed": 1
     },
     {
       "id": 3349,
@@ -46880,11 +46880,11 @@
       "snippet": "兩人涉管有逾千張周杰倫演唱會假門票 還押待轉交區院審理 (17:54) - 20260410 - 港聞  明報新聞網",
       "published_at": "2026-04-10T07:00:00.000Z",
       "collected_at": "2026-11-24 10:20:03",
-      "sentiment": null,
-      "sentiment_score": null,
-      "summary": null,
-      "category": null,
-      "analyzed": 0
+      "sentiment": "中性",
+      "sentiment_score": 0.6,
+      "summary": "兩人涉管有逾千張周杰倫演唱會假門票 還押待轉交區院審理 (17:54) - 20260410 - 港聞 - 明報新聞網",
+      "category": "演唱會",
+      "analyzed": 1
     },
     {
       "id": 3350,
@@ -46894,11 +46894,11 @@
       "snippet": "看周杰倫演唱會1年後竟遭查黃牛票！網釣一排苦主轟文化局擾民  TVBS新聞網",
       "published_at": "2026-01-08T08:00:00.000Z",
       "collected_at": "2026-11-24 10:20:03",
-      "sentiment": null,
-      "sentiment_score": null,
-      "summary": null,
-      "category": null,
-      "analyzed": 0
+      "sentiment": "中性",
+      "sentiment_score": 0.6,
+      "summary": "看周杰倫演唱會1年後竟遭查黃牛票！網釣一排苦主轟文化局擾民 - TVBS新聞網",
+      "category": "演唱會",
+      "analyzed": 1
     },
     {
       "id": 3351,
@@ -51155,6 +51155,118 @@
       "summary": "與周杰倫無實質關聯的AI辦公工具系統頁面內容。",
       "category": "其他",
       "analyzed": 1
+    },
+    {
+      "id": 3655,
+      "title": "NeonMusic on Instagram: \"Jay Chou Jie Lun / 周杰倫 - Children of the Sun 太陽之子 CD Jay Chou's sixteenth album. Released in 2026. N…\"",
+      "link": "https://www.instagram.com/p/DgcgWYZEsD0",
+      "source": "Tavily (www.instagram.com)",
+      "snippet": "# NeonMusic on Instagram: \"Jay Chou Jie Lun / 周杰倫 - Children of the Sun 太陽之子 CD Jay Chou's sixteenth album. Released in 2026. N…\"\n\nJay Chou Jie Lun / 周杰倫 - Children of the Sun 太陽之子 CD\nJay Chou's sixteenth album. Released in 2026. Notable songs include \"I Do\", \"那天下雨了\", \"女兒殿下\" and more. Featuring the Japan initial first pressing CD which includes the Limited Album Cover Sticker.\n\n (Storefront Link)\n.\n.\n.\n.\n#cd #vinylrecords  #recordstore  #jaychou #周杰倫 [...] [Image: Photo by NeonMusic on December 02, 2026.]\n\n[Image: Photo by NeonMusic on December 02, 2026. May be an image of poster, record and text.]\n\n[Image: Photo by NeonMusic on December 02, 2026. May be an image of record and text.]\n\n- Author: @neonmusicig (NeonMusic)\n- Posted: 2026-12-02T12:00:02+00:00\n- Type: carousel_container\n- Hashtags: #cd #vinylrecords #recordstore #jaychou #周杰倫\n- Likes: 4\n- Comments: 0\n- Slides: 2",
+      "published_at": "Wed, 02 Dec 2026 12:00:02 GMT",
+      "collected_at": "2026-12-07 08:50:48",
+      "sentiment": "正面",
+      "sentiment_score": 0.8,
+      "summary": "音樂商店發布周杰倫第16張專輯《太陽之子》實體CD與日本初回盤的販售資訊。",
+      "category": "新歌",
+      "analyzed": 1
+    },
+    {
+      "id": 3656,
+      "title": "周杰伦太阳之子 - YouTube",
+      "link": "https://m.youtube.com/playlist?list=PLIHZ3zi25h2Up732cwxN6S486FvazZksH",
+      "source": "Tavily (m.youtube.com)",
+      "snippet": "About Press Copyright Contact us Creators Advertise Developers Terms Privacy Policy & Safety How YouTube works Test new features © 2026 Google LLC 周杰伦太阳之子 - YouTube",
+      "published_at": "2026-12-07T08:50:30.897Z",
+      "collected_at": "2026-12-07 08:50:48",
+      "sentiment": "中性",
+      "sentiment_score": 0.5,
+      "summary": "YouTube平台上關於周杰倫的影片連結與基本資訊。",
+      "category": "其他",
+      "analyzed": 1
+    },
+    {
+      "id": 3657,
+      "title": "JAY CHOU周杰倫 新專輯 【太陽之子】-11 淘金小鎮",
+      "link": "https://music.youtube.com/watch?v=ep_BUi1cvwQ&list=PLPyvH8wpizDLfL8nHObKf3M_zesCNAjUl",
+      "source": "Tavily (music.youtube.com)",
+      "snippet": "# JAY CHOU周杰倫 新專輯 【太陽之子】-11 淘金小鎮\n\nJAY CHOU周杰倫 新專輯 【太陽之子】- 第十一首 淘金小鎮\n\n- Author: abbw8776\n- Channel: \n- Published: 2026-03-24\n- View count: 74,776 views\n\n## Related\n\n- \n- \n- \n- \n- \n- \n- \n- \n- \n- \n- \n- \n- \n- \n- \n- \n- \n-",
+      "published_at": "Tue, 24 Mar 2026 00:00:00 GMT",
+      "collected_at": "2026-12-07 08:50:48",
+      "sentiment": "中性",
+      "sentiment_score": 0.5,
+      "summary": "JAY CHOU周杰倫 新專輯 【太陽之子】-11 淘金小鎮",
+      "category": "新歌",
+      "analyzed": 1
+    },
+    {
+      "id": 3658,
+      "title": "@azntojfv on Instagram: \"JayChou 新專輯試聽全記錄！從迷幻到抒情，風格多變。解析每首歌的製作亮點與編排巧思，帶你深入音樂細節，感受周杰倫全新的音樂世界。\"",
+      "link": "https://www.instagram.com/p/Df1sbu4y9uY",
+      "source": "Tavily (www.instagram.com)",
+      "snippet": "# @azntojfv on Instagram: \"JayChou 新專輯試聽全記錄！從迷幻到抒情，風格多變。解析每首歌的製作亮點與編排巧思，帶你深入音樂細節，感受周杰倫全新的音樂世界。\"\n\nJayChou 新專輯試聽全記錄！從迷幻到抒情，風格多變。解析每首歌的製作亮點與編排巧思，帶你深入音樂細節，感受周杰倫全新的音樂世界。\n\n[Image: Photo by @azntojfv on November 17, 2026. May be an image of poster, costume and text.]\n\n- Author: @azntojfv\n- Posted: 2026-11-17T10:15:58+00:00\n- Type: feed\n- Likes: 0\n- Comments: 0",
+      "published_at": "Tue, 17 Nov 2026 10:15:58 GMT",
+      "collected_at": "2026-12-07 08:50:48",
+      "sentiment": "正面",
+      "sentiment_score": 0.9,
+      "summary": "Instagram 貼文分享周杰倫新專輯的試聽全記錄與製作亮點解析，展現多變音樂風格。",
+      "category": "新歌",
+      "analyzed": 1
+    },
+    {
+      "id": 3659,
+      "title": "🎶 周杰倫合集 | Jay Chou Collection - YouTube",
+      "link": "https://m.youtube.com/playlist?list=PLPSsK--9lBWc",
+      "source": "Tavily (m.youtube.com)",
+      "snippet": "About Press Copyright Contact us Creators Advertise Developers Terms Privacy Policy & Safety How YouTube works Test new features © 2026 Google LLC 🎶 周杰倫合集 | Jay Chou Collection - YouTube",
+      "published_at": "2026-12-07T08:50:38.178Z",
+      "collected_at": "2026-12-07 08:50:48",
+      "sentiment": "中性",
+      "sentiment_score": 0.5,
+      "summary": "YouTube上的周杰倫音樂合集頁面與相關平台資訊。",
+      "category": "其他",
+      "analyzed": 1
+    },
+    {
+      "id": 3660,
+      "title": "Jay Chou List of Movies and TV Shows - TV Guide",
+      "link": "https://www.tvguide.com/celebrities/jay-chou/credits/3000275951",
+      "source": "Tavily (www.tvguide.com)",
+      "snippet": "# Jay Chou\n\nBirth Name:\n\nJay Chou\n\nBirth Place:\n\nLinkou, New Taipei City, Taiwan\n\nProfession\n\nSoundtrack, Actor, Director, Writer, Producer, Music department\n\nJay Chou\n\n### Director\n\n2 Credits\n\n##### The Rooftop\n\nThe Rooftop\n\n##### Secret\n\nSecret\n\n### Writer\n\n1 Credit\n\n##### The Rooftop\n\nThe Rooftop\n\n### original story\n\n1 Credit\n\n##### Secret\n\nSecret\n\n### Actor\n\n10 Credits\n\n##### Now You See Me 2\n\nNow You See Me 2\n\n##### The Rooftop\n\nThe Rooftop\n\n##### The Viral Factor\n\nThe Viral Factor [...] ### performer\n\n9 Credits\n\n##### Ice Fantasy\n\nIce Fantasy\n\n##### Now You See Me 2\n\nNow You See Me 2\n\n##### Kung Fu Panda 3\n\nKung Fu Panda 3\n\n##### The Interview\n\nThe Interview\n\n##### The Green Hornet\n\nThe Green Hornet\n\n##### Curse of the Golden Flower\n\nCurse of the Golden Flower\n\n##### Fearless\n\nFearless\n\n##### Initial D\n\nInitial D\n\n##### Hidden Track\n\nHidden Track\n\n### music\n\n3 Credits\n\n##### First Time\n\nFirst Time\n\n##### Spring Fever\n\nSpring Fever\n\n##### Kung Fu Dunk\n\nKung Fu Dunk\n\n### lyrics [...] ### lyrics\n\n1 Credit\n\n##### Secret\n\nSecret\n\n### Composer\n\n2 Credits\n\n##### The Rooftop\n\nThe Rooftop\n\n##### Secret\n\nSecret\n\n### Self\n\n6 Credits\n\n##### J-Style Trip\n\nJ-Style Trip\n\n##### Made in Hollywood\n\nMade in Hollywood\n\n##### Días de cine\n\nDías de cine\n\n##### Jimmy Kimmel Live!\n\nJimmy Kimmel Live!\n\n##### Attack of the Show!\n\nAttack of the Show!\n\n##### Hidden Track\n\nHidden Track\n\n### main title composer\n\n1 Credit\n\n##### Rhythm of the Rain\n\nRhythm of the Rain",
+      "published_at": "Sun, 15 Nov 2026 00:00:00 GMT",
+      "collected_at": "2026-12-07 08:50:48",
+      "sentiment": "中性",
+      "sentiment_score": 0.5,
+      "summary": "TV Guide 網站整理了周杰倫在電影與電視節目中的演藝作品清單，包含導演、演員、編劇及音樂創作等多重身分記錄。",
+      "category": "影視",
+      "analyzed": 1
+    },
+    {
+      "id": 3661,
+      "title": "周杰倫 Jay-MS 歌迷組織 on Facebook: \"杰倫哥昨天首唱了新歌《聖徒》與演唱會必唱的《告白氣球》加上家豪的擊鼓超精彩！\"",
+      "link": "https://www.facebook.com/jaychoums/posts/%E5%91%A8%E6%9D%B0%E4%BC%A6%E6%98%A8%E5%A4%A9%E5%94%B1%E4%BA%86%E6%96%B0%E6%AD%8C%E5%9C%A3%E5%BE%92%E4%B8%8E%E6%BC%94%E5%94%B1%E4%BC%9A%E5%BF%85%E5%94%B1%E7%9A%84%E5%91%8A%E7%99%BD%E6%B0%94%E7%90%83%E5%8A%A0%E4%B8%8A%E5%AE%B6%E8%B1%AA%E7%9A%84%E5%87%BB%E9%BC%93%E8%B6%85%E7%B2%BE%E5%BD%A9jay-chou-%E5%91%A8%E6%9D%B0%E5%80%AB-%E8%A8%B1%E5%AE%B6%E8%B1%AA/1723373672480538",
+      "source": "Tavily (www.facebook.com)",
+      "snippet": "# 周杰倫 Jay-MS 歌迷組織 on Facebook: \"杰倫哥昨天首唱了新歌《聖徒》與演唱會必唱的《告白氣球》加上家豪的擊鼓超精彩！\"\n\n杰倫哥昨天首唱了新歌《聖徒》與演唱會必唱的《告白氣球》加上家豪的擊鼓超精彩！\n\n- Author: 周杰倫 Jay-MS 歌迷組織\n- Posted: 2026-12-05T04:45:35+00:00\n- Reactions: 321\n- Comment count: 7\n- Privacy: Public\n\n## Comments\n\n- 邱淑青: 我爱周杰倫❤️\n- Cheau Huey Sharon Wee: Jay Chou\n- 馮媛臻: 杰倫老師最棒了\n- 黃黎娥: ❤️\n- 馮媛臻: 跟上跟上",
+      "published_at": "Sat, 05 Dec 2026 04:45:35 GMT",
+      "collected_at": "2026-12-07 08:50:48",
+      "sentiment": "正面",
+      "sentiment_score": 0.95,
+      "summary": "周杰倫演唱會首唱新歌《聖徒》與《告白氣球》，歌迷反應熱烈並給予極高評價。",
+      "category": "演唱會",
+      "analyzed": 1
+    },
+    {
+      "id": 3662,
+      "title": "2026年十一月 必聽新歌 🎧 KKBOX華語單曲排行週榜｜甲乙丙丁,總會有人、海屿你、斷送青春愛錯人、跳楼机、會呼吸的痛｜周杰倫、王嘉尔、周興哲、林俊傑、G.E.M.鄧紫棋｜2026十月新歌",
+      "link": "https://www.youtube.com/watch?v=mKSzjyVg0uU",
+      "source": "Tavily (www.youtube.com)",
+      "snippet": "# 2026年十一月 必聽新歌 🎧 KKBOX華語單曲排行週榜｜甲乙丙丁,總會有人、海屿你、斷送青春愛錯人、跳楼机、會呼吸的痛｜周杰倫、王嘉尔、周興哲、林俊傑、G.E.M.鄧紫棋｜2026十月新歌\n\n2026年十一月 必聽新歌 🎧 KKBOX華語單曲排行週榜｜甲乙丙丁,總會有人、海屿你、斷送青春愛錯人、跳楼机、會呼吸的痛｜周杰倫、王嘉尔、周興哲、林俊傑、G.E.M.鄧紫棋｜2026十月新歌\n\n   • 2026年十一月 必聽新歌 🎧 KKBOX華語單曲排行週榜｜甲乙丙丁,總會有人、海屿...\n\n- Author: 4kTQ-music\n- Channel: \n- Published: 2026-11-12\n- View count: 13,410 views\n\n## Related\n\n- \n- \n- \n- \n- \n- \n- \n- \n- \n- \n- \n- \n- \n- \n- \n- \n- \n- \n- \n-",
+      "published_at": "Thu, 12 Nov 2026 00:00:00 GMT",
+      "collected_at": "2026-12-07 08:50:48",
+      "sentiment": "正面",
+      "sentiment_score": 0.7,
+      "summary": "周杰倫的新歌入選2026年11月KKBOX華語單曲排行週榜的必聽新歌推薦。",
+      "category": "新歌",
+      "analyzed": 1
     }
   ],
   "analysis_reports": [
@@ -54626,6 +54738,17 @@
       "daily_summary": "今日共搜集 50 篇周杰倫相關新聞。",
       "key_events": "周杰倫廣州演唱會粉絲擠爆！多人強闖場地保全攔不住 警方緊急介入、【沒有新歌的唱片行】精華篇 11.07 周杰倫《Jay》發行周年紀念# ...、库库",
       "created_at": "2026-12-06 08:03:06"
+    },
+    {
+      "id": 258,
+      "report_date": "2026-12-07",
+      "total_articles": 8,
+      "positive_count": 4,
+      "negative_count": 0,
+      "neutral_count": 4,
+      "daily_summary": "今日共搜集 50 篇周杰倫相關新聞。",
+      "key_events": "NeonMusic on Instagram: \"Jay Chou Jie Lun / 周杰倫 - Children of the Sun 太陽之子 CD Jay Chou's sixteenth album. Released in 2026. N…\"、周杰伦太阳之子 - YouTube、JAY CHOU周杰倫 新專輯 【太陽之子】-11 淘金小鎮",
+      "created_at": "2026-12-07 08:51:17"
     }
   ],
   "notification_logs": [
@@ -58310,11 +58433,25 @@
       "message": "每日報告",
       "status": "成功",
       "sent_at": "2026-12-06 08:03:09"
+    },
+    {
+      "id": 527,
+      "channel": "Line",
+      "message": "每日報告",
+      "status": "成功",
+      "sent_at": "2026-12-07 08:51:17"
+    },
+    {
+      "id": 528,
+      "channel": "Telegram",
+      "message": "每日報告",
+      "status": "成功",
+      "sent_at": "2026-12-07 08:51:18"
     }
   ],
   "_meta": {
-    "nextArticleId": 3655,
-    "nextReportId": 258,
-    "nextLogId": 527
+    "nextArticleId": 3663,
+    "nextReportId": 259,
+    "nextLogId": 529
   }
 }

@@ -1,26 +1,18 @@
 {
   "todayStats": {
-    "total": 3,
-    "positive": 1,
+    "total": 8,
+    "positive": 4,
     "negative": 0,
-    "neutral": 2
+    "neutral": 4
   },
   "allTimeStats": {
-    "total": 3291,
-    "positive": 1210,
-    "negative": 127,
-    "neutral": 1954,
+    "total": 3321,
+    "positive": 1223,
+    "negative": 128,
+    "neutral": 1970,
     "avg_score": 0.64
   },
   "trend": [
-    {
-      "date": "2026-11-22",
-      "total": 87,
-      "positive": 9,
-      "negative": 1,
-      "neutral": 32,
-      "avg_score": 0.57
-    },
     {
       "date": "2026-11-23",
       "total": 18,
@@ -32,10 +24,10 @@
     {
       "date": "2026-11-24",
       "total": 82,
-      "positive": 15,
-      "negative": 0,
-      "neutral": 43,
-      "avg_score": 0.6
+      "positive": 24,
+      "negative": 1,
+      "neutral": 55,
+      "avg_score": 0.62
     },
     {
       "date": "2026-11-25",
@@ -124,9 +116,129 @@
       "negative": 0,
       "neutral": 2,
       "avg_score": 0.6
+    },
+    {
+      "date": "2026-12-07",
+      "total": 8,
+      "positive": 4,
+      "negative": 0,
+      "neutral": 4,
+      "avg_score": 0.67
     }
   ],
   "recentArticles": [
+    {
+      "id": 3655,
+      "title": "NeonMusic on Instagram: \"Jay Chou Jie Lun / 周杰倫 - Children of the Sun 太陽之子 CD Jay Chou's sixteenth album. Released in 2026. N…\"",
+      "link": "https://www.instagram.com/p/DgcgWYZEsD0",
+      "source": "Tavily (www.instagram.com)",
+      "snippet": "# NeonMusic on Instagram: \"Jay Chou Jie Lun / 周杰倫 - Children of the Sun 太陽之子 CD Jay Chou's sixteenth album. Released in 2026. N…\"\n\nJay Chou Jie Lun / 周杰倫 - Children of the Sun 太陽之子 CD\nJay Chou's sixteenth album. Released in 2026. Notable songs include \"I Do\", \"那天下雨了\", \"女兒殿下\" and more. Featuring the Japan initial first pressing CD which includes the Limited Album Cover Sticker.\n\n (Storefront Link)\n.\n.\n.\n.\n#cd #vinylrecords  #recordstore  #jaychou #周杰倫 [...] [Image: Photo by NeonMusic on December 02, 2026.]\n\n[Image: Photo by NeonMusic on December 02, 2026. May be an image of poster, record and text.]\n\n[Image: Photo by NeonMusic on December 02, 2026. May be an image of record and text.]\n\n- Author: @neonmusicig (NeonMusic)\n- Posted: 2026-12-02T12:00:02+00:00\n- Type: carousel_container\n- Hashtags: #cd #vinylrecords #recordstore #jaychou #周杰倫\n- Likes: 4\n- Comments: 0\n- Slides: 2",
+      "published_at": "Wed, 02 Dec 2026 12:00:02 GMT",
+      "collected_at": "2026-12-07 08:50:48",
+      "sentiment": "正面",
+      "sentiment_score": 0.8,
+      "summary": "音樂商店發布周杰倫第16張專輯《太陽之子》實體CD與日本初回盤的販售資訊。",
+      "category": "新歌",
+      "analyzed": 1
+    },
+    {
+      "id": 3656,
+      "title": "周杰伦太阳之子 - YouTube",
+      "link": "https://m.youtube.com/playlist?list=PLIHZ3zi25h2Up732cwxN6S486FvazZksH",
+      "source": "Tavily (m.youtube.com)",
+      "snippet": "About Press Copyright Contact us Creators Advertise Developers Terms Privacy Policy & Safety How YouTube works Test new features © 2026 Google LLC 周杰伦太阳之子 - YouTube",
+      "published_at": "2026-12-07T08:50:30.897Z",
+      "collected_at": "2026-12-07 08:50:48",
+      "sentiment": "中性",
+      "sentiment_score": 0.5,
+      "summary": "YouTube平台上關於周杰倫的影片連結與基本資訊。",
+      "category": "其他",
+      "analyzed": 1
+    },
+    {
+      "id": 3657,
+      "title": "JAY CHOU周杰倫 新專輯 【太陽之子】-11 淘金小鎮",
+      "link": "https://music.youtube.com/watch?v=ep_BUi1cvwQ&list=PLPyvH8wpizDLfL8nHObKf3M_zesCNAjUl",
+      "source": "Tavily (music.youtube.com)",
+      "snippet": "# JAY CHOU周杰倫 新專輯 【太陽之子】-11 淘金小鎮\n\nJAY CHOU周杰倫 新專輯 【太陽之子】- 第十一首 淘金小鎮\n\n- Author: abbw8776\n- Channel: \n- Published: 2026-03-24\n- View count: 74,776 views\n\n## Related\n\n- \n- \n- \n- \n- \n- \n- \n- \n- \n- \n- \n- \n- \n- \n- \n- \n- \n-",
+      "published_at": "Tue, 24 Mar 2026 00:00:00 GMT",
+      "collected_at": "2026-12-07 08:50:48",
+      "sentiment": "中性",
+      "sentiment_score": 0.5,
+      "summary": "JAY CHOU周杰倫 新專輯 【太陽之子】-11 淘金小鎮",
+      "category": "新歌",
+      "analyzed": 1
+    },
+    {
+      "id": 3658,
+      "title": "@azntojfv on Instagram: \"JayChou 新專輯試聽全記錄！從迷幻到抒情，風格多變。解析每首歌的製作亮點與編排巧思，帶你深入音樂細節，感受周杰倫全新的音樂世界。\"",
+      "link": "https://www.instagram.com/p/Df1sbu4y9uY",
+      "source": "Tavily (www.instagram.com)",
+      "snippet": "# @azntojfv on Instagram: \"JayChou 新專輯試聽全記錄！從迷幻到抒情，風格多變。解析每首歌的製作亮點與編排巧思，帶你深入音樂細節，感受周杰倫全新的音樂世界。\"\n\nJayChou 新專輯試聽全記錄！從迷幻到抒情，風格多變。解析每首歌的製作亮點與編排巧思，帶你深入音樂細節，感受周杰倫全新的音樂世界。\n\n[Image: Photo by @azntojfv on November 17, 2026. May be an image of poster, costume and text.]\n\n- Author: @azntojfv\n- Posted: 2026-11-17T10:15:58+00:00\n- Type: feed\n- Likes: 0\n- Comments: 0",
+      "published_at": "Tue, 17 Nov 2026 10:15:58 GMT",
+      "collected_at": "2026-12-07 08:50:48",
+      "sentiment": "正面",
+      "sentiment_score": 0.9,
+      "summary": "Instagram 貼文分享周杰倫新專輯的試聽全記錄與製作亮點解析，展現多變音樂風格。",
+      "category": "新歌",
+      "analyzed": 1
+    },
+    {
+      "id": 3659,
+      "title": "🎶 周杰倫合集 | Jay Chou Collection - YouTube",
+      "link": "https://m.youtube.com/playlist?list=PLPSsK--9lBWc",
+      "source": "Tavily (m.youtube.com)",
+      "snippet": "About Press Copyright Contact us Creators Advertise Developers Terms Privacy Policy & Safety How YouTube works Test new features © 2026 Google LLC 🎶 周杰倫合集 | Jay Chou Collection - YouTube",
+      "published_at": "2026-12-07T08:50:38.178Z",
+      "collected_at": "2026-12-07 08:50:48",
+      "sentiment": "中性",
+      "sentiment_score": 0.5,
+      "summary": "YouTube上的周杰倫音樂合集頁面與相關平台資訊。",
+      "category": "其他",
+      "analyzed": 1
+    },
+    {
+      "id": 3660,
+      "title": "Jay Chou List of Movies and TV Shows - TV Guide",
+      "link": "https://www.tvguide.com/celebrities/jay-chou/credits/3000275951",
+      "source": "Tavily (www.tvguide.com)",
+      "snippet": "# Jay Chou\n\nBirth Name:\n\nJay Chou\n\nBirth Place:\n\nLinkou, New Taipei City, Taiwan\n\nProfession\n\nSoundtrack, Actor, Director, Writer, Producer, Music department\n\nJay Chou\n\n### Director\n\n2 Credits\n\n##### The Rooftop\n\nThe Rooftop\n\n##### Secret\n\nSecret\n\n### Writer\n\n1 Credit\n\n##### The Rooftop\n\nThe Rooftop\n\n### original story\n\n1 Credit\n\n##### Secret\n\nSecret\n\n### Actor\n\n10 Credits\n\n##### Now You See Me 2\n\nNow You See Me 2\n\n##### The Rooftop\n\nThe Rooftop\n\n##### The Viral Factor\n\nThe Viral Factor [...] ### performer\n\n9 Credits\n\n##### Ice Fantasy\n\nIce Fantasy\n\n##### Now You See Me 2\n\nNow You See Me 2\n\n##### Kung Fu Panda 3\n\nKung Fu Panda 3\n\n##### The Interview\n\nThe Interview\n\n##### The Green Hornet\n\nThe Green Hornet\n\n##### Curse of the Golden Flower\n\nCurse of the Golden Flower\n\n##### Fearless\n\nFearless\n\n##### Initial D\n\nInitial D\n\n##### Hidden Track\n\nHidden Track\n\n### music\n\n3 Credits\n\n##### First Time\n\nFirst Time\n\n##### Spring Fever\n\nSpring Fever\n\n##### Kung Fu Dunk\n\nKung Fu Dunk\n\n### lyrics [...] ### lyrics\n\n1 Credit\n\n##### Secret\n\nSecret\n\n### Composer\n\n2 Credits\n\n##### The Rooftop\n\nThe Rooftop\n\n##### Secret\n\nSecret\n\n### Self\n\n6 Credits\n\n##### J-Style Trip\n\nJ-Style Trip\n\n##### Made in Hollywood\n\nMade in Hollywood\n\n##### Días de cine\n\nDías de cine\n\n##### Jimmy Kimmel Live!\n\nJimmy Kimmel Live!\n\n##### Attack of the Show!\n\nAttack of the Show!\n\n##### Hidden Track\n\nHidden Track\n\n### main title composer\n\n1 Credit\n\n##### Rhythm of the Rain\n\nRhythm of the Rain",
+      "published_at": "Sun, 15 Nov 2026 00:00:00 GMT",
+      "collected_at": "2026-12-07 08:50:48",
+      "sentiment": "中性",
+      "sentiment_score": 0.5,
+      "summary": "TV Guide 網站整理了周杰倫在電影與電視節目中的演藝作品清單，包含導演、演員、編劇及音樂創作等多重身分記錄。",
+      "category": "影視",
+      "analyzed": 1
+    },
+    {
+      "id": 3661,
+      "title": "周杰倫 Jay-MS 歌迷組織 on Facebook: \"杰倫哥昨天首唱了新歌《聖徒》與演唱會必唱的《告白氣球》加上家豪的擊鼓超精彩！\"",
+      "link": "https://www.facebook.com/jaychoums/posts/%E5%91%A8%E6%9D%B0%E4%BC%A6%E6%98%A8%E5%A4%A9%E5%94%B1%E4%BA%86%E6%96%B0%E6%AD%8C%E5%9C%A3%E5%BE%92%E4%B8%8E%E6%BC%94%E5%94%B1%E4%BC%9A%E5%BF%85%E5%94%B1%E7%9A%84%E5%91%8A%E7%99%BD%E6%B0%94%E7%90%83%E5%8A%A0%E4%B8%8A%E5%AE%B6%E8%B1%AA%E7%9A%84%E5%87%BB%E9%BC%93%E8%B6%85%E7%B2%BE%E5%BD%A9jay-chou-%E5%91%A8%E6%9D%B0%E5%80%AB-%E8%A8%B1%E5%AE%B6%E8%B1%AA/1723373672480538",
+      "source": "Tavily (www.facebook.com)",
+      "snippet": "# 周杰倫 Jay-MS 歌迷組織 on Facebook: \"杰倫哥昨天首唱了新歌《聖徒》與演唱會必唱的《告白氣球》加上家豪的擊鼓超精彩！\"\n\n杰倫哥昨天首唱了新歌《聖徒》與演唱會必唱的《告白氣球》加上家豪的擊鼓超精彩！\n\n- Author: 周杰倫 Jay-MS 歌迷組織\n- Posted: 2026-12-05T04:45:35+00:00\n- Reactions: 321\n- Comment count: 7\n- Privacy: Public\n\n## Comments\n\n- 邱淑青: 我爱周杰倫❤️\n- Cheau Huey Sharon Wee: Jay Chou\n- 馮媛臻: 杰倫老師最棒了\n- 黃黎娥: ❤️\n- 馮媛臻: 跟上跟上",
+      "published_at": "Sat, 05 Dec 2026 04:45:35 GMT",
+      "collected_at": "2026-12-07 08:50:48",
+      "sentiment": "正面",
+      "sentiment_score": 0.95,
+      "summary": "周杰倫演唱會首唱新歌《聖徒》與《告白氣球》，歌迷反應熱烈並給予極高評價。",
+      "category": "演唱會",
+      "analyzed": 1
+    },
+    {
+      "id": 3662,
+      "title": "2026年十一月 必聽新歌 🎧 KKBOX華語單曲排行週榜｜甲乙丙丁,總會有人、海屿你、斷送青春愛錯人、跳楼机、會呼吸的痛｜周杰倫、王嘉尔、周興哲、林俊傑、G.E.M.鄧紫棋｜2026十月新歌",
+      "link": "https://www.youtube.com/watch?v=mKSzjyVg0uU",
+      "source": "Tavily (www.youtube.com)",
+      "snippet": "# 2026年十一月 必聽新歌 🎧 KKBOX華語單曲排行週榜｜甲乙丙丁,總會有人、海屿你、斷送青春愛錯人、跳楼机、會呼吸的痛｜周杰倫、王嘉尔、周興哲、林俊傑、G.E.M.鄧紫棋｜2026十月新歌\n\n2026年十一月 必聽新歌 🎧 KKBOX華語單曲排行週榜｜甲乙丙丁,總會有人、海屿你、斷送青春愛錯人、跳楼机、會呼吸的痛｜周杰倫、王嘉尔、周興哲、林俊傑、G.E.M.鄧紫棋｜2026十月新歌\n\n   • 2026年十一月 必聽新歌 🎧 KKBOX華語單曲排行週榜｜甲乙丙丁,總會有人、海屿...\n\n- Author: 4kTQ-music\n- Channel: \n- Published: 2026-11-12\n- View count: 13,410 views\n\n## Related\n\n- \n- \n- \n- \n- \n- \n- \n- \n- \n- \n- \n- \n- \n- \n- \n- \n- \n- \n- \n-",
+      "published_at": "Thu, 12 Nov 2026 00:00:00 GMT",
+      "collected_at": "2026-12-07 08:50:48",
+      "sentiment": "正面",
+      "sentiment_score": 0.7,
+      "summary": "周杰倫的新歌入選2026年11月KKBOX華語單曲排行週榜的必聽新歌推薦。",
+      "category": "新歌",
+      "analyzed": 1
+    },
     {
       "id": 3652,
       "title": "周杰倫廣州演唱會粉絲擠爆！多人強闖場地保全攔不住 警方緊急介入",
@@ -434,132 +546,31 @@
       "summary": "網民熱議婚禮影片中出現神似周杰倫與林俊傑的山寨版嘉賓，討論真假難辨的現象。",
       "category": "其他",
       "analyzed": 1
-    },
-    {
-      "id": 3638,
-      "title": "Singer Jay Chou reportedly spends $60,000 on dinner in Australia - VnExpress International",
-      "link": "https://e.vnexpress.net/news/travel/food-recipes/singer-jay-chou-reportedly-spends-60-000-on-dinner-in-australia-5143727.html",
-      "source": "Tavily (e.vnexpress.net)",
-      "snippet": "Chou is known for his love of food and also regularly travels to Japan, particularly Tokyo, to explore its dining scene. His culinary interests span Michelin-starred omakase and teppanyaki restaurants, as well as casual cafes and themed eateries. [...] The 47-year-old singer-songwriter recently shared an Instagram story offering a glimpse of his meal, which featured a Japanese sashimi spread accompanied by four bottles of premium red wine, The Star newspaper reported.\n\nThe wine alone was estimated to be worth between $45,000 and $60,700, according to Chinese-language newspaper Sin Chew Daily.\n\n|  |\n\n| Jay Chou during a luxury party at his wife’s birthday. Photo from his Weibo |\n| Jay Chou at his wife’s birthday party. Photo from his Weibo | [...] Chou is preparing to kick off his Carnival World Tour II in Sydney on Nov. 21 and has been taking time to unwind ahead of the opening show.\n\nHe gathered friends to experience the city's cuisine days before the concert, Hong Kong's Dimsum Daily reported.",
-      "published_at": "Thu, 12 Nov 2026 04:18:59 GMT",
-      "collected_at": "2026-12-02 21:57:19",
-      "sentiment": "正面",
-      "sentiment_score": 0.8,
-      "summary": "周杰倫在澳洲準備演唱會期間，被報導花費高達六萬美元品嚐頂級生魚片與紅酒享用美食放鬆心情。",
-      "category": "生活",
-      "analyzed": 1
-    },
-    {
-      "id": 3639,
-      "title": "For many, Jay Chou's set evokes fond memories of growing up in the 2000s. As one fan put it when speaking with Chou",
-      "link": "https://www.instagram.com/p/DgEdXBXjZ_f",
-      "source": "Tavily (www.instagram.com)",
-      "snippet": "For many, Jay Chou's set evokes fond memories of growing up in the 2000s. As one fan put it when speaking with Chou: “No matter our age, listening to your songs",
-      "published_at": "2026-12-02T21:57:11.971Z",
-      "collected_at": "2026-12-02 21:57:19",
-      "sentiment": "正面",
-      "sentiment_score": 0.9,
-      "summary": "周杰倫的演出喚起了許多粉絲2000年代成長的美好回憶，展現其音樂跨越年齡的共鳴。",
-      "category": "演唱會",
-      "analyzed": 1
-    },
-    {
-      "id": 3640,
-      "title": "Gt Ong 王毅達 on Instagram: \"@jaychou 新MV【湘女多情】上线咯✌️ #周杰伦 #jaychou #周杰伦湘女多情\"",
-      "link": "https://www.instagram.com/p/DgO6crFR0wr",
-      "source": "Tavily (www.instagram.com)",
-      "snippet": "# Gt Ong 王毅達 on Instagram: \"@jaychou 新MV【湘女多情】上线咯✌️ #周杰伦 #jaychou #周杰伦湘女多情\"\n\n@jaychou 新MV【湘女多情】上线咯✌️ #周杰伦 #jaychou #周杰伦湘女多情\n\n[Image: Photo by Gt Ong 王毅達 on November 26, 2026. May be an image of one or more people, bangs, poster and text.] [...] - Author: @adven.gt (Gt Ong 王毅達) (verified)\n- Co-author: @jaychou.id\n- Co-author: @ganlin518\n- Co-author: @jaychou_taiwan.club\n- Posted: 2026-11-27T05:21:00+00:00\n- Type: feed\n- Tagged: @ganlin518, @jaychou, @jaychou.id, @jaychou_taiwan.club\n- Mentions: @jaychou\n- Hashtags: #周杰伦 #jaychou #周杰伦湘女多情\n- Likes: 3\n- Comments: 1",
-      "published_at": "Fri, 27 Nov 2026 05:21:00 GMT",
-      "collected_at": "2026-12-02 21:57:19",
-      "sentiment": "正面",
-      "sentiment_score": 0.8,
-      "summary": "社群平台發布周杰倫新MV【湘女多情】上線的宣傳資訊。",
-      "category": "新歌",
-      "analyzed": 1
-    },
-    {
-      "id": 3615,
-      "title": "周杰倫Jay Chou 【太陽之子】",
-      "link": "https://www.youtube.com/playlist?list=PLaTzWv35FnRk",
-      "source": "Tavily (www.youtube.com)",
-      "snippet": "Jay Chou 周杰倫【Children of the Sun 太陽之子】Official Music Video 周杰倫Jay Chou 10M views • 7 months ago",
-      "published_at": "2026-12-01T16:31:54.006Z",
-      "collected_at": "2026-12-01 16:32:14",
-      "sentiment": "中性",
-      "sentiment_score": 0.5,
-      "summary": "周杰倫Jay Chou 【太陽之子】",
-      "category": "其他",
-      "analyzed": 1
-    },
-    {
-      "id": 3616,
-      "title": "周杰倫《太陽之子》最新MV〈湘女多情〉 空降YouTube 熱播音樂影片日榜第一名",
-      "link": "https://www.threads.com/@benlinmarketingii/post/DgTpMhjktsv/%E5%91%A8%E6%9D%B0%E5%80%AB%E5%A4%AA%E9%99%BD%E4%B9%8B%E5%AD%90%E6%9C%80%E6%96%B0-mv%E6%B9%98%E5%A5%B3%E5%A4%9A%E6%83%85%E7%A9%BA%E9%99%8D-youtube-%E7%86%B1%E6%92%AD%E9%9F%B3%E6%A8%82%E5%BD%B1%E7%89%87%E6%97%A5%E6%A6%9C%E7%AC%AC%E4%B8%80%E5%90%8D%E4%BD%86%E5%B7%B2%E7%B6%93%E9%96%8B%E5%A7%8B%E4%BD%BF%E7%94%A8%E6%BC%94%E5%94%B1%E6%9C%83%E7%95%AB%E9%9D%A2%E4%BA%86%E5%8F%AA%E6%B1%82%E9%82%A3%E5%A4%A9%E4%B8%8B%E9%9B%A8%E4%BA%86%E5%A5%BD%E5%A5%BD%E6%8B%8D%E5%91%A8%E6%9D%B0%E5%80%AB%E6%B9%98%E5%A5%B3%E5%A4%9A%E6%83%85%E4%BD%9C%E8%A9%9E%E6%96%B9%E6%96%87%E5%B1%B1%E4%BD%9C%E6%9B%B2%E5%91%A8%E6%9D%B0%E5%80%AB%E7%B7%A8%E6%9B%B2",
-      "source": "Tavily (www.threads.com)",
-      "snippet": "周杰倫《太陽之子》最新MV〈湘女多情〉 空降YouTube 熱播音樂影片日榜第一名. 但已經開始使用演唱會畫面了只求〈那天下雨了〉好好拍. 周杰倫〈湘女多情〉 作詞｜方文山",
-      "published_at": "2026-12-01T16:31:54.006Z",
-      "collected_at": "2026-12-01 16:32:14",
-      "sentiment": "中性",
-      "sentiment_score": 0.6,
-      "summary": "周杰倫《太陽之子》最新MV〈湘女多情〉 空降YouTube 熱播音樂影片日榜第一名",
-      "category": "演唱會",
-      "analyzed": 1
-    },
-    {
-      "id": 3617,
-      "title": "周杰伦新专辑",
-      "link": "https://m.youtube.com/playlist?list=PL3pHCgU8bMUcDWp83anL8H8_tNKmBYfWP",
-      "source": "Tavily (m.youtube.com)",
-      "snippet": "周杰伦新专辑 · JAY CHOU周杰倫新專輯【太陽之子】-11 淘金小鎮 · JAY CHOU周杰倫新專輯【太陽之子】- 03 那天下雨了 · JAY CHOU周杰倫新專輯【太陽之子】- 07. · JAY CHOU",
-      "published_at": "2026-12-01T16:31:57.763Z",
-      "collected_at": "2026-12-01 16:32:14",
-      "sentiment": "正面",
-      "sentiment_score": 0.95,
-      "summary": "周杰倫發行了名為《太陽之子》的新專輯，並公布了部分曲目。",
-      "category": "新歌",
-      "analyzed": 1
-    },
-    {
-      "id": 3618,
-      "title": "周杰倫《太陽之子》專輯最新MV〈湘女多情〉 空降YouTube 熱播音樂影片 ...",
-      "link": "https://www.instagram.com/p/DgTpLW_p9ci",
-      "source": "Tavily (www.instagram.com)",
-      "snippet": "杰倫哥✌ ☀️哥新專輯【太陽之子】13首歌已經有10首是有MV了的喔！ 還有【那天下雨了】 【聖徒】 【湘女多情】 這三首目前還沒有MV 期待下一支MV來之前大家要繼續",
-      "published_at": "2026-12-01T16:31:57.763Z",
-      "collected_at": "2026-12-01 16:32:14",
-      "sentiment": "正面",
-      "sentiment_score": 0.9,
-      "summary": "周杰倫新專輯《太陽之子》已有10首歌曲推出MV，粉絲們正熱切期待包括〈湘女多情〉在內的其餘三首MV。",
-      "category": "新歌",
-      "analyzed": 1
-    },
-    {
-      "id": 3619,
-      "title": "周杰倫Jay Chou presents [最偉大的作品Greatest Works of Art], the Enhanced Album",
-      "link": "https://open.spotify.com/intl-pt/playlist/37i9dQZF1DXdH7d3yTwmT8",
-      "source": "Tavily (open.spotify.com)",
-      "snippet": "周杰倫與Spotify獨家合作的Enhanced Album已經上線囉！趕快來看看睽違六年的周董帶給大家哪些驚喜! Spotify. 22.955 salvamentos59min 10 s.",
-      "published_at": "Sun, 08 Nov 2026 00:00:00 GMT",
-      "collected_at": "2026-12-01 16:32:14",
-      "sentiment": "正面",
-      "sentiment_score": 0.9,
-      "summary": "周杰倫與Spotify獨家合作的《最偉大的作品》Enhanced Album已正式上線，為歌迷帶來睽違六年的驚喜。",
-      "category": "新歌",
-      "analyzed": 1
     }
   ],
   "latestReport": {
-    "id": 257,
-    "report_date": "2026-12-06",
-    "total_articles": 3,
-    "positive_count": 1,
+    "id": 258,
+    "report_date": "2026-12-07",
+    "total_articles": 8,
+    "positive_count": 4,
     "negative_count": 0,
-    "neutral_count": 2,
+    "neutral_count": 4,
     "daily_summary": "今日共搜集 50 篇周杰倫相關新聞。",
-    "key_events": "周杰倫廣州演唱會粉絲擠爆！多人強闖場地保全攔不住 警方緊急介入、【沒有新歌的唱片行】精華篇 11.07 周杰倫《Jay》發行周年紀念# ...、库库",
-    "created_at": "2026-12-06 08:03:06"
+    "key_events": "NeonMusic on Instagram: \"Jay Chou Jie Lun / 周杰倫 - Children of the Sun 太陽之子 CD Jay Chou's sixteenth album. Released in 2026. N…\"、周杰伦太阳之子 - YouTube、JAY CHOU周杰倫 新專輯 【太陽之子】-11 淘金小鎮",
+    "created_at": "2026-12-07 08:51:17"
   },
   "recentReports": [
+    {
+      "id": 258,
+      "report_date": "2026-12-07",
+      "total_articles": 8,
+      "positive_count": 4,
+      "negative_count": 0,
+      "neutral_count": 4,
+      "daily_summary": "今日共搜集 50 篇周杰倫相關新聞。",
+      "key_events": "NeonMusic on Instagram: \"Jay Chou Jie Lun / 周杰倫 - Children of the Sun 太陽之子 CD Jay Chou's sixteenth album. Released in 2026. N…\"、周杰伦太阳之子 - YouTube、JAY CHOU周杰倫 新專輯 【太陽之子】-11 淘金小鎮",
+      "created_at": "2026-12-07 08:51:17"
+    },
     {
       "id": 257,
       "report_date": "2026-12-06",
@@ -629,17 +640,6 @@
       "daily_summary": "今日共搜集 50 篇周杰倫相關新聞。",
       "key_events": "影／周杰倫〈湘女多情〉MV竟是「演唱會片段」 歌迷傻眼超失望 他親曝原因了！ - FTNN新聞、全世界都在跟周杰倫合照！《太陽之子》氣勢如虹狂賣264萬張 - Yahoo新聞、周杰倫《太陽之子》好聽嗎？網笑：沒開歌詞聽不懂評價1次看| 娛樂 - NOWnews今日新聞",
       "created_at": "2026-11-30 08:55:44"
-    },
-    {
-      "id": 251,
-      "report_date": "2026-11-29",
-      "total_articles": 60,
-      "positive_count": 7,
-      "negative_count": 1,
-      "neutral_count": 22,
-      "daily_summary": "今日共搜集 50 篇周杰倫相關新聞。",
-      "key_events": "影／周杰倫〈湘女多情〉MV竟是「演唱會片段」 歌迷傻眼超失望 他親曝原因了！ - Yahoo新聞、周杰倫《太陽之子》CD哪裡預購？3大通路連結、簡易流程一目了然| 娛樂 - NOWnews今日新聞、周杰倫《太陽之子》懶人包每日追星時程、專輯預購一次看| 娛樂 - NOWnews今日新聞",
-      "created_at": "2026-11-29 07:53:51"
     }
   ]
 }
