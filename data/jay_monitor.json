@@ -44906,11 +44906,11 @@
       "snippet": "周杰倫一家5口暖舉曝光！昆凌親手畫1物「認養長頸鹿夫妻」　園方2度發聲致謝  鏡週刊Mirror Media",
       "published_at": "2026-10-14T07:00:00.000Z",
       "collected_at": "2026-11-22 07:20:14",
-      "sentiment": null,
-      "sentiment_score": null,
-      "summary": null,
-      "category": null,
-      "analyzed": 0
+      "sentiment": "正面",
+      "sentiment_score": 0.9,
+      "summary": "周杰倫一家5口愛心認養長頸鹿夫妻，昆凌親手繪製作品，獲園方兩度發文致謝。",
+      "category": "生活",
+      "analyzed": 1
     },
     {
       "id": 3209,
@@ -44920,11 +44920,11 @@
       "snippet": "BIGBANG狂讚鳳梨酥　幕後推手竟是昆凌  鏡週刊Mirror Media",
       "published_at": "2026-10-09T07:00:00.000Z",
       "collected_at": "2026-11-22 07:20:14",
-      "sentiment": null,
-      "sentiment_score": null,
-      "summary": null,
-      "category": null,
-      "analyzed": 0
+      "sentiment": "中性",
+      "sentiment_score": 0.5,
+      "summary": "BIGBANG狂讚鳳梨酥　幕後推手竟是昆凌 - 鏡週刊Mirror Media",
+      "category": "生活",
+      "analyzed": 1
     },
     {
       "id": 3210,
@@ -44934,11 +44934,11 @@
       "snippet": "專輯才賣破336萬張！周杰倫「夢幻聯動」國際人氣舞團 粉絲暴動  TVBS新聞網",
       "published_at": "2026-08-20T07:00:00.000Z",
       "collected_at": "2026-11-22 07:20:14",
-      "sentiment": null,
-      "sentiment_score": null,
-      "summary": null,
-      "category": null,
-      "analyzed": 0
+      "sentiment": "正面",
+      "sentiment_score": 0.95,
+      "summary": "周杰倫專輯銷量破336萬張並與國際舞團夢幻聯動，引發粉絲熱烈暴動。",
+      "category": "新歌",
+      "analyzed": 1
     },
     {
       "id": 3211,
@@ -44948,11 +44948,11 @@
       "snippet": "周董粉絲準備！星巴克DREAM PLAZA一週年祭Jay限定杯款、飲品接力登場  自由時報",
       "published_at": "2026-07-26T07:00:00.000Z",
       "collected_at": "2026-11-22 07:20:14",
-      "sentiment": null,
-      "sentiment_score": null,
-      "summary": null,
-      "category": null,
-      "analyzed": 0
+      "sentiment": "正面",
+      "sentiment_score": 0.85,
+      "summary": "星巴克DREAM PLAZA一週年將推出周杰倫Jay限定杯款與飲品，吸引粉絲關注。",
+      "category": "代言",
+      "analyzed": 1
     },
     {
       "id": 3212,
@@ -44962,11 +44962,11 @@
       "snippet": "BIGBANG超愛鳳梨酥　台上炫耀是周董給的  鏡週刊Mirror Media",
       "published_at": "2026-10-11T07:00:00.000Z",
       "collected_at": "2026-11-22 07:20:14",
-      "sentiment": null,
-      "sentiment_score": null,
-      "summary": null,
-      "category": null,
-      "analyzed": 0
+      "sentiment": "正面",
+      "sentiment_score": 0.8,
+      "summary": "韓國男團 BIGBANG 在台上炫耀收到周杰倫送的鳳梨酥，展現兩人好交情與周董的暖心舉動。",
+      "category": "生活",
+      "analyzed": 1
     },
     {
       "id": 3213,
@@ -44976,11 +44976,11 @@
       "snippet": "周董留名新晶片2／「若周杰倫讀大學就沒那麼多精彩音樂」　劉峻誠回成大演講人生正確答案  鏡週刊Mirror Media",
       "published_at": "2026-10-04T07:00:00.000Z",
       "collected_at": "2026-11-22 07:20:14",
-      "sentiment": null,
-      "sentiment_score": null,
-      "summary": null,
-      "category": null,
-      "analyzed": 0
+      "sentiment": "正面",
+      "sentiment_score": 0.8,
+      "summary": "講者在成大演講時表示，若周杰倫當初選擇讀大學，世上可能就會少了很多精彩的音樂，肯定其在音樂領域的成就。",
+      "category": "其他",
+      "analyzed": 1
     },
     {
       "id": 3214,
@@ -44990,11 +44990,11 @@
       "snippet": "影／周杰倫大戰黑手黨搶奪青花瓷！〈西西里〉MV展身手夢回「青蜂俠」  FTNN",
       "published_at": "2026-09-12T07:00:00.000Z",
       "collected_at": "2026-11-22 07:20:14",
-      "sentiment": null,
-      "sentiment_score": null,
-      "summary": null,
-      "category": null,
-      "analyzed": 0
+      "sentiment": "正面",
+      "sentiment_score": 0.9,
+      "summary": "周杰倫新歌〈西西里〉MV結合黑手黨與青花瓷元素，展現精彩身手令粉絲回味經典。",
+      "category": "新歌",
+      "analyzed": 1
     },
     {
       "id": 3215,
@@ -45004,11 +45004,11 @@
       "snippet": "周杰倫被4歲小女兒化妝！一看「驚人成品」險爆粗口　釣出昆凌猛虧  鏡週刊Mirror Media",
       "published_at": "2026-08-16T07:00:00.000Z",
       "collected_at": "2026-11-22 07:20:14",
-      "sentiment": null,
-      "sentiment_score": null,
-      "summary": null,
-      "category": null,
-      "analyzed": 0
+      "sentiment": "正面",
+      "sentiment_score": 0.8,
+      "summary": "周杰倫被4歲小女兒化妝並分享驚人成品，溫馨有趣的家庭互動引起關注與妻子昆凌的調侃。",
+      "category": "生活",
+      "analyzed": 1
     },
     {
       "id": 3216,
@@ -45018,11 +45018,11 @@
       "snippet": "周杰倫 Jay Chou【煙花易冷 Fade Away】Official MV  JUKSY 街星",
       "published_at": "2026-08-17T07:52:10.000Z",
       "collected_at": "2026-11-22 07:20:14",
-      "sentiment": null,
-      "sentiment_score": null,
-      "summary": null,
-      "category": null,
-      "analyzed": 0
+      "sentiment": "中性",
+      "sentiment_score": 0.5,
+      "summary": "周杰倫 Jay Chou【煙花易冷 Fade Away】Official MV - JUKSY 街星",
+      "category": "新歌",
+      "analyzed": 1
     },
     {
       "id": 3217,
@@ -45032,11 +45032,11 @@
       "snippet": "周杰倫轉發「中國歌手」介紹…身分引爭議　中國國台辦回應：真摯情感流露  鏡週刊Mirror Media",
       "published_at": "2026-10-21T07:00:00.000Z",
       "collected_at": "2026-11-22 07:20:14",
-      "sentiment": null,
-      "sentiment_score": null,
-      "summary": null,
-      "category": null,
-      "analyzed": 0
+      "sentiment": "中性",
+      "sentiment_score": 0.4,
+      "summary": "周杰倫轉發「中國歌手」介紹…身分引爭議　中國國台辦回應：真摯情感流露 - 鏡週刊Mirror Media",
+      "category": "其他",
+      "analyzed": 1
     },
     {
       "id": 3218,
@@ -45046,11 +45046,11 @@
       "snippet": "周杰倫認中國知名歌手？ 轉發大師賽影片點讚 惹兩岸網民隔空論戰  星島頭條",
       "published_at": "2026-10-13T07:00:00.000Z",
       "collected_at": "2026-11-22 07:20:14",
-      "sentiment": null,
-      "sentiment_score": null,
-      "summary": null,
-      "category": null,
-      "analyzed": 0
+      "sentiment": "負面",
+      "sentiment_score": 0.3,
+      "summary": "周杰倫轉發大師賽影片並點讚，被部分標籤為「中國知名歌手」而引發兩岸網民的隔空論戰與爭議。",
+      "category": "爭議",
+      "analyzed": 1
     },
     {
       "id": 3219,
@@ -45060,11 +45060,11 @@
       "snippet": "原來周杰倫還懂設計腕錶? 細數周董日常腕錶穿搭造型  ELLE HK",
       "published_at": "2026-10-02T02:23:32.000Z",
       "collected_at": "2026-11-22 07:20:14",
-      "sentiment": null,
-      "sentiment_score": null,
-      "summary": null,
-      "category": null,
-      "analyzed": 0
+      "sentiment": "中性",
+      "sentiment_score": 0.5,
+      "summary": "原來周杰倫還懂設計腕錶? 細數周董日常腕錶穿搭造型 - ELLE HK",
+      "category": "其他",
+      "analyzed": 1
     },
     {
       "id": 3220,
@@ -45074,11 +45074,11 @@
       "snippet": "Starbucks聯乘周杰倫推限定商品！歌詞隨行杯/魔術帽吸管杯/限量音樂筆記本  U Food",
       "published_at": "2026-09-21T07:00:00.000Z",
       "collected_at": "2026-11-22 07:20:14",
-      "sentiment": null,
-      "sentiment_score": null,
-      "summary": null,
-      "category": null,
-      "analyzed": 0
+      "sentiment": "正面",
+      "sentiment_score": 0.8,
+      "summary": "星巴克聯手周杰倫推出多款限定周邊商品，包含歌詞隨行杯與音樂筆記本。",
+      "category": "代言",
+      "analyzed": 1
     },
     {
       "id": 3221,
@@ -45088,11 +45088,11 @@
       "snippet": "跨界夢幻聯動！國際舞團cover周杰倫新歌 宣布驚喜推黑膠唱片  緯來新聞網",
       "published_at": "2026-08-20T07:00:00.000Z",
       "collected_at": "2026-11-22 07:20:14",
-      "sentiment": null,
-      "sentiment_score": null,
-      "summary": null,
-      "category": null,
-      "analyzed": 0
+      "sentiment": "正面",
+      "sentiment_score": 0.9,
+      "summary": "國際舞團跨界Cover周杰倫新歌，並驚喜宣布推出黑膠唱片。",
+      "category": "新歌",
+      "analyzed": 1
     },
     {
       "id": 3222,
@@ -45102,11 +45102,11 @@
       "snippet": "【〈說了再見〉粉絲飄唱「了~~~」 周杰倫忍不住噴笑喊卡XD】 真的太好笑XDDD (#起啵)  Facebook",
       "published_at": "2026-06-30T07:00:00.000Z",
       "collected_at": "2026-11-22 07:20:14",
-      "sentiment": null,
-      "sentiment_score": null,
-      "summary": null,
-      "category": null,
-      "analyzed": 0
+      "sentiment": "中性",
+      "sentiment_score": 0.5,
+      "summary": "【〈說了再見〉粉絲飄唱「了~~~」 周杰倫忍不住噴笑喊卡XD】 真的太好笑XDDD (#起啵) - Facebook",
+      "category": "其他",
+      "analyzed": 1
     },
     {
       "id": 3223,
@@ -45116,11 +45116,11 @@
       "snippet": "直擊／BIGBANG大巨蛋第2晚甜度爆表！GD誇4萬粉絲「可愛」　太陽突喊：謝謝大哥…公開周杰倫送禮內幕  鏡週刊Mirror Media",
       "published_at": "2026-10-11T07:00:00.000Z",
       "collected_at": "2026-11-22 07:20:14",
-      "sentiment": null,
-      "sentiment_score": null,
-      "summary": null,
-      "category": null,
-      "analyzed": 0
+      "sentiment": "正面",
+      "sentiment_score": 0.8,
+      "summary": "BIGBANG成員太陽在演唱會公開感謝周杰倫送禮，展現兩人的好交情。",
+      "category": "演唱會",
+      "analyzed": 1
     },
     {
       "id": 3224,
@@ -45130,11 +45130,11 @@
       "snippet": "星巴克聯乘周杰倫推限定Jay系列！稻香隨行杯/音樂筆記本9.17登場  UHK 港生活",
       "published_at": "2026-09-17T07:00:00.000Z",
       "collected_at": "2026-11-22 07:20:14",
-      "sentiment": null,
-      "sentiment_score": null,
-      "summary": null,
-      "category": null,
-      "analyzed": 0
+      "sentiment": "正面",
+      "sentiment_score": 0.85,
+      "summary": "星巴克與周杰倫合作推出限定Jay系列商品，包含稻香隨行杯與音樂筆記本等周邊。",
+      "category": "代言",
+      "analyzed": 1
     },
     {
       "id": 3225,
@@ -45144,11 +45144,11 @@
       "snippet": "周杰倫現身 BIGBANG 台北大巨蛋演唱會！與 GD、太陽、大聲驚喜同框！  JUKSY 街星",
       "published_at": "2026-10-09T07:00:00.000Z",
       "collected_at": "2026-11-22 07:20:14",
-      "sentiment": null,
-      "sentiment_score": null,
-      "summary": null,
-      "category": null,
-      "analyzed": 0
+      "sentiment": "正面",
+      "sentiment_score": 0.9,
+      "summary": "周杰倫現身台北大巨蛋觀看BIGBANG演唱會，並與GD、太陽、大聲驚喜同框。",
+      "category": "演唱會",
+      "analyzed": 1
     },
     {
       "id": 3226,
@@ -45158,11 +45158,11 @@
       "snippet": "周杰倫新歌〈聖徒〉被挪威舞團相中！Quick Style夢幻聯動《太陽之子》限定黑膠騰開箱- 娛樂新聞  PChome Online 新聞",
       "published_at": "2026-08-20T07:00:00.000Z",
       "collected_at": "2026-11-22 07:20:14",
-      "sentiment": null,
-      "sentiment_score": null,
-      "summary": null,
-      "category": null,
-      "analyzed": 0
+      "sentiment": "正面",
+      "sentiment_score": 0.9,
+      "summary": "周杰倫新歌〈聖徒〉獲挪威知名舞團 Quick Style 青睞並進行夢幻聯動，同步推出限定黑膠唱片。",
+      "category": "新歌",
+      "analyzed": 1
     },
     {
       "id": 3227,
@@ -45172,11 +45172,11 @@
       "snippet": "周杰倫找女兒Jacinda拍MV！工作人員回應  鏡週刊Mirror Media",
       "published_at": "2026-06-15T07:00:00.000Z",
       "collected_at": "2026-11-22 07:20:14",
-      "sentiment": null,
-      "sentiment_score": null,
-      "summary": null,
-      "category": null,
-      "analyzed": 0
+      "sentiment": "正面",
+      "sentiment_score": 0.8,
+      "summary": "周杰倫被傳找女兒Jacinda拍攝MV，引發媒體與工作人員關注。",
+      "category": "影視",
+      "analyzed": 1
     },
     {
       "id": 3228,
@@ -45186,11 +45186,11 @@
       "snippet": "把女兒語音寫成歌！周杰倫新歌MV驚見小周周與小女兒  造咖",
       "published_at": "2026-06-16T07:00:00.000Z",
       "collected_at": "2026-11-22 07:20:14",
-      "sentiment": null,
-      "sentiment_score": null,
-      "summary": null,
-      "category": null,
-      "analyzed": 0
+      "sentiment": "正面",
+      "sentiment_score": 0.9,
+      "summary": "周杰倫將女兒的語音寫進新歌中，MV更驚喜出現兩位女兒的身影。",
+      "category": "新歌",
+      "analyzed": 1
     },
     {
       "id": 3229,
@@ -45200,11 +45200,11 @@
       "snippet": "影／繼蔡依林後...周杰倫也宣布攜手「這家航空公司」 旅遊節目《周遊記》飛機上看得到！  FTNN",
       "published_at": "2026-07-11T07:00:00.000Z",
       "collected_at": "2026-11-22 07:20:14",
-      "sentiment": null,
-      "sentiment_score": null,
-      "summary": null,
-      "category": null,
-      "analyzed": 0
+      "sentiment": "正面",
+      "sentiment_score": 0.8,
+      "summary": "周杰倫宣佈與航空公司合作，其旅遊節目《周遊記》將可在飛機上收看。",
+      "category": "代言",
+      "analyzed": 1
     },
     {
       "id": 3230,
@@ -45214,11 +45214,11 @@
       "snippet": "周杰倫遭影射？狗仔爆天王私生子，杰威爾怒提告  造咖",
       "published_at": "2026-08-06T07:00:00.000Z",
       "collected_at": "2026-11-22 07:20:14",
-      "sentiment": null,
-      "sentiment_score": null,
-      "summary": null,
-      "category": null,
-      "analyzed": 0
+      "sentiment": "負面",
+      "sentiment_score": 0.2,
+      "summary": "狗仔影射周杰倫有私生子，經紀公司杰威爾已憤而提告。",
+      "category": "爭議",
+      "analyzed": 1
     },
     {
       "id": 3231,
@@ -45228,11 +45228,11 @@
       "snippet": "周杰倫首入圍全球百大帥哥！同場遇上 Charlie Puth、台灣還有 Jennie 男孩上榜  COOL-STYLE 潮流生活網",
       "published_at": "2026-09-14T07:00:00.000Z",
       "collected_at": "2026-11-22 07:20:14",
-      "sentiment": null,
-      "sentiment_score": null,
-      "summary": null,
-      "category": null,
-      "analyzed": 0
+      "sentiment": "正面",
+      "sentiment_score": 0.9,
+      "summary": "周杰倫首次入圍全球百大帥哥排行榜，引發關注與討論。",
+      "category": "生活",
+      "analyzed": 1
     },
     {
       "id": 3232,
@@ -46908,11 +46908,11 @@
       "snippet": "「比周杰倫演唱會票還難訂！」　台中議員指控捐贈復康巴士還要排隊  鏡週刊Mirror Media",
       "published_at": "2026-04-09T07:00:00.000Z",
       "collected_at": "2026-11-24 10:20:03",
-      "sentiment": null,
-      "sentiment_score": null,
-      "summary": null,
-      "category": null,
-      "analyzed": 0
+      "sentiment": "中性",
+      "sentiment_score": 0.5,
+      "summary": "新聞借用周杰倫演唱會門票難買的熱度，報導台中議員指控捐贈復康巴士需要排隊的問題。",
+      "category": "演唱會",
+      "analyzed": 1
     },
     {
       "id": 3352,
@@ -46922,11 +46922,11 @@
       "snippet": "嚇瘋！周杰倫新歌〈說好不哭〉竟找來阿信合唱！原來兩人早就「暗示」過大家？  JUKSY 街星",
       "published_at": "2019-09-16T07:00:00.000Z",
       "collected_at": "2026-11-24 10:20:03",
-      "sentiment": null,
-      "sentiment_score": null,
-      "summary": null,
-      "category": null,
-      "analyzed": 0
+      "sentiment": "正面",
+      "sentiment_score": 0.9,
+      "summary": "周杰倫新歌〈說好不哭〉驚喜找來五月天阿信合唱，引發粉絲熱烈討論與驚嘆。",
+      "category": "新歌",
+      "analyzed": 1
     },
     {
       "id": 3353,
@@ -51267,6 +51267,62 @@
       "summary": "周杰倫的新歌入選2026年11月KKBOX華語單曲排行週榜的必聽新歌推薦。",
       "category": "新歌",
       "analyzed": 1
+    },
+    {
+      "id": 3663,
+      "title": "博客來-周杰倫 / 依然范特西 Still Fantasy 【日本進口盤(SHM-CD+DVD)】(首批封入特典)",
+      "link": "https://www.books.com.tw/products/0020249144",
+      "source": "Tavily (www.books.com.tw)",
+      "snippet": "辦理退換貨時，商品必須是全新狀態與完整包裝(請注意保持商品本體、配件、贈品、保證書、原廠包裝及所有附隨文件或資料的完整性，切勿缺漏任何配件或損毀原廠外盒)。退回商品無法回復原狀者，恐將影響退貨權益或需負擔部分費用。\n\n訂購本商品前請務必詳閱商品退換貨原則。\n\n周杰倫 / 魔杰座 CAPRICORN 【日本進口盤(SHM-CD+DVD)】(首批封入特典)\n\n周杰倫 / 我很忙 JAY CHOU ON THE RUN【日本進口盤(SHM-CD+DVD)】(首批封入特典)\n\n陳華 / Reborn\n\n田馥甄 / 第六張全新專輯 《要去什麼地方》\n\n日版- 周杰倫《太陽之子》日本版(豪華版)\n\n游鴻明 / 下沙 (黑膠)\n\n孫燕姿 / 孫燕姿 Sun YanziNo.13 作品-跳舞的梵谷(黑膠)\n\nLAWA / 《活著的副作用 BORN TO DIE》 透明深紅彩膠\n\nJuice Boy / 所以說永遠多長\n\n派樂黛K9-未確認動物\n\n悠悠UU / 夢悠心境\n\n徐靖Xu Jing / 色彩 COLORS\n\n沈默紳士 / 《Full Heart》EP [...] 無妄合作社 / 「快樂的人在路上走」EP\n\nBEYOND / 海闊天空 (圖片膠)\n\nFEniX / FOREST\n\n戴佩妮 / 雙生火焰TWIN FLAME 演唱會實錄\n\n徐佳瑩 / 第7張全新創作專輯《聲音的隱喻》\n\n森森鈴蘭 Lily Linglan / 破曉前的呢喃\n\n宇宙人 Cosmos People / 《Dear You》日常版\n\n宇宙人 Cosmos People / 《Dear You》精裝布盒版\n\n伍佰 & China Blue / 《Rock Star 1》演唱會精選實錄\n\n周渝民 Vic Chou / BETWEEN DAYS [...] 關於各式音樂播放規格，請見【Q&A音樂播放規格說明】。\n\n使用電腦播放程式請留意：CD曲目的編排是否正確，將視您所使用之播放程式其串連的媒體資料庫所提供的資訊而定。若播放程式所顯示的專輯資訊內容與實際商品有出入，此非商品本身問題，請您可手動更新程式或向程式管理人員反應。\n\n「限量商品購買提醒：因數量有限，若庫存不足時，將無法提供換貨，敬請包涵見諒。」\n\n退換貨說明\n\n請注意！下列商品購買後博客來不提供10天的猶豫期，請務必詳閱商品說明並再次確認確有購買該項商品之需求及意願時始下單購買，有任何疑問並請先聯繫博客來客服詢問：  \n1.易於腐敗、保存期限較短或解約時即將逾期。  \n2.客製化之商品。  \n3.報紙、期刊或雜誌。  \n4.經消費者拆封之影音商品或電腦軟體。  \n5.下載版軟體、資訊及電子書。  \n6.涉及個人衛生，並經消費者拆封之商品，如：內衣褲、刮鬍刀…等。  \n7.藝文展覽票券、藝文表演票券。\n\n非屬上列品項之商品均享有到貨十天的猶豫期﹝含例假日﹞。退回之商品必須於猶豫期內寄回。",
+      "published_at": "Thu, 03 Dec 2026 08:00:00 GMT",
+      "collected_at": "2026-12-08 11:11:14",
+      "sentiment": "中性",
+      "sentiment_score": 0.5,
+      "summary": "博客來網站列出周杰倫多張日本進口盤與黑膠唱片等音樂商品的販售與退換貨規範資訊。",
+      "category": "其他",
+      "analyzed": 1
+    },
+    {
+      "id": 3664,
+      "title": "今年超特別的新增了「音樂雙胞胎」，還有「音樂感情狀態」從已婚到開放式關係等，大家分別是什麼呢？😍 台灣榜單部分，最受歡迎歌手是「周杰倫」，而熱門專輯則由 BTS 奪下，更多台灣、全球大家聆聽的數據，趕快看完內文，再來跟我們分享吧！🔥",
+      "link": "https://www.threads.com/@cool_magazine_taiwan/post/DgeQSP7k4LV/%E4%BB%8A%E5%B9%B4%E8%B6%85%E7%89%B9%E5%88%A5%E7%9A%84%E6%96%B0%E5%A2%9E%E4%BA%86%E9%9F%B3%E6%A8%82%E9%9B%99%E8%83%9E%E8%83%8E%E9%82%84%E6%9C%89%E9%9F%B3%E6%A8%82%E6%84%9F%E6%83%85%E7%8B%80%E6%85%8B%E5%BE%9E%E5%B7%B2%E5%A9%9A%E5%88%B0%E9%96%8B%E6%94%BE%E5%BC%8F%E9%97%9C%E4%BF%82%E7%AD%89%E5%A4%A7%E5%AE%B6%E5%88%86%E5%88%A5%E6%98%AF%E4%BB%80%E9%BA%BC%E5%91%A2%E5%8F%B0%E7%81%A3%E6%A6%9C%E5%96%AE%E9%83%A8%E5%88%86%E6%9C%80%E5%8F%97%E6%AD%A1%E8%BF%8E%E6%AD%8C%E6%89%8B%E6%98%AF%E5%91%A8%E6%9D%B0%E5%80%AB%E8%80%8C%E7%86%B1%E9%96%80%E5%B0%88%E8%BC%AF%E5%89%87%E7%94%B1-bts-%E5%A5%AA%E4%B8%8B%E6%9B%B4%E5%A4%9A%E5%8F%B0%E7%81%A3%E5%85%A8%E7%90%83%E5%A4%A7%E5%AE%B6%E8%81%86%E8%81%BD",
+      "source": "Tavily (www.threads.com)",
+      "snippet": "Home New thread Search Messages Activity Profile Insights Log in More Thread 894 views cool\\_magazine\\_taiwan Spotify 6h 今年超特別的新增了「音樂雙胞胎」，還有「音樂感情狀態」從已婚到開放式關係等，大家分別是什麼呢？😍 台灣榜單部分，最受歡迎歌手是「周杰倫」，而熱門專輯則由 BTS 奪下，更多台灣、全球大家聆聽的數據，趕快看完內文，再來跟我們分享吧！🔥 Translate 14 1 Log in or sign up for Threads See what people are talking about and join the conversation. Log in with username instead",
+      "published_at": "Thu, 03 Dec 2026 04:18:49 GMT",
+      "collected_at": "2026-12-08 11:11:14",
+      "sentiment": "正面",
+      "sentiment_score": 0.9,
+      "summary": "周杰倫榮登 Spotify 台灣榜單最受歡迎歌手，引發粉絲熱烈討論與分享。",
+      "category": "其他",
+      "analyzed": 1
+    },
+    {
+      "id": 3665,
+      "title": "周杰倫《蘭亭序·武漢·嘉年華II》2027世界巡回演唱會正式官宣！ 🗓 演出日期：2027年4月9日—11日 📍 演出地點：武漢體育中心主體育場 還記得去年9月武漢站終場時, 杰倫哥說過：「希望下一次回到武漢不會太久。」 如今, 這份約定終於在2027年4月如約兌現！ 從一句期待到再次相見, 從一場嘉年華到三天的音樂盛宴。 這一次, 以《蘭亭序》為名, 在江城武漢續寫屬於杰迷與周杰倫的音樂故事。 「無關風月, 我題序等你回。」 一序蘭亭, 三天嘉年華。四月武漢, 讓我們再次相聚, 在熟悉的旋律中萬人合唱, 把等待化作最熱烈的回應！❤️ 這場盛宴, 等你入席！ jaychou #周杰倫 #嘉年華II #蘭亭序武漢 #蘭亭序 #武漢",
+      "link": "https://www.threads.com/@jaychou_jayms/post/DfzX-lUjesF/%E5%91%A8%E6%9D%B0%E5%80%AB%E8%98%AD%E4%BA%AD%E5%BA%8F%E6%AD%A6%E6%BC%A2%E5%98%89%E5%B9%B4%E8%8F%AFii2027%E4%B8%96%E7%95%8C%E5%B7%A1%E5%9B%9E%E6%BC%94%E5%94%B1%E6%9C%83%E6%AD%A3%E5%BC%8F%E5%AE%98%E5%AE%A3-%E6%BC%94%E5%87%BA%E6%97%A5%E6%9C%9F2027%E5%B9%B44%E6%9C%889%E6%97%A511%E6%97%A5-%E6%BC%94%E5%87%BA%E5%9C%B0%E9%BB%9E%E6%AD%A6%E6%BC%A2%E9%AB%94%E8%82%B2%E4%B8%AD%E5%BF%83%E4%B8%BB%E9%AB%94%E8%82%B2%E5%A0%B4%E9%82%84%E8%A8%98%E5%BE%97%E5%8E%BB%E5%B9%B49%E6%9C%88%E6%AD%A6%E6%BC%A2%E7%AB%99%E7%B5%82%E5%A0%B4%E6%99%82-%E6%9D%B0%E5%80%AB%E5%93%A5%E8%AA%AA%E9%81%8E%E5%B8%8C",
+      "source": "Tavily (www.threads.com)",
+      "snippet": "Thread 1.8K views jaychou\\_jayms 11/16/26 周杰倫《蘭亭序·武漢·嘉年華II》2027世界巡回演唱會正式官宣！ 🗓 演出日期：2027年4月9日—11日 📍 演出地點：武漢體育中心主體育場 還記得去年9月武漢站終場時, 杰倫哥說過：「希望下一次回到武漢不會太久。」 如今, 這份約定終於在2027年4月如約兌現！ 從一句期待到再次相見, 從一場嘉年華到三天的音樂盛宴。 這一次, 以《蘭亭序》為名, 在江城武漢續寫屬於杰迷與周杰倫的音樂故事。 「無關風月, 我題序等你回。」 一序蘭亭, 三天嘉年華。四月武漢, 讓我們再次相聚, 在熟悉的旋律中萬人合唱, 把等待化作最熱烈的回應！❤️ 這場盛宴, 等你入席！ jaychou #周杰倫 #嘉年華II #蘭亭序武漢 #蘭亭序 #武漢 Translate 43 1 1 12 Log in or sign up for Threads See what people are talking about and join the conversation. Log in with username instead",
+      "published_at": "Mon, 16 Nov 2026 12:38:43 GMT",
+      "collected_at": "2026-12-08 11:11:14",
+      "sentiment": "正面",
+      "sentiment_score": 0.95,
+      "summary": "周杰倫正式官宣將於2027年4月在武漢舉辦《蘭亭序·武漢·嘉年華II》世界巡回演唱會，兌現與歌迷的約定。",
+      "category": "演唱會",
+      "analyzed": 1
+    },
+    {
+      "id": 3666,
+      "title": "周杰伦下一首新歌：给阿Jay的情书",
+      "link": "https://www.threads.com/@leoja_07/post/Dgm5bhHkWwR/%E5%91%A8%E6%9D%B0%E4%BC%A6%E4%B8%8B%E4%B8%80%E9%A6%96%E6%96%B0%E6%AD%8C%E7%BB%99%E9%98%BFjay%E7%9A%84%E6%83%85%E4%B9%A6",
+      "source": "Tavily (www.threads.com)",
+      "snippet": "Home New thread Search Messages Activity Profile Insights Log in More Thread 472 views leoja\\_07 19h 周杰伦下一首新歌：给阿Jay的情书 Translate Log in or sign up for Threads See what people are talking about and join the conversation. Log in with username instead",
+      "published_at": "Sun, 06 Dec 2026 12:52:17 GMT",
+      "collected_at": "2026-12-08 11:11:14",
+      "sentiment": "正面",
+      "sentiment_score": 0.8,
+      "summary": "社群平台流傳周杰倫下一首新歌可能名為「给阿Jay的情书」，引發粉絲討論與關注。",
+      "category": "新歌",
+      "analyzed": 1
     }
   ],
   "analysis_reports": [
@@ -54749,6 +54805,21 @@
       "daily_summary": "今日共搜集 50 篇周杰倫相關新聞。",
       "key_events": "NeonMusic on Instagram: \"Jay Chou Jie Lun / 周杰倫 - Children of the Sun 太陽之子 CD Jay Chou's sixteenth album. Released in 2026. N…\"、周杰伦太阳之子 - YouTube、JAY CHOU周杰倫 新專輯 【太陽之子】-11 淘金小鎮",
       "created_at": "2026-12-07 08:51:17"
+    },
+    {
+      "id": 259,
+      "report_date": "2026-12-08",
+      "total_articles": 4,
+      "positive_count": 3,
+      "negative_count": 0,
+      "neutral_count": 1,
+      "daily_summary": "周杰倫近期話題不斷，除歡慶出道26週年，全新第16張專輯《太陽之子》全面數位發行，新曲〈湘女多情〉更空降YouTube熱播音樂影片日榜冠軍。此外，「嘉年華II」世界巡迴演唱會正式官宣2027年武漢與福州站行程，引發粉絲熱烈搶票與期待。",
+      "key_events": [
+        "新專輯太陽之子發行",
+        "官宣2027巡演武漢福州站",
+        "歡慶出道26週年紀念"
+      ],
+      "created_at": "2026-12-08 11:15:04"
     }
   ],
   "notification_logs": [
@@ -58447,11 +58518,25 @@
       "message": "每日報告",
       "status": "成功",
       "sent_at": "2026-12-07 08:51:18"
+    },
+    {
+      "id": 529,
+      "channel": "Line",
+      "message": "每日報告",
+      "status": "成功",
+      "sent_at": "2026-12-08 11:15:05"
+    },
+    {
+      "id": 530,
+      "channel": "Telegram",
+      "message": "每日報告",
+      "status": "成功",
+      "sent_at": "2026-12-08 11:15:05"
     }
   ],
   "_meta": {
-    "nextArticleId": 3663,
-    "nextReportId": 259,
-    "nextLogId": 529
+    "nextArticleId": 3667,
+    "nextReportId": 260,
+    "nextLogId": 531
   }
 }
