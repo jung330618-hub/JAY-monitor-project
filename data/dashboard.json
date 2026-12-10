@@ -1,26 +1,18 @@
 {
   "todayStats": {
-    "total": 8,
-    "positive": 5,
+    "total": 6,
+    "positive": 3,
     "negative": 1,
     "neutral": 2
   },
   "allTimeStats": {
-    "total": 3381,
-    "positive": 1268,
-    "negative": 132,
-    "neutral": 1981,
+    "total": 3411,
+    "positive": 1277,
+    "negative": 133,
+    "neutral": 2001,
     "avg_score": 0.64
   },
   "trend": [
-    {
-      "date": "2026-11-25",
-      "total": 12,
-      "positive": 6,
-      "negative": 2,
-      "neutral": 4,
-      "avg_score": 0.64
-    },
     {
       "date": "2026-11-26",
       "total": 95,
@@ -124,9 +116,101 @@
       "negative": 1,
       "neutral": 2,
       "avg_score": 0.61
+    },
+    {
+      "date": "2026-12-10",
+      "total": 6,
+      "positive": 3,
+      "negative": 1,
+      "neutral": 2,
+      "avg_score": 0.63
     }
   ],
   "recentArticles": [
+    {
+      "id": 3675,
+      "title": "周杰倫歌曲大約187首而已（加上原聲帶自己有錄音的 和新專輯）",
+      "link": "https://www.threads.com/@qwertyuiop0813asdfghjkl/post/Df_nKO3Gmv3/%E5%91%A8%E6%9D%B0%E5%80%AB%E6%AD%8C%E6%9B%B2%E5%A4%A7%E7%B4%84187%E9%A6%96%E8%80%8C%E5%B7%B2%E5%8A%A0%E4%B8%8A%E5%8E%9F%E8%81%B2%E5%B8%B6%E8%87%AA%E5%B7%B1%E6%9C%89%E9%8C%84%E9%9F%B3%E7%9A%84-%E5%92%8C%E6%96%B0%E5%B0%88%E8%BC%AF",
+      "source": "Tavily (www.threads.com)",
+      "snippet": "Home New thread Search Messages Activity Profile Insights Log in More Thread 155 views qwertyuiop0813asdfghjkl 11/20/26 周杰倫歌曲大約187首而已（加上原聲帶自己有錄音的 和新專輯） Translate 1 Log in or sign up for Threads See what people are talking about and join the conversation. Log in with username instead",
+      "published_at": "Sat, 21 Nov 2026 06:42:15 GMT",
+      "collected_at": "2026-12-10 14:47:49",
+      "sentiment": "中性",
+      "sentiment_score": 0.5,
+      "summary": "網友在社群平台討論周杰倫至今發行的歌曲總數大約有187首。",
+      "category": "其他",
+      "analyzed": 1
+    },
+    {
+      "id": 3676,
+      "title": "華裔廚師遭圍毆亡！周杰倫痛心發聲 21年前舊歌〈紐約地鐵〉竟藏神巧合",
+      "link": "https://tw.news.yahoo.com/%E8%8F%AF%E8%A3%94%E5%BB%9A%E5%B8%AB%E9%81%AD%E5%9C%8D%E6%AF%86%E4%BA%A1-%E5%91%A8%E6%9D%B0%E5%80%AB%E7%97%9B%E5%BF%83%E7%99%BC%E8%81%B2-21%E5%B9%B4%E5%89%8D%E8%88%8A%E6%AD%8C-%E7%B4%90%E7%B4%84%E5%9C%B0%E9%90%B5-%E7%AB%9F%E8%97%8F%E7%A5%9E%E5%B7%A7%E5%90%88-090500186.html",
+      "source": "Tavily (tw.news.yahoo.com)",
+      "snippet": "# 華裔廚師遭圍毆亡！周杰倫痛心發聲 21年前舊歌〈紐約地鐵〉竟藏神巧合\n有網友發現周杰倫21年前創作的歌曲〈紐約地鐵〉，背景與此次悲劇高度巧合。（圖／翻攝自周杰倫IG）\n\n華裔男子梁傑財11月24日深夜下班搭乘美國紐約地鐵返家途中，遭3名青少年追打與圍毆，經過9天搶救後，仍於本月4日宣告傷重不治，事件震驚整個亞裔社群，亞洲天王周杰倫也為此沉痛發聲。有網友發現，周杰倫21年前創作的歌曲〈紐約地鐵〉，竟然與此次事件背景高度相符，掀起網路熱烈討論。\n\n周杰倫在IG限動寫下16個字痛心發聲，並曬出募款連結呼籲外界協助。（圖／翻攝自IG@jaychou帳號）\n\n周杰倫先是轉發了林書豪的聲援貼文，並在IG限時動態中寫下「請別再傷害這些在異鄉努力生活的人」，同時貼出給梁傑財家屬的募款連結截圖，呼籲大眾伸出援手協助。而在周杰倫發出16字心痛表態後，不少網友隨即聯想到他21年前與作詞人黃俊郎共同創作、未正式收錄在專輯《11月的蕭邦》中的Demo歌曲〈紐約地鐵〉。 [...] 〈紐約地鐵〉的創作靈感源自2000年代紐約華裔遭槍擊事件與美國槍枝暴力問題，描寫離鄉背井的華人在異鄉討生活的心聲，因歌詞意境與此次梁傑財的悲劇處境高度相似，再度引發網友熱議。值得一提的是，這首長約3分08秒的歌曲，編曲中更特別穿插槍聲音效，營造出極具寫實感的壓迫氛圍。周杰倫先前更曾在訪談中透露，當年這首歌其實已經拍過MV，只是相關影像並未完整對外公開。\n\n42歲華人廚師梁傑財遭圍毆慘死，眾人哀悼。（圖／翻攝自X平台 @justinsuntron）\n\n回顧整起事件，梁傑財11月24日深夜下班搭乘紐約地鐵返家時，無故遭到3名非裔青少年追打並圍毆頭部，導致腦部嚴重受創，送醫搶救9天後於本月4日宣告不治。事後警方逮捕涉案青少年，其中竟包含年僅12、13歲的未成年人；這起悲劇也點燃華裔族群與社會大眾的怒火，本月5日便有數千名紐約民眾與華人社區成員走上街頭抗議，要求當局正視亞裔安全問題。此外，包括劉思慕、吳彥祖等多位亞裔與華語圈藝人也陸續發聲聲援，呼籲外界關注亞裔族群在海外的人身安全。\n\n《紐約地鐵》 作詞：黃俊郎 作曲：周杰倫\n\n曼哈頓的夕陽 投射出尊嚴的黃色小調 [...] \n\n對照黯淡 地下道那卑微的咆哮\n\n名利在炫耀 在酒池燃燒\n\n我想要忘掉 我會改變 我會禱告 我會變得重要\n\n咬著牙齒 堅持穿過布魯克林的轉角\n\n我想洗掉回憶裡 那一陣一陣的嘲笑\n\n生存只有一種立場\n\n一塊以我命名的土壤 跟一扇有陽光的窗\n\n我的打拼 是用生命 肩膀的痛\n\n有時夢到 被人開槍 醒來還是害怕\n\n你可知道 我哭的時候絕對不出聲\n\n笑的時候 我會故意越來越大聲\n\n我的故鄉 到底在哪\n\n你可知道 在我的雙腳 只能可以這樣一直走\n\n為了一塊餅 一台車 一個避雨的屋簷\n\n要是倒下去的時候 想要倒在這\n\n我們的天真 只能後退\n\n生存的街 沒有無邪\n\n每個深夜都該學會 用冷笑包圍 痛的懊悔\n\n站在紐約的地下鐵 我的寂寞 更加深邃\n\n這個世界 想要活著 就不要有感覺\n\n異鄉 陌生的香 刺眼的光\n\n小小的床 白色的牆\n\n十字的長廊 排斥的目光 浪潮般的沮喪失望\n\n我爬的方向 應該向著陽光\n\n讓背後的傷趕不上 不會被挫折埋葬\n\n我要更強 我會超出你想像\n\n我不想成為像詩人書裡的一句感傷\n\n我不是好萊塢電影裡面的過場\n\n三立新聞網提醒您：",
+      "published_at": "Wed, 09 Dec 2026 09:05:00 GMT",
+      "collected_at": "2026-12-10 14:47:49",
+      "sentiment": "負面",
+      "sentiment_score": 0.2,
+      "summary": "華裔廚師在紐約地鐵遭圍毆身亡，周杰倫痛心發聲呼籲外界伸出援手，其21年前創作的舊歌〈紐約地鐵〉也因巧合引發熱議。",
+      "category": "其他",
+      "analyzed": 1
+    },
+    {
+      "id": 3677,
+      "title": "Listen to Jay Chou's Bedtime Stories - Album by Jay Chou",
+      "link": "https://open.spotify.com/intl-pl/album/7mVs9ph1XdSbbRNMybmGYT",
+      "source": "Tavily (open.spotify.com)",
+      "snippet": "# Your Library\nCookies\n\nEnglish\n\nResize main navigation \n\nPreview of Spotify\n\nSign up to get unlimited songs and podcasts with occasional ads. No credit card needed.\n\nSign up free\n\n-:--\n\nChange progress \n\n-:--\n\nChange volume \n\nJay Chou's Bedtime Stories\n\nImage 1\n\nAlbum\n# Jay Chou's Bedtime Stories\n\nImage 2: Jay Chou\n\nJay Chou\n\n•2016•\n\n10 songs, 38 min 1 sec\n\nList\n\n#\n\nTitle\n\n1\n\nBedtime StoriesJay Chou\n\n3:45\n\n2\n\nLet's GoJay Chou\n\n4:25\n\n3\n\nA Little BitJay Chou\n\n3:42\n\n4\n\nLover From Previous LifeJay Chou\n\n3:22 [...] \n\n5\n\nHeroJay Chou\n\n3:21\n\n6\n\nShouldn't BeJay Chou, A-Mei Chang\n\n4:51\n\n7\n\nTurkish ice creamJay Chou\n\n3:15\n\n8\n\nLove ConfessionJay Chou\n\n3:35\n\n9\n\nNow You See MeJay Chou\n\n2:55\n\n10\n\nFailure at loveJay Chou\n\n4:45\n\nJune 24, 2016\n\n© 2016 JVR Music International Ltd.\n\n℗ 2016 JVR Music International Ltd.\n\n1 more release\n\n## More by Jay Chou\n\nSee discography\n\nImage 3\n\n11月的蕭邦\n\n2005\n\nImage 4\n\n我很忙\n\n2007\n\nImage 5\n\n七里香\n\n2004\n\nImage 6\n\n魔杰座\n\n2008\n\nImage 7\n\n葉惠美\n\n2003\n\nImage 8\n\n范特西\n\n2001\n\nImage 9\n\n太陽之子\n\n2026 [...] \n\nImage 10\n\n最偉大的作品\n\n2022\n\nImage 11\n\n周杰倫的床邊故事\n\n2016\n\nImage 12\n\n依然范特西\n\n2006\n*",
+      "published_at": "Fri, 04 Dec 2026 08:00:00 GMT",
+      "collected_at": "2026-12-10 14:47:49",
+      "sentiment": "中性",
+      "sentiment_score": 0.5,
+      "summary": "Spotify平台展示周杰倫於2016年發行的專輯《周杰倫的床邊故事》曲目及相關歷年專輯資訊。",
+      "category": "其他",
+      "analyzed": 1
+    },
+    {
+      "id": 3678,
+      "title": "霈霈🌊 on Instagram: \"周杰倫新歌那個搖滾聖徒真的是太經典了，聽完直接靈魂出竅，腦中一直重播這首。 #周杰倫 #搖滾聖徒\"",
+      "link": "https://www.instagram.com/p/Dgjynp8Iz2c",
+      "source": "Tavily (www.instagram.com)",
+      "snippet": "# 霈霈🌊 on Instagram: \"周杰倫新歌那個搖滾聖徒真的是太經典了，聽完直接靈魂出竅，腦中一直重播這首。 #周杰倫 #搖滾聖徒\"\n周杰倫新歌那個搖滾聖徒真的是太經典了，聽完直接靈魂出竅，腦中一直重播這首。\n#周杰倫 #搖滾聖徒\n\n[Image: Photo by 霈霈🌊 on December 04, 2026. May be an image of one or more people, bangs, top, concert and text.]\n- Author: @peipei_chennn (霈霈🌊)\n- Posted: 2026-12-05T07:55:03+00:00\n- Type: feed\n- Hashtags: #周杰倫 #搖滾聖徒\n- Likes: 0\n- Comments: 0",
+      "published_at": "Sat, 05 Dec 2026 07:55:03 GMT",
+      "collected_at": "2026-12-10 14:47:49",
+      "sentiment": "正面",
+      "sentiment_score": 0.95,
+      "summary": "歌迷大讚周杰倫新歌《搖滾聖徒》非常經典，聽完直呼靈魂出竅且腦中不斷重播。",
+      "category": "新歌",
+      "analyzed": 1
+    },
+    {
+      "id": 3679,
+      "title": "周杰倫開始彩排！杭州首站預定三首新歌？ #周杰倫 #周杰倫杭州演唱會 #周杰倫彩排那天下雨了 #那天下雨了（2026）｜劇情介紹",
+      "link": "https://www.iq.com/wiki/zh_tw/album/%E5%91%A8%E6%9D%B0%E5%80%AB%E9%96%8B%E5%A7%8B%E5%BD%A9%E6%8E%92-%E6%9D%AD%E5%B7%9E%E9%A6%96%E7%AB%99%E9%A0%90%E5%AE%9A%E4%B8%89%E9%A6%96%E6%96%B0%E6%AD%8C%EF%BC%9F-%E5%91%A8%E6%9D%B0%E5%80%AB-%E5%91%A8%E6%9D%B0%E5%80%AB%E6%9D%AD%E5%B7%9E%E6%BC%94%E5%94%B1%E6%9C%83-%E5%91%A8%E6%9D%B0%E5%80%AB%E5%BD%A9%E6%8E%92%E9%82%A3%E5%A4%A9%E4%B8%8B%E9%9B%A8%E4%BA%86-%E9%82%A3%E5%A4%A9%E4%B8%8B%E9%9B%A8%E4%BA%86-2026-1fi30r3u83k",
+      "source": "Tavily (www.iq.com)",
+      "snippet": "# 周杰倫開始彩排！杭州首站預定三首新歌？ #周杰倫 #周杰倫杭州演唱會 #周杰倫彩排那天下雨了 #那天下雨了（2026）\n立即觀看\n\n## 一句話摘要（TL;DR）\n\n分級 13+，於 iQIYI 國際站（iq.com）發行，支援 4K 解析度。\n\n## 劇情簡介\n\n周杰倫開始彩排！杭州首站預定三首新歌？ #周杰倫 #周杰倫杭州演唱會 #周杰倫彩排那天下雨了 #那天下雨了 [...] \n\n## 基本資訊\n|  |  |\n|---|---|\n| 劇集名稱 | 周杰倫開始彩排！杭州首站預定三首新歌？ #周杰倫 #周杰倫杭州演唱會 #周杰倫彩排那天下雨了 #那天下雨了 |\n| 是否愛奇藝獨播 | 否 |",
+      "published_at": "Wed, 18 Nov 2026 04:29:16 GMT",
+      "collected_at": "2026-12-10 14:47:49",
+      "sentiment": "正面",
+      "sentiment_score": 0.8,
+      "summary": "周杰倫為杭州演唱會積極彩排，傳出可能將首唱三首新歌。",
+      "category": "演唱會",
+      "analyzed": 1
+    },
+    {
+      "id": 3680,
+      "title": "這話他可太常說了🤣 周杰倫就是新歌太新記不住，老歌太老忘記了🤣",
+      "link": "https://www.threads.com/@laiyigang_19980126/post/DgfKZnhkpBE/%E9%80%99%E8%A9%B1%E4%BB%96%E5%8F%AF%E5%A4%AA%E5%B8%B8%E8%AA%AA%E4%BA%86%E6%96%B0%E6%AD%8C%E5%A4%AA%E6%96%B0%E8%A8%98%E4%B8%8D%E4%BD%8F%E8%80%81%E6%AD%8C%E5%A4%AA%E8%80%81%E5%BF%98%E8%A8%98%E4%BA%86",
+      "source": "Tavily (www.threads.com)",
+      "snippet": "Home New thread Search Messages Activity Profile Insights Log in More Thread 150 views laiyigang\\_19980126 5d 這話他可太常說了🤣 周杰倫就是新歌太新記不住，老歌太老忘記了🤣 Translate 2 Log in or sign up for Threads See what people are talking about and join the conversation. Log in with username instead",
+      "published_at": "Thu, 03 Dec 2026 12:46:39 GMT",
+      "collected_at": "2026-12-10 14:47:49",
+      "sentiment": "正面",
+      "sentiment_score": 0.8,
+      "summary": "粉絲幽默調侃周杰倫常忘記新歌與老歌歌詞的可愛趣事。",
+      "category": "生活",
+      "analyzed": 1
+    },
     {
       "id": 3667,
       "title": "周杰伦太阳之子",
@@ -462,104 +546,31 @@
       "summary": "YouTube平台上整理了周杰倫經典歌曲的觀看次數與熱門作品資訊。",
       "category": "其他",
       "analyzed": 1
-    },
-    {
-      "id": 3646,
-      "title": "周杰伦唱片 - Top 1000件周杰伦唱片 - 2026年12月更新 - 淘宝Taobao｜天猫Tmall",
-      "link": "https://www.taobao.com/list/product/wap/%E5%91%A8%E6%9D%B0%E4%BC%A6%E5%94%B1%E7%89%87.htm",
-      "source": "Tavily (www.taobao.com)",
-      "snippet": "品质保障 ￥ 168 4.9 收藏宝贝 官方正版 JAY周杰伦新专辑 太阳之子 黑胶唱片LP/CD碟+歌词本周边 正版专辑计入销量 ￥ 238 4.9 收藏宝贝 官方正版 JAY周杰伦专辑 八度空间 半岛铁盒 环球版 CD唱片歌词本 正版专辑计入销量 ￥ 100 4.9 收藏宝贝 正版 JAY周杰伦专辑无与伦比演唱会精选歌曲车载唱片CD+七里香MV 特选29首经典歌曲 ￥ 68 4.9 收藏宝贝 JAY周杰伦专辑 太阳之子 台版正版全套车载唱片CD歌词本生日礼物 ￥ 73 4.8 收藏宝贝 原装台版进口碟 周杰伦七里香专辑 JAY CD+DVD 歌词本 环球唱片 ￥ 200 4.9 收藏宝贝 官方正版Jay周杰伦第十五专辑 最伟大的作品 平装版CD唱片+歌词本 正版杰威尔防伪标 ￥ 80 4.9 收藏宝贝 官方正版 JAY周杰伦第四张专辑 叶惠美 CD唱片+写真歌词本 环球版 正版杰威尔防伪标 ￥ 100 4.9 收藏宝贝 周杰伦周边jay黑胶唱片蓝牙音响嘉年华演唱会生日圣诞礼物定制 黑胶唱片音响 ￥ 128 4.9 收藏宝贝 正版唱片 JAY周杰伦专辑 最伟大的作品 [...] 超级立减活动价 ￥ 248 5.0 收藏宝贝 官方正版 Jay周杰伦实体专辑 范特西 简单爱 CD唱片碟+歌词本周边 正版专辑计入销量 ￥ 100 4.9 收藏宝贝 官方正版Jay周杰伦专辑全套实体唱片周边生日礼物车载CD碟 范特西 官方正版 周杰伦专辑全套 ￥ 82 4.9 收藏宝贝 官方正版 JAY周杰伦第六张专辑 十一月的萧邦 夜曲 CD唱片+歌词本 9人说“声音音质不错” ￥ 100 4.9 收藏宝贝 正版唱片 JAY周杰伦专辑 第三张唱片 八度空间 CD+VCD 湖南金蜂版 ￥ 70 4.9 收藏宝贝 官方正版 JAY周杰伦专辑 太阳之子 黑胶唱片 赠预购卡+透光海报 珍藏级双黑胶制式原声音质 ￥ 498 4.9 收藏宝贝 官方正版 JAY 周杰伦 2026新专辑《太阳之子》CD 实体唱片周边 官方正版授权计销量 ￥ 218 4.9 收藏宝贝 官方正版JAY周杰伦黑胶唱片专辑太阳之子歌曲合集礼物周边车载CD 正版专辑计入销量 ￥ 100 4.9 收藏宝贝 台版 JAY周杰伦实体专辑正版全套CD汽车载歌曲黑胶唱片周边范特西 台版珍藏 品质保障 ￥ 168 4.9 收藏宝贝 [...] JAY周杰伦专辑 最伟大的作品 车载碟片CD+歌词本 平装版 4人说“音质非常好” ￥ 85 4.9 正在加载,请稍候...",
-      "published_at": "Mon, 30 Nov 2026 21:00:00 GMT",
-      "collected_at": "2026-12-05 08:18:54",
-      "sentiment": "正面",
-      "sentiment_score": 0.8,
-      "summary": "電商平台熱銷周杰倫歷年專輯與新專輯實體唱片、黑膠及周邊商品。",
-      "category": "其他",
-      "analyzed": 1
-    },
-    {
-      "id": 3647,
-      "title": "周杰倫結婚11年仍超寵妻！昆凌同框2國際巨星 他「1舉動」低調放閃",
-      "link": "https://tw.news.yahoo.com/%E5%91%A8%E6%9D%B0%E5%80%AB%E7%B5%90%E5%A9%9A11%E5%B9%B4%E4%BB%8D%E8%B6%85%E5%AF%B5%E5%A6%BB-%E6%98%86%E5%87%8C%E5%90%8C%E6%A1%862%E5%9C%8B%E9%9A%9B%E5%B7%A8%E6%98%9F-%E4%BB%96-1%E8%88%89%E5%8B%95-%E4%BD%8E%E8%AA%BF%E6%94%BE%E9%96%83-110600270.html",
-      "source": "Tavily (tw.news.yahoo.com)",
-      "snippet": "值得一提的是，周杰倫雖然沒有陪著昆凌一起參加時尚活動，卻始終關注老婆的動態。當昆凌分享與凱莉米洛的合照後，他隨即轉發到自己的IG限時動態，沒有刻意寫下甜言蜜語，卻用實際行動替老婆留下紀錄。夫妻倆結婚多年，仍不時透過社群展現好感情，這回一個簡單的轉發動作，也被粉絲視為甜蜜放閃。\n\n周杰倫與昆凌近期都在澳洲，夫妻倆透過社群低調放閃。圖／翻攝hannah_quinlivan、jaychou IG\n\n## 出道26週年迎喜事！周杰倫澳洲開唱倒數\n\n事實上，周杰倫此次前往澳洲，也與即將登場的演唱會有關。他預計11月21日在雪梨舉辦「嘉年華2」演唱會，近期已提前抵達當地準備演出，工作之餘還與化妝師杜哥等好友一起逛街、喝咖啡，享受難得的悠閒時光。\n\n此外，熱愛網球的他日前參加國際網球總會ITF賽事，與台灣選手王宇佐、詹佳蓉搭檔，分別拿下男子雙打及混合雙打亞軍，沒想到賽前唯一帶去的球拍竟突然斷線，讓他只能臨時借球拍上場，意外插曲也成為另一個話題。\n\n周杰倫與昆凌近期都在澳洲，夫妻倆透過社群低調放閃。圖／翻攝hannah_quinlivan、jaychou IG [...] # 周杰倫結婚11年仍超寵妻！昆凌同框2國際巨星 他「1舉動」低調放閃\n\n周杰倫與昆凌近期都在澳洲，周杰倫還轉發老婆與凱莉米洛的合照，低調放閃。圖／翻攝自hannah_quinlivan、jaychou IG\n\n華語天王周杰倫與昆凌結婚11年，夫妻倆依舊甜蜜，近日兩人雙雙現身澳洲，雖然各自有工作行程，卻不忘透過社群互相支持。昆凌受邀參加精品時尚活動，驚喜與澳洲流行天后凱莉米洛（Kylie Minogue）合照，沒想到周杰倫看到老婆的美照後，也忍不住在IG限時動態轉發，低調卻甜蜜的舉動，讓粉絲再度見識到天王寵妻的一面。\n\n## 昆凌同框2國際巨星！周杰倫隔空放閃\n\n昆凌這趟澳洲行可說是星光熠熠，她現身雪梨出席香奈兒2026／27度假系列時裝秀，以黑色針織裙裝搭配高馬尾造型亮相，展現優雅氣質。除了與凱莉米洛留下難得合影，她先前也在活動中巧遇曾主演電影《芭比》的好萊塢女星瑪格羅比（Margot Robbie），更與台灣歌手周興哲一起自拍，3人夢幻同框掀起討論。昆凌接連與國際巨星合照，讓不少網友驚呼連連，大讚「大嫂好漂亮」、「昆凌氣質真的太好」！ [...] 更多鏡報報導周杰倫出賽前突發意外！「唯一球拍突斷線」急借拍　親揭錯失冠軍原因獨家／「南台灣小姑娘」爆霸凌傳聞！團員排擠內幕曝光　蕭玉芬揭合體無望真相獨家／44歲甜心女神慘遭劈腿！男友「開她的車載小三」　蕭玉芬1舉動怒斬戀情金城武爆隱居北海道務農！陳昇吐「人在台灣三芝」　聽秘婚傳言：長太帥不容易吧\n\n## 其他人也在看\n\n王耀慶斬斷25年青梅竹馬情！吳尊16歲初戀秘婚9年護愛妻　黃渤苦追高中舞伴13年才娶回家\n\n### 王耀慶斬斷25年青梅竹馬情！吳尊16歲初戀秘婚9年護愛妻　黃渤苦追高中舞伴13年才娶回家\n\n52歲男神王耀慶近日驚傳與國、高中同班的青梅竹馬妻子郭晏青結束逾25年婚姻，昔日從校服走到婚紗的深情佳話畫下句點，令外界不勝唏噓。\n\n楊祐寧老婆Melinda遭爆狂抄歐美名媛！穿搭、夫妻照都撞款　網質疑就遭封鎖狠酸：根本另一個人活\n\n### 楊祐寧老婆Melinda遭爆狂抄歐美名媛！穿搭、夫妻照都撞款　網質疑就遭封鎖狠酸：根本另一個人活",
-      "published_at": "Fri, 06 Nov 2026 11:06:00 GMT",
-      "collected_at": "2026-12-05 08:18:54",
-      "sentiment": "正面",
-      "sentiment_score": 0.9,
-      "summary": "周杰倫在澳洲備戰演唱會之餘，不僅透過IG轉發老婆昆凌的美照低調放閃，展現結婚11年的好感情，還參與網球賽事拿下雙打亞軍。",
-      "category": "生活",
-      "analyzed": 1
-    },
-    {
-      "id": 3648,
-      "title": "Stream BaiQiang He | Listen to 周杰倫精選85首 playlist online for free on SoundCloud",
-      "link": "https://m.soundcloud.com/baiqiang-he/sets/85a1",
-      "source": "Tavily (m.soundcloud.com)",
-      "snippet": "- 周杰伦 Jay Chou - 东风破 Dong Feng Po(Cover)Oscar Francois16652:0511y周杰伦 Jay Chou - 东风破 Dong Feng Po(Cover)\n- Jay Chou - 以父之名 coverdreamy1292851:063yJay Chou - 以父之名 cover\n- 她的睫毛 (Jay Chou cover)eujune5053:4810y她的睫毛 (Jay Chou cover)\n- 周杰倫 Jay Chou 愛情廢柴 Failure at loveChristian Choi4704:384y周杰倫 Jay Chou 愛情廢柴 Failure at love\n- Jay Chou 周杰倫【止戰之殤 Wounds Of War】(Drums)Bibliotheca814:376yJay Chou 周杰倫【止戰之殤 Wounds Of War】(Drums)\n- Fa Ru Xue (髮 如 雪) Jay ChouCốm Hương50391:4811yFa Ru Xue (髮 如 雪) Jay Chou [...] - Jay Chou 周杰伦- Xing Qing 星晴 (cover by ivan)ivan huang18.7K4:1513yJay Chou 周杰伦- Xing Qing 星晴 (cover by ivan)\n- Jay Chou - Sicily (Dugong Jr Remix)Dugong Jr7853:161moJay Chou - Sicily (Dugong Jr Remix)\n- jay chou-黑色幽默Purple Hui2114:3512yjay chou-黑色幽默\n- keainürenmetic6183:247ykeainüren\n- 周杰倫 - 反方向的鐘 (Vacance.ZEN mix version) (Jay Chou cover)Vacance.ZEN48772:1914y周杰倫 - 反方向的鐘 (Vacance.ZEN mix version) (Jay Chou cover)\n- simple love (簡單愛) - jay chouvy45972:411ysimple love (簡單愛) - jay chou [...] - Jay Chou - 开不了口 (Piano Cover)Khoo Teng Hoong20434:1714yJay Chou - 开不了口 (Piano Cover)\n- Absurd TRAX - HKCR - 10/9/2019Absurd TRAX7411:01:157yAbsurd TRAX - HKCR - 10/9/2019\n- (Jay Chou cover) 半岛铁盒 Peninsula Ironbox學融12742:215y(Jay Chou cover) 半岛铁盒 Peninsula Ironbox\n- (cover) Trở về quá khứ |回到過去| 🌸 Châu Kiệt Luân |周杰倫 Jay Chou|hgj4283771:026y(cover) Trở về quá khứ |回到過去| 🌸 Châu Kiệt Luân |周杰倫 Jay Chou|",
-      "published_at": "2026-12-05T08:18:44.296Z",
-      "collected_at": "2026-12-05 08:18:54",
-      "sentiment": "正面",
-      "sentiment_score": 0.7,
-      "summary": "SoundCloud平台上有許多周杰倫經典歌曲的精選播放清單與翻唱作品，展現其音樂的廣泛影響力。",
-      "category": "其他",
-      "analyzed": 1
-    },
-    {
-      "id": 3649,
-      "title": "Jay Chou shocks fans with $58k dinner in Sydney | The Straits Times",
-      "link": "https://www.straitstimes.com/life/entertainment/jay-chou-shocks-netizens-after-reportedly-spending-over-58k-on-dinner",
-      "source": "Tavily (www.straitstimes.com)",
-      "snippet": "AI generated\n\nTaiwanese singer-songwriter Jay Chou has left netizens stunned after reportedly splashing out a fortune on a lavish dinner.\n\nIn a recent Instagram story, the 47-year-old gave fans a glimpse of his meal, which featured an elaborate sashimi spread and four bottles of premium red wine.\n\nThe wine collection alone was said to be worth between NT$1.5 million (S$58,000) and NT$2 million, according to Chinese-language newspaper Sin Chew Daily. [...] According to reports, Chou recently purchased two new works of art by Austrian artist Egon Schiele, but the prices have not been disclosed.\n\nOne of the paintings, Frauenbildnis Mit Blauem Und Grunem Halstuch (Portrait Of A Woman With Blue And Green Scarf), was last sold for US$1.92 million (S$2.46 million) earlier in 2026. It remains unknown how much Chou paid for it.\n\nIn May, Chou forked out US$20 million on a 1924 oil painting, The Morning Session, by French artist Henri Matisse. [...] - Jay Chou reportedly spent between NT$1.5 million and NT$2 million on wine for a Sydney dinner, including a Domaine de la Romanee-Conti bottle worth over NT$1 million.\n- He also shared a visit to the Art Gallery of New South Wales, where he admired a 1956 Picasso painting.\n- Netizens discussed his lavish taste, while reports said he bought two Egon Schiele works and a US$20 million Matisse painting through Sotheby’s.\n\nAI generated",
-      "published_at": "Wed, 11 Nov 2026 02:50:00 GMT",
-      "collected_at": "2026-12-05 08:18:54",
-      "sentiment": "正面",
-      "sentiment_score": 0.7,
-      "summary": "周杰倫近日在澳洲雪梨享用價值不菲的高檔晚餐與名酒，並被報導砸重金收藏多幅知名藝術品，引發網友熱烈討論其奢華品味。",
-      "category": "生活",
-      "analyzed": 1
-    },
-    {
-      "id": 3650,
-      "title": "广州嘉年华2026周杰伦世界巡回演唱会_百度百科",
-      "link": "https://baike.baidu.com/item/%E5%B9%BF%E5%B7%9E%E5%98%89%E5%B9%B4%E5%8D%8E2026%E5%91%A8%E6%9D%B0%E4%BC%A6%E4%B8%96%E7%95%8C%E5%B7%A1%E5%9B%9E%E6%BC%94%E5%94%B1%E4%BC%9A/68613851",
-      "source": "Tavily (baike.baidu.com)",
-      "snippet": "订阅更新\n\n订阅更新\n\n0有用+1\n\n“广州嘉年华2026\n\n周杰伦世界巡回演唱会”是计划于2026年在广州举办的周杰伦“嘉年华”世界巡回演唱会，主办方为广州宝辉文化发展有限公司\\[1-3]。该演唱会经文化和旅游部审批通过，演出名称为“时光机广州嘉年华2026周杰伦世界巡回演唱会”，拟于2026年12月4日至6日在广州天河体育中心举办三场，系周杰伦时隔10年重返广州开唱\\[7-8]\\。\n\n中文名\n\n时光机广州嘉年华2026周杰伦世界巡回演唱会\n\n活动类型\n\n演唱会\n\n演出地点\n\n广州天河体育中心\n\n演出时间\n\n2026年12月4日至6日\n\n## 演出筹划\n\n播报\n\n编辑\n\n2026年4月7日，演唱会具体信息未正式公布，主办方\n\n广州宝辉文化发展有限公司首次发布严正声明，澄清网络、社交媒体及各类非官方渠道传播的演出合作、时间地点、票价、预售链接等均为不实信息，并提醒歌迷提高警惕。\\[1-2]\\[4-5] [...] 2026年7月13日，广州宝辉文化发展有限公司获得“时光机广州嘉年华2026周杰伦世界巡回演唱会”的演出活动行政许可（编号440100522026001073），演出地址为广州天河体育中心体育场，计划演出时间为2026年12月4日至6日；2026年7月14日完成该项目行政许可变更（编号440100522026001088），演出地址与时间不变。\n\n\\\n\n## 组织机构\n\n播报\n\n编辑\n\n## 演出行程\n\n播报\n\n编辑\n\n2026年7月14日，文化和旅游部官网显示该演唱会审批通过，演出名称为“时光机广州嘉年华2026周杰伦世界巡回演唱会”，举办地点为广州天河体育中心体育场\n\n\\[7-9]。\n\n## 演出影响\n\n播报\n\n编辑\n\n“广州下半年超20场演唱会官宣”相关报道列出该演出，并强调“时隔10年， 广州嘉年华2026周杰伦世界巡回演唱会图片广州嘉年华2026周杰伦世界巡回演唱会图片广州嘉年华2026周杰伦世界巡回演唱会图片\n\n周杰伦重返广州开唱”“三场连开”\\[13-14]。\n\n广州嘉年华2026周杰伦世界巡回演唱会图册",
-      "published_at": "Mon, 13 Jul 2026 00:00:00 GMT",
-      "collected_at": "2026-12-05 08:18:54",
-      "sentiment": "正面",
-      "sentiment_score": 0.9,
-      "summary": "周杰倫「嘉年華」世界巡回演唱會正式獲批，計畫於2026年12月在廣州天河體育中心連開三場，為時隔10年重返廣州開唱。",
-      "category": "演唱會",
-      "analyzed": 1
-    },
-    {
-      "id": 3651,
-      "title": "周杰倫台灣粉絲後援會 on Instagram: \"🎉 杰迷們！周杰倫《嘉年華 II》福州站官宣啦！ 💜🔥 2027 年又有新的城市可以跟著杰倫一起唱歌啦！😍 這次福州站的專屬主題叫做 「幸福」 ❤️ 延續《嘉年華 II》「一城一名」的概念，每一站都有…\"",
-      "link": "https://www.instagram.com/p/DfoWxUUmYzk",
-      "source": "Tavily (www.instagram.com)",
-      "snippet": "# 周杰倫台灣粉絲後援會 on Instagram: \"🎉 杰迷們！周杰倫《嘉年華 II》福州站官宣啦！ 💜🔥 2027 年又有新的城市可以跟著杰倫一起唱歌啦！😍 這次福州站的專屬主題叫做 「幸福」 ❤️ 延續《嘉年華 II》「一城一名」的概念，每一站都有…\"\n\n🎉 杰迷們！周杰倫《嘉年華 II》福州站官宣啦！ 💜🔥\n\n2027 年又有新的城市可以跟著杰倫一起唱歌啦！😍\n\n這次福州站的專屬主題叫做 「幸福」 ❤️\n\n延續《嘉年華 II》「一城一名」的概念，每一站都有屬於自己的名字與回憶！\n\n而這次，杰倫要把「幸福」帶到福州啦！🥹\n\n🎤 周杰倫《嘉年華 II》世界巡迴演唱會\n📍 福州站｜幸福福州嘉年華\n📅 2027/3/26（五）、3/27（六）、3/28（日）\n🏟️ 福州海峽奧林匹克體育中心體育場\n\n每次看到新的城市官宣，身為杰迷真的都會跟著興奮起來！💕\n\n最期待的就是演唱會現場，大家一起揮著螢光棒、跟著杰倫大合唱的那種感動！\n\n不管在哪個城市，只要杰倫的音樂響起，我們杰迷就像又聚在一起了！💜\n\n📣 福州的杰迷們，準備好了嗎？\n台灣有沒有杰迷也打算衝福州站的？🙋‍♀️ [...] 留言讓我們知道，一起期待這場屬於杰迷的幸福嘉年華！🎶\n\n#周杰倫 #JayChou #嘉年華II #周杰倫演唱會 #周杰倫台灣粉絲後援會 \n@jaychou\n\n[Image: Photo by 周杰倫台灣粉絲後援會 on November 11, 2026.]\n\n[Image: Photo by 周杰倫台灣粉絲後援會 on November 11, 2026. May be an image of poster, costume and text.]\n\n[Image: Photo by 周杰倫台灣粉絲後援會 on November 11, 2026. May be an image of poster, magazine, concert and text.]\n\n[Image: Photo by 周杰倫台灣粉絲後援會 on November 11, 2026. May be an image of poster and text.] [...] - Author: @jaychou_taiwan.club (周杰倫台灣粉絲後援會) (verified)\n- Posted: 2026-11-12T05:56:30+00:00\n- Type: carousel_container\n- Tagged: @jaychou, @jaychou\n- Mentions: @jaychou\n- Hashtags: #周杰倫 #jaychou #嘉年華ii #周杰倫演唱會 #周杰倫台灣粉絲後援會\n- Likes: 896\n- Comments: 15\n- Slides: 6",
-      "published_at": "Thu, 12 Nov 2026 05:56:30 GMT",
-      "collected_at": "2026-12-05 08:18:54",
-      "sentiment": "正面",
-      "sentiment_score": 1,
-      "summary": "周杰倫官方宣佈《嘉年華 II》世界巡迴演唱會福州站將於2027年3月舉辦，主題為「幸福」，引發粉絲高度期待與興奮。",
-      "category": "演唱會",
-      "analyzed": 1
     }
   ],
   "latestReport": {
-    "id": 260,
-    "report_date": "2026-12-09",
-    "total_articles": 8,
-    "positive_count": 5,
+    "id": 261,
+    "report_date": "2026-12-10",
+    "total_articles": 6,
+    "positive_count": 3,
     "negative_count": 1,
     "neutral_count": 2,
     "daily_summary": "今日共搜集 50 篇周杰倫相關新聞。",
-    "key_events": "周杰伦太阳之子、库库、周董",
-    "created_at": "2026-12-09 11:55:32"
+    "key_events": "周杰倫歌曲大約187首而已（加上原聲帶自己有錄音的 和新專輯）、華裔廚師遭圍毆亡！周杰倫痛心發聲 21年前舊歌〈紐約地鐵〉竟藏神巧合、Listen to Jay Chou's Bedtime Stories - Album by Jay Chou",
+    "created_at": "2026-12-10 14:48:47"
   },
   "recentReports": [
+    {
+      "id": 261,
+      "report_date": "2026-12-10",
+      "total_articles": 6,
+      "positive_count": 3,
+      "negative_count": 1,
+      "neutral_count": 2,
+      "daily_summary": "今日共搜集 50 篇周杰倫相關新聞。",
+      "key_events": "周杰倫歌曲大約187首而已（加上原聲帶自己有錄音的 和新專輯）、華裔廚師遭圍毆亡！周杰倫痛心發聲 21年前舊歌〈紐約地鐵〉竟藏神巧合、Listen to Jay Chou's Bedtime Stories - Album by Jay Chou",
+      "created_at": "2026-12-10 14:48:47"
+    },
     {
       "id": 260,
       "report_date": "2026-12-09",
@@ -633,17 +644,6 @@
         "官宣多場世界巡演"
       ],
       "created_at": "2026-12-04 01:27:02"
-    },
-    {
-      "id": 254,
-      "report_date": "2026-12-02",
-      "total_articles": 11,
-      "positive_count": 9,
-      "negative_count": 0,
-      "neutral_count": 2,
-      "daily_summary": "今日共搜集 50 篇周杰倫相關新聞。",
-      "key_events": "JAY 周杰倫2027新專輯《太陽之子》CD唱片 台版精装版（含预购单） | 音樂系列 | 華語流行 | Instar Studio、一事無成的老編 on Facebook: \"周杰倫《太陽之子》最新 MV〈湘女多情〉 空降 YouTube 熱播音樂影片日榜第一名 但已經開始使用演唱會畫面了 只求〈那天下雨了〉好好拍 周杰倫〈湘女多情〉 作詞｜方文山 作曲｜周杰倫 編曲｜黃雨…\"、周杰倫新歌周杰倫新專輯《太陽之子》上線（2026）｜劇情介紹",
-      "created_at": "2026-12-02 21:57:47"
     }
   ]
 }
