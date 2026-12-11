@@ -43366,11 +43366,11 @@
       "snippet": "章若楠朝聖周杰倫鳥巢演唱會「背書包紮麻花辮」秒變迷妹- 娛樂  中時新聞網",
       "published_at": "2026-06-27T07:00:00.000Z",
       "collected_at": "2026-11-20 07:40:40",
-      "sentiment": null,
-      "sentiment_score": null,
-      "summary": null,
-      "category": null,
-      "analyzed": 0
+      "sentiment": "正面",
+      "sentiment_score": 0.8,
+      "summary": "演員章若楠前往朝聖周杰倫鳥巢演唱會，打扮成學生風格秒變迷妹。",
+      "category": "演唱會",
+      "analyzed": 1
     },
     {
       "id": 3099,
@@ -43380,11 +43380,11 @@
       "snippet": "周杰倫5萬人煙花盛宴！耗資破5億 GD、Jennie同款設計師操刀造型- 娛樂新聞  PChome Online 新聞",
       "published_at": "2026-04-04T07:00:00.000Z",
       "collected_at": "2026-11-20 07:40:40",
-      "sentiment": null,
-      "sentiment_score": null,
-      "summary": null,
-      "category": null,
-      "analyzed": 0
+      "sentiment": "正面",
+      "sentiment_score": 0.95,
+      "summary": "周杰倫舉辦耗資破5億的5萬人煙花盛宴，並由頂級設計師操刀造型，場面盛大。",
+      "category": "演唱會",
+      "analyzed": 1
     },
     {
       "id": 3100,
@@ -43394,11 +43394,11 @@
       "snippet": "周杰倫演唱會散場遇暴雨 觀眾哄搶毛毯玩偶警介入調查︱有片  星島頭條",
       "published_at": "2026-06-29T07:00:00.000Z",
       "collected_at": "2026-11-20 07:40:40",
-      "sentiment": null,
-      "sentiment_score": null,
-      "summary": null,
-      "category": null,
-      "analyzed": 0
+      "sentiment": "負面",
+      "sentiment_score": 0.2,
+      "summary": "周杰倫演唱會散場時突遇暴雨，引發觀眾哄搶毛毯與玩偶，警方介入調查。",
+      "category": "演唱會",
+      "analyzed": 1
     },
     {
       "id": 3101,
@@ -43408,11 +43408,11 @@
       "snippet": "周杰倫杭州巡演狀態下滑狂遞咪降調 現場粉絲稱萬人淋雨睇拼盤騷  香港01",
       "published_at": "2026-04-07T07:00:00.000Z",
       "collected_at": "2026-11-20 07:40:40",
-      "sentiment": null,
-      "sentiment_score": null,
-      "summary": null,
-      "category": null,
-      "analyzed": 0
+      "sentiment": "負面",
+      "sentiment_score": 0.2,
+      "summary": "周杰倫杭州巡演被指狀態下滑、頻繁遞麥及降調，且粉絲抱怨現場環境不佳。",
+      "category": "演唱會",
+      "analyzed": 1
     },
     {
       "id": 3102,
@@ -43422,11 +43422,11 @@
       "snippet": "周杰倫祭出巨型機器人 巡演砸5億破紀錄 | CTWANT  LINE TODAY",
       "published_at": "2026-04-04T07:00:00.000Z",
       "collected_at": "2026-11-20 07:40:40",
-      "sentiment": null,
-      "sentiment_score": null,
-      "summary": null,
-      "category": null,
-      "analyzed": 0
+      "sentiment": "正面",
+      "sentiment_score": 0.9,
+      "summary": "周杰倫演唱會砸下5億元台幣並出動巨型機器人，創下破紀錄的奢華巡演規模。",
+      "category": "演唱會",
+      "analyzed": 1
     },
     {
       "id": 3103,
@@ -43436,11 +43436,11 @@
       "snippet": "周杰倫砸5億打造「冰封世界」！14公尺機甲王者登場，小女兒塞車急喊：他說要等我！  JUKSY 街星",
       "published_at": "2026-04-05T07:00:00.000Z",
       "collected_at": "2026-11-20 07:40:40",
-      "sentiment": null,
-      "sentiment_score": null,
-      "summary": null,
-      "category": null,
-      "analyzed": 0
+      "sentiment": "中性",
+      "sentiment_score": 0.5,
+      "summary": "周杰倫砸5億打造「冰封世界」！14公尺機甲王者登場，小女兒塞車急喊：他說要等我！ - JUKSY 街星",
+      "category": "其他",
+      "analyzed": 1
     },
     {
       "id": 3104,
@@ -43450,11 +43450,11 @@
       "snippet": "天王開唱了！周杰倫新巡演豪砸5億「驚人舞台公開」 全場突喊這句話嚇到他  TVBS新聞網",
       "published_at": "2026-04-04T07:00:00.000Z",
       "collected_at": "2026-11-20 07:40:40",
-      "sentiment": null,
-      "sentiment_score": null,
-      "summary": null,
-      "category": null,
-      "analyzed": 0
+      "sentiment": "正面",
+      "sentiment_score": 0.9,
+      "summary": "周杰倫新巡演砸重金開唱，驚人舞台曝光並引發全場熱烈互動。",
+      "category": "演唱會",
+      "analyzed": 1
     },
     {
       "id": 3105,
@@ -43464,11 +43464,11 @@
       "snippet": "五月天休團4個月「阿信突爆單飛」！身邊4夥伴全換人　親吐未來動向  三立娛樂星聞",
       "published_at": "2026-11-18T05:19:21.000Z",
       "collected_at": "2026-11-20 07:40:40",
-      "sentiment": null,
-      "sentiment_score": null,
-      "summary": null,
-      "category": null,
-      "analyzed": 0
+      "sentiment": "中性",
+      "sentiment_score": 0.5,
+      "summary": "五月天主唱阿信休團期間驚傳單飛且身邊夥伴全換人，親自向外界吐露未來動向。",
+      "category": "其他",
+      "analyzed": 1
     },
     {
       "id": 3106,
@@ -43478,11 +43478,11 @@
       "snippet": "周杰倫鳥巢開唱！昆凌帶「大咖男星」現身台下 私下真面目遭揭穿  TVBS新聞網",
       "published_at": "2026-06-29T07:00:00.000Z",
       "collected_at": "2026-11-20 07:40:40",
-      "sentiment": null,
-      "sentiment_score": null,
-      "summary": null,
-      "category": null,
-      "analyzed": 0
+      "sentiment": "正面",
+      "sentiment_score": 0.8,
+      "summary": "周杰倫鳥巢演唱會盛大開唱，昆凌帶大咖男星現身台下觀看，引發關注。",
+      "category": "演唱會",
+      "analyzed": 1
     },
     {
       "id": 3107,
@@ -43492,11 +43492,11 @@
       "snippet": "周杰倫祭出巨型機器人　巡演砸5億破紀錄 | 娛樂 | CTWANT  CTWANT",
       "published_at": "2026-04-04T07:00:00.000Z",
       "collected_at": "2026-11-20 07:40:40",
-      "sentiment": null,
-      "sentiment_score": null,
-      "summary": null,
-      "category": null,
-      "analyzed": 0
+      "sentiment": "中性",
+      "sentiment_score": 0.5,
+      "summary": "周杰倫祭出巨型機器人　巡演砸5億破紀錄 | 娛樂 | CTWANT - CTWANT",
+      "category": "演唱會",
+      "analyzed": 1
     },
     {
       "id": 3108,
@@ -43506,11 +43506,11 @@
       "snippet": "周杰倫杭州開唱砸5億！14米機甲震撼5萬粉　嗨喊：你們想念我嗎？  NOWnews今日新聞",
       "published_at": "2026-04-04T07:00:00.000Z",
       "collected_at": "2026-11-20 07:40:40",
-      "sentiment": null,
-      "sentiment_score": null,
-      "summary": null,
-      "category": null,
-      "analyzed": 0
+      "sentiment": "正面",
+      "sentiment_score": 0.95,
+      "summary": "周杰倫在杭州舉辦演唱會，斥資5億打造14米機甲震撼5萬粉絲。",
+      "category": "演唱會",
+      "analyzed": 1
     },
     {
       "id": 3109,
@@ -43520,11 +43520,11 @@
       "snippet": "「全台最大黃牛」夫妻搶GD演唱會票被起訴，8年海撈4000萬，前案已求刑7年以上  TNL The News Lens 關鍵評論網",
       "published_at": "2026-02-25T08:00:00.000Z",
       "collected_at": "2026-11-20 07:40:40",
-      "sentiment": null,
-      "sentiment_score": null,
-      "summary": null,
-      "category": null,
-      "analyzed": 0
+      "sentiment": "負面",
+      "sentiment_score": 0.1,
+      "summary": "台灣最大黃牛夫妻檔非法搶票遭起訴，過去也曾涉及周杰倫等熱門演唱會黃牛案被求重刑。",
+      "category": "爭議",
+      "analyzed": 1
     },
     {
       "id": 3110,
@@ -43534,11 +43534,11 @@
       "snippet": "吳宗憲破冰周杰倫再發聲！預告今晚演唱會驚喜：有猜到嗎- 娛樂  中時新聞網",
       "published_at": "2026-03-29T07:00:00.000Z",
       "collected_at": "2026-11-20 07:40:40",
-      "sentiment": null,
-      "sentiment_score": null,
-      "summary": null,
-      "category": null,
-      "analyzed": 0
+      "sentiment": "正面",
+      "sentiment_score": 0.7,
+      "summary": "吳宗憲破冰周杰倫再發聲！預告今晚演唱會驚喜：有猜到嗎- 娛樂 - 中時新聞網",
+      "category": "演唱會",
+      "analyzed": 1
     },
     {
       "id": 3111,
@@ -43548,11 +43548,11 @@
       "snippet": "師徒世紀破冰？ 周杰倫現蹤吳宗憲演唱會| 音樂  噓！星聞",
       "published_at": "2026-03-28T07:00:00.000Z",
       "collected_at": "2026-11-20 07:40:40",
-      "sentiment": null,
-      "sentiment_score": null,
-      "summary": null,
-      "category": null,
-      "analyzed": 0
+      "sentiment": "中性",
+      "sentiment_score": 0.6,
+      "summary": "師徒世紀破冰？ 周杰倫現蹤吳宗憲演唱會| 音樂 - 噓！星聞",
+      "category": "演唱會",
+      "analyzed": 1
     },
     {
       "id": 3112,
@@ -43562,11 +43562,11 @@
       "snippet": "周杰倫《嘉年華II》杭州登場　製作成本超過5億台幣 吸引15萬人搶看  鏡週刊Mirror Media",
       "published_at": "2026-04-03T07:00:00.000Z",
       "collected_at": "2026-11-20 07:40:40",
-      "sentiment": null,
-      "sentiment_score": null,
-      "summary": null,
-      "category": null,
-      "analyzed": 0
+      "sentiment": "中性",
+      "sentiment_score": 0.5,
+      "summary": "周杰倫《嘉年華II》杭州登場　製作成本超過5億台幣 吸引15萬人搶看 - 鏡週刊Mirror Media",
+      "category": "其他",
+      "analyzed": 1
     },
     {
       "id": 3113,
@@ -43576,11 +43576,11 @@
       "snippet": "周杰倫官宣全新巡演！一公佈就開賣粉絲搶翻天　大手筆不同城市不同主題  三立娛樂星聞",
       "published_at": "2026-02-13T08:00:00.000Z",
       "collected_at": "2026-11-20 07:40:40",
-      "sentiment": null,
-      "sentiment_score": null,
-      "summary": null,
-      "category": null,
-      "analyzed": 0
+      "sentiment": "正面",
+      "sentiment_score": 0.95,
+      "summary": "周杰倫官宣全新巡迴演唱會，大手筆規劃不同城市主題，開賣即吸引大批粉絲瘋搶。",
+      "category": "演唱會",
+      "analyzed": 1
     },
     {
       "id": 3114,
@@ -43590,11 +43590,11 @@
       "snippet": "馬年本命年旺翻天！周杰倫要開演唱會　孫燕姿、梁靜茹天后齊發威  NOWnews今日新聞",
       "published_at": "2026-02-15T08:00:00.000Z",
       "collected_at": "2026-11-20 07:40:40",
-      "sentiment": null,
-      "sentiment_score": null,
-      "summary": null,
-      "category": null,
-      "analyzed": 0
+      "sentiment": "正面",
+      "sentiment_score": 0.9,
+      "summary": "周杰倫將舉辦演唱會且運勢極佳，與天后孫燕姿、梁靜茹一同引發關注。",
+      "category": "演唱會",
+      "analyzed": 1
     },
     {
       "id": 3115,
@@ -43604,11 +43604,11 @@
       "snippet": "周杰倫方回應演唱會灌水，此前周杰倫“3小時演唱會實唱不足90分鐘”上熱搜  鉅亨號",
       "published_at": "2026-04-11T07:00:00.000Z",
       "collected_at": "2026-11-20 07:40:40",
-      "sentiment": null,
-      "sentiment_score": null,
-      "summary": null,
-      "category": null,
-      "analyzed": 0
+      "sentiment": "中性",
+      "sentiment_score": 0.6,
+      "summary": "周杰倫方回應演唱會灌水，此前周杰倫“3小時演唱會實唱不足90分鐘”上熱搜 - 鉅亨號",
+      "category": "演唱會",
+      "analyzed": 1
     },
     {
       "id": 3116,
@@ -43618,11 +43618,11 @@
       "snippet": "周杰倫青島騷創紀錄 叫老婆上台唱  on.cc東網",
       "published_at": "2026-10-05T07:00:00.000Z",
       "collected_at": "2026-11-20 07:40:40",
-      "sentiment": null,
-      "sentiment_score": null,
-      "summary": null,
-      "category": null,
-      "analyzed": 0
+      "sentiment": "中性",
+      "sentiment_score": 0.5,
+      "summary": "周杰倫青島騷創紀錄 叫老婆上台唱 - on.cc東網",
+      "category": "其他",
+      "analyzed": 1
     },
     {
       "id": 3117,
@@ -43632,11 +43632,11 @@
       "snippet": "周杰倫發片五月天超挺！阿信、怪獸一搭一唱　演唱會直接幫忙廣告  娛樂星聞",
       "published_at": "2026-03-26T07:00:00.000Z",
       "collected_at": "2026-11-20 07:40:40",
-      "sentiment": null,
-      "sentiment_score": null,
-      "summary": null,
-      "category": null,
-      "analyzed": 0
+      "sentiment": "正面",
+      "sentiment_score": 0.9,
+      "summary": "五月天阿信與怪獸在演唱會上大力挺周杰倫發片並幫忙宣傳，展現好交情。",
+      "category": "新歌",
+      "analyzed": 1
     },
     {
       "id": 3118,
@@ -43646,11 +43646,11 @@
       "snippet": "影／楊迪現身周杰倫演唱會 比手畫腳點歌笑翻全場  FTNN",
       "published_at": "2026-04-09T07:00:00.000Z",
       "collected_at": "2026-11-20 07:40:40",
-      "sentiment": null,
-      "sentiment_score": null,
-      "summary": null,
-      "category": null,
-      "analyzed": 0
+      "sentiment": "正面",
+      "sentiment_score": 0.8,
+      "summary": "藝人楊迪現身周杰倫演唱會，以搞笑的比手畫腳方式點歌，現場氣氛歡樂。",
+      "category": "演唱會",
+      "analyzed": 1
     },
     {
       "id": 3119,
@@ -43660,11 +43660,11 @@
       "snippet": "254萬人預約搶票 周杰倫相隔十年廣州開唱  澳門力報",
       "published_at": "2026-09-03T23:06:08.000Z",
       "collected_at": "2026-11-20 07:40:40",
-      "sentiment": null,
-      "sentiment_score": null,
-      "summary": null,
-      "category": null,
-      "analyzed": 0
+      "sentiment": "中性",
+      "sentiment_score": 0.5,
+      "summary": "254萬人預約搶票 周杰倫相隔十年廣州開唱 - 澳門力報",
+      "category": "其他",
+      "analyzed": 1
     },
     {
       "id": 3120,
@@ -51519,6 +51519,118 @@
       "summary": "粉絲幽默調侃周杰倫常忘記新歌與老歌歌詞的可愛趣事。",
       "category": "生活",
       "analyzed": 1
+    },
+    {
+      "id": 3681,
+      "title": "周杰倫專輯介紹 太陽之子 | TikTok",
+      "link": "https://www.tiktok.com/discover/%E5%91%A8%E6%9D%B0%E5%80%AB%E5%B0%88%E8%BC%AF%E4%BB%8B%E7%B4%B9-%E5%A4%AA%E9%99%BD%E4%B9%8B%E5%AD%90?lang=uz",
+      "source": "Tavily (www.tiktok.com)",
+      "snippet": "# 周杰倫專輯介紹 太陽之子\n## TikTokda 周杰倫專輯介紹 太陽之子ga oid videolar bilan tanishing.\nJay Chou's Latest MV from his 'Children of the Sun' Album, 'Aegean Sea' is out now! Filmed in Santorini, the blend of blue and white architecture along with sunset waves is truly a breathtaking sight to see! 周杰伦全新专辑《太阳之子》第四支MV《爱琴海》正式上线！✨ 取景于希腊圣托里尼，蓝白建筑与落日海浪交织，每一帧都美到窒息🌊🌅 #JAYCHOU #周杰伦 #ChildrenOfTheSun #AegeanSea #爱琴海 周杰伦《爱琴海》MV发布，惊艳视觉盛宴. 周杰伦全新MV《爱琴海》已上线，带来西方建筑与美丽海景的震撼视觉体验。快来观看！#JAYCHOU.\n\nImage 8 Universal Music SG Regional 💙45.3K [...] Image 9: 60 Likes, 1 Comments. TikTok video from MelodyTV (@melodytv_fanmade): 周杰伦在墨尔本演唱会演绎《说不出来的我称之为感觉》片段与《太阳之子》元素，现场氛围、歌迷反应与曲目亮点。 60\n\n「说不出来的 我称之为感觉」 #周杰伦 #周杰伦墨尔本演唱会 #太阳之子 #musicmandarin #chinesesong 周杰伦《说不出来的我称之为感觉》墨尔本演唱会片段. 周杰伦在墨尔本演唱会演绎《说不出来的我称之为感觉》片段与《太阳之子》元素，现场氛围、歌迷反应与曲目亮点。\n\nImage 10 MelodyTV2460\n\nImage 11: 11 Likes, 0 Comments. TikTok video from ChingWen (@chingwen1995): 體驗周杰倫的新專輯《太陽之子》，充滿質感的設計和超多帥照，快來感受音樂的魅力！ 11 [...] Image 31: 130 Likes, 0 Comments. TikTok video from Feizhen新星 (@chinafeizhen): 现场回忆：张学友如何在香港雨中为周杰伦赐名“太阳之子”，并谈到演唱会与新专辑《太阳之下》的关系。 130\n\n周杰伦演唱会现场解读新专辑《太阳之下》「太阳之子」是歌神张学友对周杰伦的暗称与认证。这个称号来源于2023年5月，周杰伦在香港举行嘉年华演唱会期间遇到几天大雨 周杰伦演唱会解读新专辑《太阳之下》与“太阳之子”称号. 现场回忆：张学友如何在香港雨中为周杰伦赐名“太阳之子”，并谈到演唱会与新专辑《太阳之下》的关系。#周杰伦.\n\nImage 32 Feizhen新星9927",
+      "published_at": "Mon, 30 Nov 2026 00:00:00 GMT",
+      "collected_at": "2026-12-11 15:39:24",
+      "sentiment": "正面",
+      "sentiment_score": 0.9,
+      "summary": "周杰倫新專輯《太陽之子》的MV《愛琴海》正式上線並取景希臘聖托里尼，同時結合墨爾本演唱會精彩片段與張學友賜名故事，引發粉絲熱烈討論。",
+      "category": "新歌",
+      "analyzed": 1
+    },
+    {
+      "id": 3682,
+      "title": "太阳之子专辑平装版和精装版什么区别",
+      "link": "https://www.douyin.com/shipin/7621752393885206570",
+      "source": "Tavily (www.douyin.com)",
+      "snippet": "啊啊啊啊啊啊 啊 啊啊啊啊啊啊啊啊 啊 啊啊啊 啊 啊。 如果你不停向天纵时， 就不说话，就向天 许如果你不停向天纵， 就不说话，就向天 纵。你的娘子娘子却 又这样留在那里，在双窗外的西边 哭娘子啦啦啦啦啦啦 啦是相当 好比这一层浪漫的。 oh oh oh oh oh oh oh oh oh oh oh oh oh oh oh oh oh oh oh oh oh oh oh oh oh oh oh oh oh oh oh oh oh oh。\n\ncctv 开箱只为分享好音乐嗨，你好，我是张扬，在我手上拿到的是太阳之子周杰伦的精装版本，这个版本呢，是要据新外星的制作啊， 前两天的时候有收到新外星的周小生周总给我发来的这张卡片和张 cd， 所以 我们第一时间就和你来分享。在上面他有说到，新外星创立至今已经有二十九载，发行的唱片是我们始终坚持的事情，行业已经变迁，我们始终是认为唱片是我们真正拥有音乐的唯一方式。 今年是华语流行金曲天王周杰伦，在他出道二十六年之际，发行了第十六张个人专辑太阳之子，他的作品链接我们之间的时空与记忆，难得而珍贵。 [...] 今天开箱一下这个我们杰伦的新专辑，太阳之子的台版，唯一精装版只有一个版本，跟最伟大的作品一样，这是预购单。 然后嗯，来自于五大唱片周杰伦、太阳之子、 children of the sun， 嗯，这个专辑的概念和包装其实跟尾座的 台版为一版有点像啊，背面也是一个类似于信封的样子。然后嗯，前面是一个太阳的造型，中间是杰伦的这张专辑主画面， 然后通过他这个字体就能看出来是台板。我们一起来拆一下，这里面有声音啊，感觉是可能里面有一些小东西，此前肯定很多小伙伴已经拆过了， 我比较懒，这个视频拖到现在才拍。嗯，打开以后这个这一圈，这个里面的画面纹路有点像那种巴黎圣母院的那种玻璃， 是不是有点像？能感觉到吗？能看出来这个色彩吗？然后我们打开 背后是一些歌名，然后一些专辑的信息。嗯，怎么判断台版呢？一个是看他的字体是繁体字，还有一个就是啊，这边有台湾，打开专辑， 打开专辑，嗯，这边有一个 children of the sun 的 英文，其他的就没有了。 [...] 我手上这张呢，就是内地精装版的太阳之子，大家应该早就收到了，今天的重点呢，不是开箱，因为他和我前面开过台版几乎是相同的内容啊，没有什么新鲜的。我想说的是什么呢？这次的内地版大家都认为超越了台版，真的是破天荒的第一次啊。 其实这次的超越呢，不是说在规格上，前面的几张专辑已经做到了土味格，这次呢主要超越在了细节上， 首先呢就是它的包装，不是用气泡膜直接裹上，放箱子里定制了专用的泡沫。再说专辑里面啊，同样的规格，内地版这样摇晃是没有声音的，因为里面放了一个泡沫来填充这些细节呢，真的是完胜彩版啊，很多新入坑的朋友可能理解不了这种感觉， 在当年啊，别说这种细节，内地版可以做到同规格都很难。这个呢是内地的瓶装版，特别做，这个是台湾的瓶装版， 这个呢是内地的十年徽章，这个是台版的十年徽章。从那个年代过来的朋友呢，可能会懂我的心情啊，我相信呢，咱们不管是 cd 呢，还有是什么其他东西都会越来越好，甚至会超越我们现在认为别人更好的一些。\n\nhello， 大家好，周杰伦太阳之子的精装版今天终于收到了哦，是厚厚的这枚一本的，之前呢我也拆过了我们的瓶装版，那我们今天就看看精装版跟我们的瓶装版有什么区别。",
+      "published_at": "Wed, 18 Nov 2026 00:00:00 GMT",
+      "collected_at": "2026-12-11 15:39:24",
+      "sentiment": "正面",
+      "sentiment_score": 0.9,
+      "summary": "分析周杰伦第16张个人专辑《太阳之子》平装版与精装版及台版与内地版的差异，赞赏内地版在细节和包装上的用心超越。",
+      "category": "新歌",
+      "analyzed": 1
+    },
+    {
+      "id": 3683,
+      "title": "Jay Chou 周杰倫 on Instagram: \"Day2 ☀️🤘🏻🎸 Wherever I go, the sun follows. #太陽之子\"",
+      "link": "https://www.instagram.com/p/DgmJL-hk9VK",
+      "source": "Tavily (www.instagram.com)",
+      "snippet": "# Jay Chou 周杰倫 on Instagram: \"Day2 ☀️🤘🏻🎸 Wherever I go, the sun follows. #太陽之子\"\nDay2 ☀️🤘🏻🎸 Wherever I go, the sun follows. \n#太陽之子\n\n[Image: Photo by Jay Chou 周杰倫 on December 05, 2026. May be an image of text.]\n\n[Image: Photo by Jay Chou 周杰倫 on December 05, 2026. May be an image of costume, concert and text.]\n\n[Image: Photo by Jay Chou 周杰倫 on December 05, 2026. May be an image of concert and text.] [...] [Image: Photo by Jay Chou 周杰倫 on December 05, 2026. May be an image of one or more people, bangs, concert and text.]\n\n[Image: Photo by Jay Chou 周杰倫 on December 05, 2026. May be an image of one or more people, bangs, top, bolo tie, concert and text.]\n\n[Image: Photo by Jay Chou 周杰倫 on December 05, 2026. May be an image of concert and text.] [...] \n- Author: @jaychou (Jay Chou 周杰倫) (verified)\n- Posted: 2026-12-06T05:50:44+00:00\n- Type: carousel_container\n- Hashtags: #太陽之子\n- Likes: 23740\n- Comments: 289\n- Slides: 5",
+      "published_at": "Sun, 06 Dec 2026 05:50:44 GMT",
+      "collected_at": "2026-12-11 15:39:24",
+      "sentiment": "正面",
+      "sentiment_score": 0.9,
+      "summary": "周杰倫在社群媒體分享演唱會第2天的陽光好心情，自封為「太陽之子」。",
+      "category": "演唱會",
+      "analyzed": 1
+    },
+    {
+      "id": 3684,
+      "title": "周杰倫-太陽之子 - YouTube",
+      "link": "https://m.youtube.com/playlist?list=PLsg9gOJRoTdKD-HokvY7wUcVL51iY_3WX",
+      "source": "Tavily (m.youtube.com)",
+      "snippet": "About Press Copyright Contact us Creators Advertise Developers Terms Privacy Policy & Safety How YouTube works Test new features © 2026 Google LLC 周杰倫-太陽之子 - YouTube",
+      "published_at": "2026-12-11T15:39:07.046Z",
+      "collected_at": "2026-12-11 15:39:24",
+      "sentiment": "中性",
+      "sentiment_score": 0.5,
+      "summary": "YouTube上關於周杰倫歌曲太陽之子的網頁資訊",
+      "category": "其他",
+      "analyzed": 1
+    },
+    {
+      "id": 3685,
+      "title": "Jay Chou Concept Stock and G-DRAGON's Agency Upgrade Partnership to Jointly Develop AI and Robotics Products",
+      "link": "https://finance.yahoo.com/technology/ai/articles/jay-chou-concept-stock-g-010700515.html",
+      "source": "Tavily (finance.yahoo.com)",
+      "snippet": "# Jay Chou Concept Stock and G-DRAGON's Agency Upgrade Partnership to Jointly Develop AI and Robotics Products\nBuilding on their existing collaboration in concerts, exhibitions, artist IP and derivative products, the two parties will expand into global robot entertainment and AI robotics, focusing on robot parks, robot tours, and the joint development of AI trendy toys and companion robots for the Chinese, Korean and global markets.\n\nThe signing ceremony featured a robot fashion show and dance performance jointly presented by the two parties and UNITREE, set to classic BIGBANG tracks. [...] Founded in 2017 and listed on the Main Board of the Hong Kong Stock Exchange in July 2023, Star Plus Legend focuses on IP creation and operation. Known as the \"Jay Chou concept stock\", it has developed the CHOUCHOU IP around Jay Chou and produced his first outdoor reality show, J-Style Trip, which has aired for three seasons. The Company has also partnered with UNITREE to develop consumer-grade robots with strong IP attributes.\n\nFrom \"IP Collaboration\" to \"IP × Technology\" [...] In November 2025, Star Plus Legend subscribed, through an industrial fund, for no more than 7% of Galaxy's issued share capital, becoming a strategic shareholder. The cooperation initially covered concerts featuring Galaxy artists, large-scale themed exhibitions, and artist IP and derivative products. The new MOU builds on this relationship, extending cooperation into AI- and embodied AI-driven product and scenario development.",
+      "published_at": "Tue, 17 Nov 2026 01:07:00 GMT",
+      "collected_at": "2026-12-11 15:39:24",
+      "sentiment": "正面",
+      "sentiment_score": 0.9,
+      "summary": "周杰倫概念股巨星傳奇與GD經紀公司升級戰略合作，將共同開發AI與機器人娛樂產品。",
+      "category": "代言",
+      "analyzed": 1
+    },
+    {
+      "id": 3686,
+      "title": "周杰倫嘉年華2026世界巡迴演唱會 中國全場次 | EventGo - 台灣活動探索平台",
+      "link": "https://eventgo.tw/event/0d1382f8-43ce-4d99-a398-a075551b391b",
+      "source": "Tavily (eventgo.tw)",
+      "snippet": "🎵音樂免費\n\n# 周杰倫嘉年華2026世界巡迴演唱會 中國全場次\n\n標題有誤？\n\n## 活動介紹\n\n周杰倫嘉年華2026世界巡迴演唱會 中國全場次\n\n#### 活動簡介\n\n藝人：周杰倫將於青島舉辦演唱會，演出日期涵蓋 2026 年 9 月至 12 月。\n\n#### 時間與地點\n\n時間：2026-09-24, 2026-09-25, 2026-09-26, 2026-10-03, 2026-10-04, 2026-10-05, 2026-12-04, 2026-12-05, 2026-12-06, 2026-12-18, 2026-12-19, 2026-12-20\n\n場地：青島\n\n#### 費用與報名\n\n票價：0\n\n取票公告：開演前五天開放取票 ( 電子票券 )\n\n售票系統：大麥網，貓眼   XX : COSMOS   IN 高雄\n\nBIGBANG 2026~2027  WORLD TOUR  IN 高雄\n\n音樂",
+      "published_at": "Mon, 16 Nov 2026 00:00:00 GMT",
+      "collected_at": "2026-12-11 15:39:24",
+      "sentiment": "正面",
+      "sentiment_score": 0.8,
+      "summary": "周杰倫將於2026年9月至12月在青島舉辦多場嘉年華世界巡迴演唱會。",
+      "category": "演唱會",
+      "analyzed": 1
+    },
+    {
+      "id": 3687,
+      "title": "Danny Koo 許佳麟 on Facebook: \"新歌來了～～周杰倫【前世情人】…这首歌超级喜欢…由於太新，所以沒伴奏⋯自己重編cover⋯雖然不比周杰倫好聽，不過還是希望你們會喜歡⋯ 哈哈 YOUTUBE：https://youtu.be/ufve…\"",
+      "link": "https://www.facebook.com/DannyAhboy/videos/%E6%96%B0%E6%AD%8C%E4%BE%86%E4%BA%86-%E5%91%A8%E6%9D%B0%E5%80%AB%E5%89%8D%E4%B8%96%E6%83%85%E4%BA%BA%E8%BF%99%E9%A6%96%E6%AD%8C%E8%B6%85%E7%BA%A7%E5%96%9C%E6%AC%A2%E7%94%B1%E6%96%BC%E5%A4%AA%E6%96%B0%E6%89%80%E4%BB%A5%E6%B2%92%E4%BC%B4%E5%A5%8F-%E8%87%AA%E5%B7%B1%E9%87%8D%E7%B7%A8cover-%E9%9B%96%E7%84%B6%E4%B8%8D%E6%AF%94%E5%91%A8%E6%9D%B0%E5%80%AB%E5%A5%BD%E8%81%BD%E4%B8%8D%E9%81%8E%E9%82%84%E6%98%AF%E5%B8%8C%E6%9C%9B%E4%BD%A0%E5%80%91%E6%9C%83%E5%96%9C%E6%AD%A1-%E5%93%88%E5%93%88-youtube/10154220699239889",
+      "source": "Tavily (www.facebook.com)",
+      "snippet": "# Danny Koo 許佳麟 on Facebook: \"新歌來了～～周杰倫【前世情人】…这首歌超级喜欢…由於太新，所以沒伴奏⋯自己重編cover⋯雖然不比周杰倫好聽，不過還是希望你們會喜歡⋯ 哈哈 YOUTUBE：\n新歌來了～～周杰倫【前世情人】…这首歌超级喜欢…由於太新，所以沒伴奏⋯自己重編cover⋯雖然不比周杰倫好聽，不過還是希望你們會喜歡⋯ 哈哈\nYOUTUBE：\n- Author: Danny Koo 許佳麟\n- Posted: 2016-06-06T10:10:55+00:00\n- Links: \n- Reactions: 8931\n- Comment count: 83\n- Privacy: Public\n## Comments\n- 晨羽: 呂維謙 好聽💕💕💕\n- Zong Wei: 杰迷在此✌\n- 王薏涵: 很喜歡這首,對Jay自己來說意義也很大,good!\n- Karlok Low: 把你和周杰伦的勇气播超好听 [...] \n- 劉心: 真的真的好喜歡❤️\n- Yu Ting Hsueh: Good ~like󾌲\n- 王鹏煌: 谁要mp3 跟我说\n- Sally Daisy Chong: 唱的非常的好，杰倫聽到一定也說好聽的󾮞󾮞󾮞󾮗󾮗󾮗\n- Lee Pui Yee: Danny, 6/8/16 会去杰伦演唱会吗？ 真希望巧遇你 󾌪 加油加油，你的cover 很棒！！\n- Lau Yuet Yu: 󾬓󾬓󾬓\n- Stephnie Ng: 我也很喜欢周杰伦！\n- Shan Chow: 好❤️聽\n- Cristine Cai: 好赞！好好听\n- 張綠綠: 超強󾮗🏻󾌲󾮞🏻\n- 劉伊珊: 好好聽喔~Thomaz Yang Liu Lucas Liu Liu\n- JanLin Yeh: 󾮗🏻󾮗🏻\n- 陳國榮: 为什么哥你不唱假音的!\n- Yiyi Purple: 你真的好強！這首歌超新！很棒~ [...] \n- 鄭曉君: 謝宏偉如何\n- 楊春春: 真快。。厲害了\n- 周庭: 陳小以 ❤️\n- Aurora Jiaqi Guo: Hao ting ei!\n- Pinky Lee: 好听 加油\n- Khua Ching Wee: 超級棒\n- John Tea: 唱得不錯啊！給你讚！󾮗󾮗󾮗󾮗\n- Alycia Yenci: 好好听\n- 鄭佩玲: 終於有人\n- 賴暄蓉: <3 ~~哇~好棒\n- 張慈恩: 殷如萱 不錯聽󾮗\n- 陳珺哥: 好好聽，有你的味道󾬐\n- 王婕蓁: 啊啊啊超喜歡\n- 哈小潔: 游晴子 他唱的好好聽󾌧\n- Iris Lim: 好听󾮞\n- Wei Choon: 那個字應該是讀晝夜(Zhou Ye)吧，書和晝是有一些差別的喔，蠻好聽的，Rap強！\n- Yuting Wei: 好好聽󾌧\n- 越香: 超好聽\n- 林佳縈: 劉豪󾆝‍󾆞‍󾆜‍󾆛\n- YiFong Goh: 好听",
+      "published_at": "Mon, 06 Jun 2016 10:10:55 GMT",
+      "collected_at": "2026-12-11 15:39:24",
+      "sentiment": "正面",
+      "sentiment_score": 0.95,
+      "summary": "歌手許佳麟翻唱周杰倫新歌《前世情人》獲得粉絲與網友的一致好評與喜愛。",
+      "category": "新歌",
+      "analyzed": 1
+    },
+    {
+      "id": 3688,
+      "title": "Jay Chou 周杰倫【湘女多情 The Girl from Hunan】Official Music Video",
+      "link": "https://www.youtube.com/watch?v=71NKZxTCuek",
+      "source": "Tavily (www.youtube.com)",
+      "snippet": "# Jay Chou 周杰倫【湘女多情 The Girl from Hunan】Official Music Video\n周杰倫【湘女多情】MV\n\n「湘女多情」該詞典故源自娥皇、女英尋夫的《楚辞·九歌》傳說，象徵堅貞的愛情與對理想的追求，作詞者方文山以此為主題，細膩地揉出中國古典與現代的委婉難言的愁緒。整首歌像一幅古代工筆畫般，將湘女的惆悵思念之情、戲曲班和鳥的熱鬧喧嘩、落花繽紛的浪漫，加上暮色渲染，成為一幅情長卷軸，讓周氏中國風再添一曲佳作。\n\n#jaychou #周杰倫 #湘女多情 #GirlFromHunan\n\n℗&© JVR MUSIC INTERNATIONAL LTD. \nJVR Music Publishing Contact: jvrservice@jvrmusic.com\n- Author: 周杰倫 Jay Chou\n- Channel: \n- Published: 2026-11-26\n- View count: 9,422,054 views [...] \n\n## Related\n- \n- \n- \n- \n- \n- \n- \n- \n- \n- \n- \n- \n- \n- \n- \n- \n- \n- \n- \n-",
+      "published_at": "Thu, 26 Nov 2026 00:00:00 GMT",
+      "collected_at": "2026-12-11 15:39:24",
+      "sentiment": "中性",
+      "sentiment_score": 0.6,
+      "summary": "Jay Chou 周杰倫【湘女多情 The Girl from Hunan】Official Music Video",
+      "category": "新歌",
+      "analyzed": 1
     }
   ],
   "analysis_reports": [
@@ -55038,6 +55150,17 @@
       "daily_summary": "今日共搜集 50 篇周杰倫相關新聞。",
       "key_events": "周杰倫歌曲大約187首而已（加上原聲帶自己有錄音的 和新專輯）、華裔廚師遭圍毆亡！周杰倫痛心發聲 21年前舊歌〈紐約地鐵〉竟藏神巧合、Listen to Jay Chou's Bedtime Stories - Album by Jay Chou",
       "created_at": "2026-12-10 14:48:47"
+    },
+    {
+      "id": 262,
+      "report_date": "2026-12-11",
+      "total_articles": 8,
+      "positive_count": 6,
+      "negative_count": 0,
+      "neutral_count": 2,
+      "daily_summary": "今日共搜集 50 篇周杰倫相關新聞。",
+      "key_events": "周杰倫專輯介紹 太陽之子 | TikTok、太阳之子专辑平装版和精装版什么区别、Jay Chou 周杰倫 on Instagram: \"Day2 ☀️🤘🏻🎸 Wherever I go, the sun follows. #太陽之子\"",
+      "created_at": "2026-12-11 15:40:23"
     }
   ],
   "notification_logs": [
@@ -58778,11 +58901,25 @@
       "message": "每日報告",
       "status": "成功",
       "sent_at": "2026-12-10 14:48:49"
+    },
+    {
+      "id": 535,
+      "channel": "Line",
+      "message": "每日報告",
+      "status": "成功",
+      "sent_at": "2026-12-11 15:40:24"
+    },
+    {
+      "id": 536,
+      "channel": "Telegram",
+      "message": "每日報告",
+      "status": "成功",
+      "sent_at": "2026-12-11 15:40:25"
     }
   ],
   "_meta": {
-    "nextArticleId": 3681,
-    "nextReportId": 262,
-    "nextLogId": 535
+    "nextArticleId": 3689,
+    "nextReportId": 263,
+    "nextLogId": 537
   }
 }
