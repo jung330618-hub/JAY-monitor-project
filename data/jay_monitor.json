@@ -42330,11 +42330,11 @@
       "snippet": "近年在周杰倫巡迴演唱會期間，社交平台上不時出現他乘坐公務包機抵達演出城市的畫面。不僅是周杰倫喜歡搭乘公務包機，多項市場資料顯示，近期大陸的公務航空市場增長明顯，越來越多企業和高淨值人群開始視為一種按需購買的出行服務。據航班管家相關報告，2026年上半年，大陸國內及跨境公務航段運行量年增率近10％，其 ...",
       "published_at": "2026-11-18T16:01:00.000Z",
       "collected_at": "2026-11-19 07:49:09",
-      "sentiment": null,
-      "sentiment_score": null,
-      "summary": null,
-      "category": null,
-      "analyzed": 0
+      "sentiment": "正面",
+      "sentiment_score": 0.7,
+      "summary": "周杰倫巡演御用！陸公務包機市場爆發 運行量年增逾1成",
+      "category": "演唱會",
+      "analyzed": 1
     },
     {
       "id": 3025,
@@ -42344,11 +42344,11 @@
       "snippet": "將 Yahoo 設為首選來源，在 Google 上查看更多我們的精彩報導 周杰倫2027年世界巡迴演唱會武漢站近日正式官宣，將於4月9日至11日連續三天在武漢體育中心主體育場熱鬧登場。本次巡演主打「一城一名」特色，武漢站特別以經典名曲《蘭亭序》作為專屬主題。 然而，隨著售票資訊曝光，最便宜的人民幣580元（約新台幣2,860元）看台票竟被標註為「大螢幕觀演區，僅能觀看大螢幕」，意外掀起歌迷與網友的 ...",
       "published_at": "2026-11-18T20:36:00.000Z",
       "collected_at": "2026-11-19 07:49:09",
-      "sentiment": null,
-      "sentiment_score": null,
-      "summary": null,
-      "category": null,
-      "analyzed": 0
+      "sentiment": "正面",
+      "sentiment_score": 0.8,
+      "summary": "周杰倫武漢開唱「2860元僅能看螢幕」？歌迷掀論戰：花錢進場看直播？",
+      "category": "演唱會",
+      "analyzed": 1
     },
     {
       "id": 3026,
@@ -43674,11 +43674,11 @@
       "snippet": "周杰倫遭酸「划水」3小時只唱90分鐘？真相翻轉打臉黑粉　黃牛票狂飆6倍  鏡週刊Mirror Media",
       "published_at": "2026-04-09T07:00:00.000Z",
       "collected_at": "2026-11-20 07:40:40",
-      "sentiment": null,
-      "sentiment_score": null,
-      "summary": null,
-      "category": null,
-      "analyzed": 0
+      "sentiment": "正面",
+      "sentiment_score": 0.8,
+      "summary": "周杰倫演唱會遭酸划水的謠言被真相打臉，且黃牛票價格狂飆6倍展現超高人氣。",
+      "category": "演唱會",
+      "analyzed": 1
     },
     {
       "id": 3121,
@@ -43688,11 +43688,11 @@
       "snippet": "周杰倫北京演唱會被搶！　歌迷趁大雨打劫...「周邊商品區」成0元購  鏡週刊Mirror Media",
       "published_at": "2026-06-29T07:00:00.000Z",
       "collected_at": "2026-11-20 07:40:40",
-      "sentiment": null,
-      "sentiment_score": null,
-      "summary": null,
-      "category": null,
-      "analyzed": 0
+      "sentiment": "負面",
+      "sentiment_score": 0.1,
+      "summary": "周杰倫北京演唱會周邊商品區在暴雨中遭歌迷趁亂搶劫。",
+      "category": "演唱會",
+      "analyzed": 1
     },
     {
       "id": 3122,
@@ -43702,11 +43702,11 @@
       "snippet": "獨家／全球第一人！周杰倫制霸4國國家體育場　6月首唱北京鳥巢日期曝光  鏡週刊Mirror Media",
       "published_at": "2026-05-09T07:00:00.000Z",
       "collected_at": "2026-11-20 07:40:40",
-      "sentiment": null,
-      "sentiment_score": null,
-      "summary": null,
-      "category": null,
-      "analyzed": 0
+      "sentiment": "正面",
+      "sentiment_score": 0.95,
+      "summary": "周杰倫成為全球第一人制霸四國國家體育場，並曝光6月北京鳥巢開唱日期。",
+      "category": "演唱會",
+      "analyzed": 1
     },
     {
       "id": 3123,
@@ -43716,11 +43716,11 @@
       "snippet": "周杰倫全新巡迴演唱會來了！老搭檔當總監  鏡週刊Mirror Media",
       "published_at": "2026-02-10T08:00:00.000Z",
       "collected_at": "2026-11-20 07:40:40",
-      "sentiment": null,
-      "sentiment_score": null,
-      "summary": null,
-      "category": null,
-      "analyzed": 0
+      "sentiment": "正面",
+      "sentiment_score": 0.8,
+      "summary": "周杰倫即將舉辦全新巡迴演唱會，並由老搭檔擔任總監。",
+      "category": "演唱會",
+      "analyzed": 1
     },
     {
       "id": 3124,
@@ -43730,11 +43730,11 @@
       "snippet": "周杰倫10年沒開簽唱會「有望辦在網球場」　被問台灣演唱會回應了！  ETtoday星光雲",
       "published_at": "2026-03-24T07:00:00.000Z",
       "collected_at": "2026-11-20 07:40:40",
-      "sentiment": null,
-      "sentiment_score": null,
-      "summary": null,
-      "category": null,
-      "analyzed": 0
+      "sentiment": "正面",
+      "sentiment_score": 0.8,
+      "summary": "周杰倫透露10年沒開的簽唱會有望在網球場舉辦，並對台灣演唱會作出回應。",
+      "category": "演唱會",
+      "analyzed": 1
     },
     {
       "id": 3125,
@@ -43744,11 +43744,11 @@
       "snippet": "鄉民監察院／「洋流」是假象？ 羅旺哲：至少要像周杰倫演唱會「下水道都有粉絲在聽」  FTNN 新聞網",
       "published_at": "2026-09-16T07:00:00.000Z",
       "collected_at": "2026-11-20 07:40:40",
-      "sentiment": null,
-      "sentiment_score": null,
-      "summary": null,
-      "category": null,
-      "analyzed": 0
+      "sentiment": "正面",
+      "sentiment_score": 0.9,
+      "summary": "媒體人羅旺哲以周杰倫演唱會「下水道都有粉絲在聽」的盛況，來形容其超高人氣與影響力。",
+      "category": "演唱會",
+      "analyzed": 1
     },
     {
       "id": 3126,
@@ -43758,11 +43758,11 @@
       "snippet": "周杰倫新巡演來了！海報曝光「機械戰士造型」 杭州起跑- 娛樂  華視新聞網",
       "published_at": "2026-02-13T08:00:00.000Z",
       "collected_at": "2026-11-20 07:40:40",
-      "sentiment": null,
-      "sentiment_score": null,
-      "summary": null,
-      "category": null,
-      "analyzed": 0
+      "sentiment": "正面",
+      "sentiment_score": 0.9,
+      "summary": "周杰倫將舉辦全新巡迴演唱會，海報曝光機械戰士造型並以杭州作為首站起跑。",
+      "category": "演唱會",
+      "analyzed": 1
     },
     {
       "id": 3127,
@@ -43772,11 +43772,11 @@
       "snippet": "周杰倫演唱會門票「溢價近7倍」！黃牛遭重罰264萬反控警「釣魚執法」  LINE TODAY",
       "published_at": "2026-02-26T08:00:00.000Z",
       "collected_at": "2026-11-20 07:40:40",
-      "sentiment": null,
-      "sentiment_score": null,
-      "summary": null,
-      "category": null,
-      "analyzed": 0
+      "sentiment": "負面",
+      "sentiment_score": 0.2,
+      "summary": "周杰倫演唱會門票遭黃牛誇張溢價轉售，警方重罰黃牛後引發其反控釣魚執法。",
+      "category": "演唱會",
+      "analyzed": 1
     },
     {
       "id": 3128,
@@ -43786,11 +43786,11 @@
       "snippet": "看完周董演唱會1年！網投訴「突收查黃牛票公文」　怒轟文化局擾民  娛樂星聞",
       "published_at": "2026-01-08T08:00:00.000Z",
       "collected_at": "2026-11-20 07:40:40",
-      "sentiment": null,
-      "sentiment_score": null,
-      "summary": null,
-      "category": null,
-      "analyzed": 0
+      "sentiment": "負面",
+      "sentiment_score": 0.2,
+      "summary": "民眾看完周杰倫演唱會一年後突收查黃牛票公文，怒轟文化局擾民。",
+      "category": "演唱會",
+      "analyzed": 1
     },
     {
       "id": 3129,
@@ -43800,11 +43800,11 @@
       "snippet": "吳宗憲自爆演唱會「找周杰倫當嘉賓？」霸氣強調：若開口邀他來的機率是 9 成  COOL-STYLE 潮流生活網",
       "published_at": "2026-02-06T08:00:00.000Z",
       "collected_at": "2026-11-20 07:40:40",
-      "sentiment": null,
-      "sentiment_score": null,
-      "summary": null,
-      "category": null,
-      "analyzed": 0
+      "sentiment": "正面",
+      "sentiment_score": 0.8,
+      "summary": "吳宗憲自爆若開口邀請周杰倫擔任演唱會嘉賓，成行的機率高達九成。",
+      "category": "演唱會",
+      "analyzed": 1
     },
     {
       "id": 3130,
@@ -43814,11 +43814,11 @@
       "snippet": "周杰倫演唱會紀念收藏卡1/21限量上市！超稀有親簽卡、兌換卡以及獨家花絮卡，趕緊帶回家- 火報  墨新聞-MORE News",
       "published_at": "2026-01-21T08:00:00.000Z",
       "collected_at": "2026-11-20 07:40:40",
-      "sentiment": null,
-      "sentiment_score": null,
-      "summary": null,
-      "category": null,
-      "analyzed": 0
+      "sentiment": "正面",
+      "sentiment_score": 0.9,
+      "summary": "周杰倫演唱會紀念收藏卡將於1月21日限量上市，包含親簽卡與獨家花絮卡等稀有品項。",
+      "category": "演唱會",
+      "analyzed": 1
     },
     {
       "id": 3131,
@@ -43828,11 +43828,11 @@
       "snippet": "周杰倫杭州演唱會遭控「划水」！ 粉絲幫緩頰 黃牛票照飆6倍  壹電視",
       "published_at": "2026-04-10T07:00:00.000Z",
       "collected_at": "2026-11-20 07:40:40",
-      "sentiment": null,
-      "sentiment_score": null,
-      "summary": null,
-      "category": null,
-      "analyzed": 0
+      "sentiment": "負面",
+      "sentiment_score": 0.3,
+      "summary": "周杰倫杭州演唱會遭指控演出敷衍，儘管粉絲出面緩頰，黃牛票價依然飆漲6倍。",
+      "category": "演唱會",
+      "analyzed": 1
     },
     {
       "id": 3132,
@@ -43842,11 +43842,11 @@
       "snippet": "台北流行音樂中心文化館常設展「唱 我們的歌 流行音樂故事展 2.0」將於12月5日盛大開幕，並自11月18日起搶先開賣預售優惠票。本次展覽以「島嶼百年生活圖鑑」為題，持續擴充臺灣流行音樂的歷史脈絡與當代音樂內容，透過不同年代的歌曲、珍貴展品與生活場景，呈現臺灣近百年來的社會變遷與生活記憶。展覽除了增設1930年代大稻埕經典「孔雀珈琲店」場景、豐富各語種選歌，也補充周杰倫、江蕙、林俊傑及告五人等歌手 ...",
       "published_at": "2026-11-18T15:51:17.000Z",
       "collected_at": "2026-11-20 07:40:40",
-      "sentiment": null,
-      "sentiment_score": null,
-      "summary": null,
-      "category": null,
-      "analyzed": 0
+      "sentiment": "正面",
+      "sentiment_score": 0.8,
+      "summary": "周杰倫與江蕙等歌手的珍藏品將於北流常設展2.0中罕見曝光，呈現臺灣流行音樂百年歷史。",
+      "category": "其他",
+      "analyzed": 1
     },
     {
       "id": 3133,
@@ -43856,11 +43856,11 @@
       "snippet": "綜合陸媒報導，周杰倫「嘉年華2027世界巡迴演唱會」武漢站將於4月9日至11日，在武漢體育中心主體育場連唱三天。根據票務平台公布的資訊，武漢站看台票價分為人民幣580元、780元、1080元及1380元，內場票則有1880元、2080元及2380元；其中，最低價的580元票區因座位受到設備遮 ...",
       "published_at": "2026-11-18T04:30:00.000Z",
       "collected_at": "2026-11-20 07:40:40",
-      "sentiment": null,
-      "sentiment_score": null,
-      "summary": null,
-      "category": null,
-      "analyzed": 0
+      "sentiment": "負面",
+      "sentiment_score": 0.2,
+      "summary": "周杰倫演唱會武漢站部分低價票因視線受阻引發歌迷不滿與吐槽。",
+      "category": "演唱會",
+      "analyzed": 1
     },
     {
       "id": 3134,
@@ -43870,11 +43870,11 @@
       "snippet": "近年在周杰倫巡迴演唱會期間，社交平台上不時出現他乘坐公務包機抵達演出城市的畫面。不僅是周杰倫喜歡搭乘公務包機，多項市場資料顯示，近期大陸的公務航空市場增長明顯，越來越多企業和高淨值人群開始視為一種按需購買的出行服務。據航班管家相關報告，2026年上半年，大陸國內及跨境公務航段運行量年增率近10％，其 ...",
       "published_at": "2026-11-18T16:01:00.000Z",
       "collected_at": "2026-11-20 07:40:40",
-      "sentiment": null,
-      "sentiment_score": null,
-      "summary": null,
-      "category": null,
-      "analyzed": 0
+      "sentiment": "正面",
+      "sentiment_score": 0.7,
+      "summary": "周杰倫巡演御用！陸公務包機市場爆發 運行量年增逾1成",
+      "category": "演唱會",
+      "analyzed": 1
     },
     {
       "id": 3135,
@@ -43884,11 +43884,11 @@
       "snippet": "將 Yahoo 設為首選來源，在 Google 上查看更多我們的精彩報導 周杰倫2027年世界巡迴演唱會武漢站近日正式官宣，將於4月9日至11日連續三天在武漢體育中心主體育場熱鬧登場。本次巡演主打「一城一名」特色，武漢站特別以經典名曲《蘭亭序》作為專屬主題。 然而，隨著售票資訊曝光，最便宜的人民幣580元（約新台幣2,860元）看台票竟被標註為「大螢幕觀演區，僅能觀看大螢幕」，意外掀起歌迷與網友的 ...",
       "published_at": "2026-11-18T20:36:00.000Z",
       "collected_at": "2026-11-20 07:40:40",
-      "sentiment": null,
-      "sentiment_score": null,
-      "summary": null,
-      "category": null,
-      "analyzed": 0
+      "sentiment": "正面",
+      "sentiment_score": 0.8,
+      "summary": "周杰倫武漢開唱「2860元僅能看螢幕」？歌迷掀論戰：花錢進場看直播？",
+      "category": "演唱會",
+      "analyzed": 1
     },
     {
       "id": 3136,
@@ -43898,11 +43898,11 @@
       "snippet": "【大紀元2026年03月24日訊】（大紀元記者馬維芬報導）周杰倫帶著新專輯《太陽之子》回歸，今（24）日在MV首映會上，除了公開兩首新歌MV，還特別開放記者聯訪，他更透露未來計畫公開向昆凌 ...",
       "published_at": "2026-03-24T15:41:00.000Z",
       "collected_at": "2026-11-20 07:40:40",
-      "sentiment": null,
-      "sentiment_score": null,
-      "summary": null,
-      "category": null,
-      "analyzed": 0
+      "sentiment": "正面",
+      "sentiment_score": 0.7,
+      "summary": "周杰倫公開2首新歌 預告曝光向昆凌求婚畫面",
+      "category": "新歌",
+      "analyzed": 1
     },
     {
       "id": 3137,
@@ -43912,11 +43912,11 @@
       "snippet": "臺北流行音樂中心文化館常設展「唱 我們的歌 流行音樂故事展 2.0」將於12月5日正式開幕，本次以「島嶼百年生活圖鑑」為主題，從1930年代大稻埕的「孔雀珈琲店」，一路帶領觀眾走進臺灣近百年流行音樂發展，除了新增珍貴歷史場景，也展出周杰倫、江蕙、林俊傑及告五人等歌手的演唱會服裝與相關收藏，讓樂迷近距離感受不同世代的音樂魅力。",
       "published_at": "2026-11-18T22:46:46.000Z",
       "collected_at": "2026-11-20 07:40:40",
-      "sentiment": null,
-      "sentiment_score": null,
-      "summary": null,
-      "category": null,
-      "analyzed": 0
+      "sentiment": "中性",
+      "sentiment_score": 0.6,
+      "summary": "周杰倫、江蕙演唱會服裝在這裡！21位音樂人獻聲導覽 許富凱也加入",
+      "category": "演唱會",
+      "analyzed": 1
     },
     {
       "id": 3138,
@@ -43926,11 +43926,11 @@
       "snippet": "北流文化館常設展《唱 我們的歌 流行音樂故事展 2.0》12月5日盛大登場，以「島嶼百年生活圖鑑」串聯臺灣流行音樂史與當代脈絡。展覽橫跨4至6樓，新增1930年代「孔雀珈琲店」場景、互動投影與音樂祭專區，並集結周杰倫、江蕙、林俊傑、告五人等珍貴展品，更由黃韻玲、許富凱加入共21位跨世代音樂人獻聲導覽，帶樂迷重溫百年音樂與生活記憶。",
       "published_at": "2026-11-19T04:20:00.000Z",
       "collected_at": "2026-11-20 07:40:40",
-      "sentiment": null,
-      "sentiment_score": null,
-      "summary": null,
-      "category": null,
-      "analyzed": 0
+      "sentiment": "中性",
+      "sentiment_score": 0.5,
+      "summary": "周杰倫、江蕙、林俊傑戰袍獨家亮相，北流《唱 我們的歌 流行音樂故事展 2.0》集結臺灣百年流行音樂故事 12/5 盛大開幕！",
+      "category": "生活",
+      "analyzed": 1
     },
     {
       "id": 3139,
@@ -43940,11 +43940,11 @@
       "snippet": "天王周杰倫2027年武漢演唱會正式官宣，將於4月9日至11日在武漢體育中心主體育場連唱3天，沒想到最低票價580元（人民幣，下同，約台幣2856元）的座位，竟被標註為「大螢幕觀演區，僅能觀看大螢幕」，意味著花錢進場卻無法直接看到周杰倫本人，引發歌迷兩極反應。有人質疑，根本是花錢到現場看直播。",
       "published_at": "2026-11-17T03:18:00.000Z",
       "collected_at": "2026-11-20 07:40:40",
-      "sentiment": null,
-      "sentiment_score": null,
-      "summary": null,
-      "category": null,
-      "analyzed": 0
+      "sentiment": "中性",
+      "sentiment_score": 0.5,
+      "summary": "周杰倫演唱會「賣2800螢幕票」看不到本人！歌迷怒：進場看直播嗎",
+      "category": "演唱會",
+      "analyzed": 1
     },
     {
       "id": 3140,
@@ -43954,11 +43954,11 @@
       "snippet": "北流「唱 我們的歌 流行音樂故事展 2.0」將於12月5日盛大開幕。展覽以「島嶼百年生活圖鑑」為題，全新規劃復刻大稻埕美學的孔雀珈琲店，並擴充周杰倫、江蕙、林俊傑及告五人等天王天后與人氣樂團的珍貴展品與演唱會服裝。早鳥預售票於11月18日起全面開賣，並集結黃韻玲與許富凱等21位重量級導覽陣容，邀請樂迷一同沉浸於臺灣百年流行音樂的動人歷史記憶。",
       "published_at": "2026-11-18T07:47:00.000Z",
       "collected_at": "2026-11-20 07:40:40",
-      "sentiment": null,
-      "sentiment_score": null,
-      "summary": null,
-      "category": null,
-      "analyzed": 0
+      "sentiment": "正面",
+      "sentiment_score": 0.7,
+      "summary": "江蕙、周杰倫演唱會戰袍在這裡！北流展覽升級 21位大咖也助陣",
+      "category": "演唱會",
+      "analyzed": 1
     },
     {
       "id": 3141,
@@ -43968,11 +43968,11 @@
       "snippet": "周杰倫與林書豪兩人私下是交情深厚的好友，時常會互相鬥嘴、互虧，近日林書豪最新一篇貼文在針對 NBA 球星柯瑞（Stephen Curry）的比賽表現進行分析，沒想到竟然又吸引到周杰倫本人留言回應虧「怕沒人留言給你」，讓林書豪忍不住回嗆「你是不是每天沒事做？」再度笑翻眾多網友。",
       "published_at": "2026-11-12T12:59:00.000Z",
       "collected_at": "2026-11-20 07:40:40",
-      "sentiment": null,
-      "sentiment_score": null,
-      "summary": null,
-      "category": null,
-      "analyzed": 0
+      "sentiment": "中性",
+      "sentiment_score": 0.5,
+      "summary": "周杰倫、林書豪社群隔空互嗆笑翻網友！豪哥狠虧周董「你是不是每天沒事做？」",
+      "category": "其他",
+      "analyzed": 1
     },
     {
       "id": 3142,
@@ -43982,11 +43982,11 @@
       "snippet": "臺北流行音樂中心文化館常設展《唱 我們的歌 流行音樂故事展 2.0》將於12月5日開幕，今（18日）起開賣預售優惠票。展覽以「島嶼百年生活圖鑑」為主題，集結周杰倫、江蕙、林俊傑及告五人等歌手的演唱會服裝與珍貴展品，還邀請五月天阿信、李宗盛、伍佰等21位音樂人擔任語音導覽，帶領觀眾重溫台灣流行音樂的百年記憶。",
       "published_at": "2026-11-18T13:12:00.000Z",
       "collected_at": "2026-11-20 07:40:40",
-      "sentiment": null,
-      "sentiment_score": null,
-      "summary": null,
-      "category": null,
-      "analyzed": 0
+      "sentiment": "中性",
+      "sentiment_score": 0.6,
+      "summary": "周杰倫、江蕙珍貴戰袍曝光！黃韻玲、許富凱也加入 新身分揭曉",
+      "category": "演唱會",
+      "analyzed": 1
     },
     {
       "id": 3143,
@@ -51631,6 +51631,76 @@
       "summary": "Jay Chou 周杰倫【湘女多情 The Girl from Hunan】Official Music Video",
       "category": "新歌",
       "analyzed": 1
+    },
+    {
+      "id": 3689,
+      "title": "#周杰伦 《#太阳之子 》MV公开，拍摄过程像一部大片，创下单支MV最高成本#周杰伦新歌 #周杰伦太阳之子MV",
+      "link": "https://www.youtube.com/watch?v=YIum9i9FxlM",
+      "source": "Tavily (www.youtube.com)",
+      "snippet": "# #周杰伦 《#太阳之子 》MV公开，拍摄过程像一部大片，创下单支MV最高成本#周杰伦新歌 #周杰伦太阳之子MV\n# #周杰伦 《#太阳之子 》MV公开，拍摄过程像一部大片，创下单支MV最高成本#周杰伦新歌 #周杰伦太阳之子MV\n\n#周杰伦 《#太阳之子 》MV公开，拍摄过程像一部大片，创下单支MV最高成本#周杰伦新歌 #周杰伦太阳之子MV\n- Author: 白强游记\n- Channel: \n- Published: 2026-11-27\n- View count: 2 views\n## Related\n- \n- \n- \n- \n- \n- \n- \n- \n- \n- \n- \n- \n- \n- \n- \n- \n- \n- \n-",
+      "published_at": "Fri, 27 Nov 2026 00:00:00 GMT",
+      "collected_at": "2026-12-12 15:01:18",
+      "sentiment": "正面",
+      "sentiment_score": 0.9,
+      "summary": "周杰倫新歌《太陽之子》MV正式公開，拍攝規模宛如大片且創下單支MV最高成本紀錄。",
+      "category": "新歌",
+      "analyzed": 1
+    },
+    {
+      "id": 3690,
+      "title": "鄭嘉嘉 on Facebook: \"周杰倫最新專輯首刷預購版降價求有緣人 和特製畫 因舊疾又復發 右膝ACL PCL recon少MCL半月板鈣化 骨刺 脊椎側彎 左膝ACL torn 半月板損傷 專輯只要700含運 畫因被惡意拒收只要…\"",
+      "link": "https://www.facebook.com/groups/55319339932/posts/10164711156914933",
+      "source": "Tavily (www.facebook.com)",
+      "snippet": "# 鄭嘉嘉 on Facebook: \"周杰倫最新專輯首刷預購版降價求有緣人 和特製畫 因舊疾又復發 右膝ACL PCL recon少MCL半月板鈣化 骨刺 脊椎側彎 左膝ACL torn 半月板損傷 專輯只要700含運 畫因被惡意拒收只要…\"\n周杰倫最新專輯首刷預購版降價求有緣人\n和特製畫\n\n因舊疾又復發\n\n右膝ACL PCL recon少MCL半月板鈣化 骨刺 脊椎側彎\n\n左膝ACL torn 半月板損傷\n\n專輯只要700含運\n\n畫因被惡意拒收只要700含運\n\n真正要的杰迷再私\n\n非常感謝!!!\n\n[Image: May be an image of text]\n- Author: 鄭嘉嘉\n- Group: Jay Chou 周杰倫粉絲團\n- Posted: 2026-12-05T03:25:26+00:00\n- Shared link: \n- Links: \n- Reactions: 2\n- Comment count: 0\n- Shares: 0\n- Privacy: Public group",
+      "published_at": "Sat, 05 Dec 2026 03:25:26 GMT",
+      "collected_at": "2026-12-12 15:01:18",
+      "sentiment": "負面",
+      "sentiment_score": 0.2,
+      "summary": "粉絲因舊疾復發而忍痛降價出售周杰倫專輯與特製畫作籌措醫療相關費用。",
+      "category": "其他",
+      "analyzed": 1
+    },
+    {
+      "id": 3691,
+      "title": "售 二手(有使用痕跡) 周杰倫專輯 2010年版 跨時代 3D鐵盒版(CD+DVD) $500 可開賣便貨+38",
+      "link": "https://www.threads.com/@realfang0606/post/DgpfaY0nzQI/%E5%94%AE-%E4%BA%8C%E6%89%8B%E6%9C%89%E4%BD%BF%E7%94%A8%E7%97%95%E8%B7%A1%E5%91%A8%E6%9D%B0%E5%80%AB%E5%B0%88%E8%BC%AF-2010%E5%B9%B4%E7%89%88%E8%B7%A8%E6%99%82%E4%BB%A3-3d%E9%90%B5%E7%9B%92%E7%89%88cddvd-500%E5%8F%AF%E9%96%8B%E8%B3%A3%E4%BE%BF%E8%B2%A838",
+      "source": "Tavily (www.threads.com)",
+      "snippet": "Home New thread Search Messages Activity Profile Insights Log in More Thread 740 views realfang0606 周杰倫 16h 售 二手(有使用痕跡) 周杰倫專輯 2010年版 跨時代 3D鐵盒版(CD+DVD) $500 可開賣便貨+38 Translate 14 7 6 Log in or sign up for Threads See what people are talking about and join the conversation. Log in with username instead",
+      "published_at": "Mon, 07 Dec 2026 13:02:39 GMT",
+      "collected_at": "2026-12-12 15:01:18",
+      "sentiment": "中性",
+      "sentiment_score": 0.5,
+      "summary": "網友在社群平台發文出售周杰倫2010年《跨時代》3D鐵盒版二手專輯。",
+      "category": "其他",
+      "analyzed": 1
+    },
+    {
+      "id": 3692,
+      "title": "🔥【請了3年，來了4年，周杰倫為什麼不去了？】竟有人當著他的面唱疑似抄襲的歌，真當他聽不出來？！",
+      "link": "https://www.youtube.com/watch?v=-lZAiVkcs5U",
+      "source": "Tavily (www.youtube.com)",
+      "snippet": "# 🔥【請了3年，來了4年，周杰倫為什麼不去了？】竟有人當著他的面唱疑似抄襲的歌，真當他聽不出來？！\n《好聲音》花了3年才請到周杰倫，他卻在連續擔任4年導師後離開了節目。\n當著周杰倫的面唱涉嫌抄襲他的歌，李健的神級點評、薛之謙的委婉質疑，以及周杰倫4年零冠軍的導師經歷，背後究竟有哪些故事？\n別人忙著爭冠軍，周杰倫到底是去幹嘛的？\n你覺得周杰倫為什麼後來不再參加《好聲音》？歡迎留言討論！\n\n#周杰倫 #中國好聲音 #離人愁 #李健 #薛之謙 #華語樂壇 #娛樂圈深水炸彈\n- Author: 娛樂圈深水炸彈\n- Channel: \n- Published: 2026-12-04\n- View count: 259,715 views [...] \n## Transcript\n就差把抄襲兩個字貼他腦門上 《中國好聲音》作為當年的頂級音樂節目 不可能不清楚《離人愁》這首歌的抄襲爭議 但還是讓選手登台唱 於是 就發生了離譜的一幕： 選手當著周杰倫的面 演唱了一首抄襲歌曲《離人愁》 對於業內專業人士 一首歌的那幾句是不是抄的 一下就能聽出來 台下的周杰倫當場黑臉 旁邊的李健看出了杰倫的心思 而接下來李健的點評 更是讓無數網友直呼有水平 不愧是清華畢業的 李健用了三個非常有意思的詞 工業感 多元化 填補了空白 網友是怎麼解讀的呢？ 工業風意思是不具備藝術性 就是複製粘貼抄襲 多元化 是說你這抄了好幾首歌 填補了空白 不僅抄襲 還敢拿到節目上來唱 真的是前所未有 當然 以上是網友對李健點評的解讀 到底是不是這個意思 大家自行揣摩 而周杰倫當時的反應 也成了這段節目最大的看點 你以為這就夠離譜了嗎？ 周杰倫離開好聲音之後 相同的事情居然又發生了一次 而這一次 大家聽到的卻是另外一首周杰倫的經典歌曲 其實 周杰倫對於音樂原創的態度 早在十幾年前就已經表達過了 2003年 一首《東風破》在華語樂壇掀起了一股中國風 越來越多的人開始模仿周杰倫的風格和唱腔 2006年 [...] 周杰倫寫了一首《紅模仿》 用這首歌調侃樂壇盲目跟風的現象 學習別人的音樂風格是一回事 直接照搬別人的旋律 那就是另外一回事了 更加惡劣 誰能想到 十二年之後 一首被質疑借鑑他作品的歌曲 居然唱到了他的面前 更離譜的是 周杰倫還得坐在那裡 聽人家把歌唱完 有意思的是 周杰倫在好聲音待了整整四年 卻一次冠軍導師都沒拿到 別人是來爭冠軍的 周杰倫倒好 仿佛是來挖掘人才的 面對節目裡層出不窮的爭議\n\n他始終有自己欣賞歌手的標準 難怪有網友調侃 周杰倫這四年到底是去當導師的 還是去演《無間道》的？ 相比比賽名次 周杰倫更願意在節目之外 和自己欣賞的學員合作 甚至帶著他們登上自己的演唱會 畢竟 跟著周杰倫一起開巡迴演唱會 難道不比拿一個綜藝節目冠軍更有吸引力嗎？ 而好聲音也一直存在各種爭議 陳奕迅爆導演耳機里讓劉歡那英按一下 周深當年的淘汰 也曾讓不少觀眾感到遺憾 李玟更是因為不公平的賽制安排 直接站出來與節目組理論 之前的種種行為 周杰倫都忍了 直到節目組讓抄襲者站在台上 當著原作者的面唱歌 這種無視歌曲創作者心血的事情 周杰倫不再忍了 2019年之後 周杰倫宣布不再擔任好聲音導師",
+      "published_at": "Fri, 04 Dec 2026 00:00:00 GMT",
+      "collected_at": "2026-12-12 15:01:18",
+      "sentiment": "負面",
+      "sentiment_score": 0.1,
+      "summary": "文章探討周杰倫不再擔任《中國好聲音》導師的原因，主要指向節目組安排選手當面演唱涉嫌抄襲其作品的歌曲，引發爭議與不滿。",
+      "category": "爭議",
+      "analyzed": 1
+    },
+    {
+      "id": 3693,
+      "title": "Before you continue to YouTube",
+      "link": "https://m.youtube.com/playlist?list=PL-1QOGjrd-33S5ti_o4QJ3H4L_16MGexc",
+      "source": "Tavily (m.youtube.com)",
+      "snippet": "- EnglishUnited States\n- Čeština\n- Deutsch\n- English\n- Español\n- Français\n- Italiano\n- All languages\n- Afrikaans\n- azərbaycan\n- bosanski\n- català\n- Čeština\n- Cymraeg\n- Dansk\n- Deutsch\n- eesti\n- EnglishUnited Kingdom\n- EspañolEspaña\n- EspañolLatinoamérica\n- euskara\n- Filipino\n- FrançaisCanada\n- FrançaisFrance\n- Gaeilge\n- galego\n- Hrvatski\n- Indonesia\n- isiZulu\n- íslenska\n- Italiano\n- Kiswahili\n- latviešu\n- lietuvių\n- magyar\n- Melayu\n- Nederlands\n- norsk\n- o‘zbek\n- polski\n- PortuguêsBrasil [...] \n- PortuguêsPortugal\n- română\n- shqip\n- Slovenčina\n- slovenščina\n- srpski (latinica)\n- Suomi\n- Svenska\n- Tiếng Việt\n- Türkçe\n- Ελληνικά\n- беларуская\n- български\n- кыргызча\n- қазақ тілі\n- македонски\n- монгол\n- Русский\n- српски\n- Українська\n- ქართული\n- հայերեն\n- עברית\n- اردو\n- العربية\n- فارسی\n- አማርኛ\n- नेपाली\n- मराठी\n- हिन्दी\n- অসমীয়া\n- বাংলা\n- ਪੰਜਾਬੀ\n- ગુજરાતી\n- ଓଡ଼ିଆ\n- தமிழ்\n- తెలుగు\n- ಕನ್ನಡ\n- മലയാളം\n- සිංහල\n- ไทย\n- ລາວ\n- မြန်မာ\n- ខ្មែរ\n- 한국어\n- 日本語\n- 简体中文\n- 繁體中文\n- 繁體中文香港 [...] \n\n# Before you continue to YouTube\nWe use cookies and data, including IP addresses, to\n- Deliver and maintain Google services\n- Track outages and protect against spam, fraud, and abuse\n- Measure audience engagement and site statistics to understand how our services are used and enhance the quality of those services\nIf you choose to “Accept all,” we will also use cookies and data, including IP addresses, to",
+      "published_at": "Mon, 07 Dec 2026 18:00:00 GMT",
+      "collected_at": "2026-12-12 15:01:18",
+      "sentiment": "中性",
+      "sentiment_score": 0.5,
+      "summary": "此內容為YouTube的Cookie與隱私權同意頁面，與周杰倫無實質關聯。",
+      "category": "其他",
+      "analyzed": 1
     }
   ],
   "analysis_reports": [
@@ -55161,6 +55231,17 @@
       "daily_summary": "今日共搜集 50 篇周杰倫相關新聞。",
       "key_events": "周杰倫專輯介紹 太陽之子 | TikTok、太阳之子专辑平装版和精装版什么区别、Jay Chou 周杰倫 on Instagram: \"Day2 ☀️🤘🏻🎸 Wherever I go, the sun follows. #太陽之子\"",
       "created_at": "2026-12-11 15:40:23"
+    },
+    {
+      "id": 263,
+      "report_date": "2026-12-12",
+      "total_articles": 5,
+      "positive_count": 1,
+      "negative_count": 2,
+      "neutral_count": 2,
+      "daily_summary": "今日共搜集 50 篇周杰倫相關新聞。",
+      "key_events": "#周杰伦 《#太阳之子 》MV公开，拍摄过程像一部大片，创下单支MV最高成本#周杰伦新歌 #周杰伦太阳之子MV、鄭嘉嘉 on Facebook: \"周杰倫最新專輯首刷預購版降價求有緣人 和特製畫 因舊疾又復發 右膝ACL PCL recon少MCL半月板鈣化 骨刺 脊椎側彎 左膝ACL torn 半月板損傷 專輯只要700含運 畫因被惡意拒收只要…\"、售 二手(有使用痕跡) 周杰倫專輯 2010年版 跨時代 3D鐵盒版(CD+DVD) $500 可開賣便貨+38",
+      "created_at": "2026-12-12 15:01:47"
     }
   ],
   "notification_logs": [
@@ -58915,11 +58996,25 @@
       "message": "每日報告",
       "status": "成功",
       "sent_at": "2026-12-11 15:40:25"
+    },
+    {
+      "id": 537,
+      "channel": "Line",
+      "message": "每日報告",
+      "status": "成功",
+      "sent_at": "2026-12-12 15:01:48"
+    },
+    {
+      "id": 538,
+      "channel": "Telegram",
+      "message": "每日報告",
+      "status": "成功",
+      "sent_at": "2026-12-12 15:01:49"
     }
   ],
   "_meta": {
-    "nextArticleId": 3689,
-    "nextReportId": 263,
-    "nextLogId": 537
+    "nextArticleId": 3694,
+    "nextReportId": 264,
+    "nextLogId": 539
   }
 }
