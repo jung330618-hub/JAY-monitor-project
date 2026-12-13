@@ -39782,11 +39782,11 @@
       "snippet": "vivo X500系列早鳥優惠限時加碼延長 購機抽演唱會應援席次  Zeek玩家誌",
       "published_at": "2026-11-13T16:06:40.000Z",
       "collected_at": "2026-11-14 06:56:18",
-      "sentiment": null,
-      "sentiment_score": null,
-      "summary": null,
-      "category": null,
-      "analyzed": 0
+      "sentiment": "正面",
+      "sentiment_score": 0.8,
+      "summary": "vivo X500系列推出早鳥購機優惠，並加碼舉辦抽獎活動送出演唱會應援席次。",
+      "category": "代言",
+      "analyzed": 1
     },
     {
       "id": 2843,
@@ -39796,11 +39796,11 @@
       "snippet": "600名粉絲接機！ 山下智久抵高雄 送飛吻問候  東森電視",
       "published_at": "2026-11-14T03:04:00.000Z",
       "collected_at": "2026-11-14 06:56:18",
-      "sentiment": null,
-      "sentiment_score": null,
-      "summary": null,
-      "category": null,
-      "analyzed": 0
+      "sentiment": "中性",
+      "sentiment_score": 0.5,
+      "summary": "日本藝人山下智久抵達高雄吸引600名粉絲接機，與周杰倫本身無直接關聯。",
+      "category": "其他",
+      "analyzed": 1
     },
     {
       "id": 2844,
@@ -40566,11 +40566,11 @@
       "snippet": "「南拳媽媽」成軍邁入22年，元老成員彈頭（宋健彰）一路走來感性表示，不論團體歷經幾代更迭，都有著自己最深刻的情感，也是他堅持至今的動力。回顧演藝生涯最懷念的輝煌時光，他特別難忘過去擔任周杰倫（周董）巡迴演唱會嘉賓的歲月；笑曝當時台下歌迷居然大膽點播南拳媽媽的經典歌曲「小時候」，他忍不住打趣直呼「歌迷皮在癢」。",
       "published_at": "2026-11-14T04:02:00.000Z",
       "collected_at": "2026-11-15 07:03:19",
-      "sentiment": null,
-      "sentiment_score": null,
-      "summary": null,
-      "category": null,
-      "analyzed": 0
+      "sentiment": "正面",
+      "sentiment_score": 0.8,
+      "summary": "彈頭受訪感性回憶擔任周杰倫演唱會嘉賓的時光，並幽默分享歌迷點歌趣事。",
+      "category": "演唱會",
+      "analyzed": 1
     },
     {
       "id": 2899,
@@ -40580,11 +40580,11 @@
       "snippet": "天王周杰倫近日與老婆昆凌雙雙現身澳洲，恰逢周杰倫出道26週年，他在社群分享逛街與喝咖啡的愜意日常，並備戰11月底的雪梨演唱會。而昆凌則出席香奈兒時尚活動，驚喜同框澳洲樂壇天后凱莉米洛，優雅氣質掀起熱烈討論，夫妻倆各自在不同領域展現非凡魅力，成為粉絲熱議焦點。",
       "published_at": "2026-11-06T04:31:00.000Z",
       "collected_at": "2026-11-15 07:03:19",
-      "sentiment": null,
-      "sentiment_score": null,
-      "summary": null,
-      "category": null,
-      "analyzed": 0
+      "sentiment": "正面",
+      "sentiment_score": 0.7,
+      "summary": "澳洲街頭驚見超大咖天王身影！近看竟是周杰倫、昆凌 緊黏凱莉米洛合照",
+      "category": "演唱會",
+      "analyzed": 1
     },
     {
       "id": 2900,
@@ -40594,11 +40594,11 @@
       "snippet": "周杰倫近日在Instagram（IG）分享與余文樂打網球的片段，笑言：「21年前的我們在電影裡飆車，如今我們都當爸了，不飆車，改打網球🤣。」兩人2005年合作的《頭文字D》是不少香港影迷的集體回憶，連當年另一位主演陳冠希亦讚好兼留言「OG CREW」，意指「當年嗰班兄弟」。",
       "published_at": "2026-11-14T05:02:00.000Z",
       "collected_at": "2026-11-15 07:03:19",
-      "sentiment": null,
-      "sentiment_score": null,
-      "summary": null,
-      "category": null,
-      "analyzed": 0
+      "sentiment": "中性",
+      "sentiment_score": 0.6,
+      "summary": "【頭文字D｜周杰倫】相約余文樂打網球 笑言21年前鬥車如今當爸 陳冠希都讚好",
+      "category": "影視",
+      "analyzed": 1
     },
     {
       "id": 2901,
@@ -40608,11 +40608,11 @@
       "snippet": "亞洲天王周杰倫近日在IG限時動態分享生活日常，只見他隨興PO出晚餐搭配的紅酒，一共有4瓶。眼尖網友發現，這4瓶紅酒全是布根地特級園夢幻逸品，總市值粗估高達新台幣150萬至200萬元，相當於一輛進口車的價格；其中一瓶更是有「世界酒王」美稱的羅曼尼康帝特級園紅酒，單瓶身價就上看百萬，周董的奢華品味令人咋舌。 向來熱愛美食與藝術收藏的周杰倫，日前在IG限時動態曬出精緻生魚片料理，並擺出4瓶紅酒特寫，簡短 ...",
       "published_at": "2026-11-08T22:53:00.000Z",
       "collected_at": "2026-11-15 07:03:19",
-      "sentiment": null,
-      "sentiment_score": null,
-      "summary": null,
-      "category": null,
-      "analyzed": 0
+      "sentiment": "正面",
+      "sentiment_score": 0.8,
+      "summary": "周杰倫在IG曬出總市值高達200萬元的4瓶頂級紅酒晚餐，奢華品味引發熱議。",
+      "category": "生活",
+      "analyzed": 1
     },
     {
       "id": 2902,
@@ -41378,11 +41378,11 @@
       "snippet": "台北市長蔣萬安日前舉辦「安心大遊行」，活動中高唱周杰倫及蘇打綠歌曲引發版權爭議。雖然蔣萬安競辦強調已取得中華音樂著作權協會的公開演出與傳輸授權，但代理版權的環球音樂版權證實，YouTube影片回放涉及重製權，截至15日晚間尚未收到相關申請。對此，競辦回應將依各項著作財產權範圍妥善處理，爭議影片目前也已轉為私人觀看。",
       "published_at": "2026-11-16T16:00:00.000Z",
       "collected_at": "2026-11-17 08:23:13",
-      "sentiment": null,
-      "sentiment_score": null,
-      "summary": null,
-      "category": null,
-      "analyzed": 0
+      "sentiment": "中性",
+      "sentiment_score": 0.5,
+      "summary": "台北市長蔣萬安活動高唱周杰倫歌曲引發版權爭議，環球音樂指出YouTube影片重製權尚未申請，競辦表示將妥善處理並已將影片轉為私人觀看。",
+      "category": "爭議",
+      "analyzed": 1
     },
     {
       "id": 2957,
@@ -41392,11 +41392,11 @@
       "snippet": "台北市長蔣萬安日前舉辦「安心大遊行」，與妻子石舫亘合唱周杰倫《告白氣球》，也帶領民眾演唱蘇打綠《當我們一起走過》，意外引發歌曲授權爭議。面對網友質疑，蔣萬安受訪稱「當然有」，活動承辦方也表示已向中華音樂著作權協會（MÜST）申請授權。不過，活動除了現場演唱，也透過YouTube直播，並留下影片供回放 ...",
       "published_at": "2026-11-16T03:23:00.000Z",
       "collected_at": "2026-11-17 08:23:13",
-      "sentiment": null,
-      "sentiment_score": null,
-      "summary": null,
-      "category": null,
-      "analyzed": 0
+      "sentiment": "中性",
+      "sentiment_score": 0.5,
+      "summary": "台北市長蔣萬安活動合唱周杰倫歌曲引發版權爭議，環球版權表示未收到重製申請。",
+      "category": "爭議",
+      "analyzed": 1
     },
     {
       "id": 2958,
@@ -41406,11 +41406,11 @@
       "snippet": "天王周杰倫昨（13日）在社群平台分享與余文樂在台北打網球的影片，並結合21年前拍攝的電影《頭文字D》畫面，還分享電影的20週年海報，幽默寫道：「21年前的我們在電影裡飆車，如今我們都當爸了，不飆車，改打網球。」沒想到竟釣出陳冠希親自按讚留言，讓大批網友又驚又喜。",
       "published_at": "2026-11-14T03:07:00.000Z",
       "collected_at": "2026-11-17 08:23:13",
-      "sentiment": null,
-      "sentiment_score": null,
-      "summary": null,
-      "category": null,
-      "analyzed": 0
+      "sentiment": "中性",
+      "sentiment_score": 0.5,
+      "summary": "連周杰倫都敲碗合體！陳冠希、余文樂傳不合23年 罕見1舉動全網暴動",
+      "category": "影視",
+      "analyzed": 1
     },
     {
       "id": 2959,
@@ -41420,11 +41420,11 @@
       "snippet": "年底選戰倒數14天，台北市長蔣萬安今安心大遊行，除台中市長盧秀燕、新北市長侯友宜、新北市長候選人李四川、民眾黨等站台，蔣萬安最溫暖牽手石舫亘也在最後壓軸現身，兩人三度深情溫暖擁抱，尤其太太最近當分身拜票，今蔣萬安也用一曲周杰倫的告白氣球，表達對太太、對家人的愛。",
       "published_at": "2026-11-14T10:15:00.000Z",
       "collected_at": "2026-11-17 08:23:13",
-      "sentiment": null,
-      "sentiment_score": null,
-      "summary": null,
-      "category": null,
-      "analyzed": 0
+      "sentiment": "中性",
+      "sentiment_score": 0.5,
+      "summary": "安心大遊行壓軸 蔣萬安唱周杰倫告白氣球...3度深情擁抱太太石舫亘",
+      "category": "其他",
+      "analyzed": 1
     },
     {
       "id": 2960,
@@ -41434,11 +41434,11 @@
       "snippet": "亞洲天王周杰倫近日在IG限時動態分享生活日常，只見他隨興PO出晚餐搭配的紅酒，一共有4瓶。眼尖網友發現，這4瓶紅酒全是布根地特級園夢幻逸品，總市值粗估高達新台幣150萬至200萬元，相當於一輛進口車的價格；其中一瓶更是有「世界酒王」美稱的羅曼尼康帝特級園紅酒，單瓶身價就上看百萬，周董的奢華品味令人咋舌。 向來熱愛美食與藝術收藏的周杰倫，日前在IG限時動態曬出精緻生魚片料理，並擺出4瓶紅酒特寫，簡短 ...",
       "published_at": "2026-11-08T22:53:00.000Z",
       "collected_at": "2026-11-17 08:23:13",
-      "sentiment": null,
-      "sentiment_score": null,
-      "summary": null,
-      "category": null,
-      "analyzed": 0
+      "sentiment": "正面",
+      "sentiment_score": 0.8,
+      "summary": "周杰倫在IG曬出總市值高達200萬元的4瓶頂級紅酒晚餐，奢華品味引發熱議。",
+      "category": "生活",
+      "analyzed": 1
     },
     {
       "id": 2961,
@@ -41448,11 +41448,11 @@
       "snippet": "南拳媽媽元老成員彈頭（宋健彰）曾為周杰倫（周董）創作〈楓〉、〈退後〉、〈擱淺〉、〈瓦解〉等多首天王金曲，過去也曾擔任周杰倫巡迴演唱會嘉賓，回憶當年輝煌時光，彈頭笑曝曾有歌迷在台下大膽點播南拳媽媽〈小時候〉，讓他忍不住打趣直呼「歌迷皮在癢」。如今南拳媽媽成軍邁入22年，彈頭除了持續投入音樂創作，近年更把潛水追鯨當成人生志業，日前獨自飛往墨西哥深潛，短短3天就完成原本規劃18天的拍攝行程，一口氣遇見4 ...",
       "published_at": "2026-11-14T06:36:00.000Z",
       "collected_at": "2026-11-17 08:23:13",
-      "sentiment": null,
-      "sentiment_score": null,
-      "summary": null,
-      "category": null,
-      "analyzed": 0
+      "sentiment": "正面",
+      "sentiment_score": 0.8,
+      "summary": "南拳媽媽彈頭回憶與周杰倫合作的輝煌時光，笑談演唱會點歌趣事，展現兩人深厚交情與正面形象。",
+      "category": "演唱會",
+      "analyzed": 1
     },
     {
       "id": 2962,
@@ -41462,11 +41462,11 @@
       "snippet": "周杰倫與林書豪兩人私下是交情深厚的好友，時常會互相鬥嘴、互虧，近日林書豪最新一篇貼文在針對 NBA 球星柯瑞（Stephen Curry）的比賽表現進行分析，沒想到竟然又吸引到周杰倫本人留言回應虧「怕沒人留言給你」，讓林書豪忍不住回嗆「你是不是每天沒事做？」再度笑翻眾多網友。",
       "published_at": "2026-11-12T12:59:00.000Z",
       "collected_at": "2026-11-17 08:23:13",
-      "sentiment": null,
-      "sentiment_score": null,
-      "summary": null,
-      "category": null,
-      "analyzed": 0
+      "sentiment": "中性",
+      "sentiment_score": 0.5,
+      "summary": "周杰倫、林書豪社群隔空互嗆笑翻網友！豪哥狠虧周董「你是不是每天沒事做？」",
+      "category": "其他",
+      "analyzed": 1
     },
     {
       "id": 2963,
@@ -41476,11 +41476,11 @@
       "snippet": "周杰倫與老婆昆凌近日雙雙現身澳洲，夫妻倆各自忙著工作，卻意外因一張合照掀起熱議。昆凌受邀出席香奈兒（CHANEL）時尚活動，驚喜與澳洲流行天后凱莉米洛（Kylie ...",
       "published_at": "2026-11-06T08:13:00.000Z",
       "collected_at": "2026-11-17 08:23:13",
-      "sentiment": null,
-      "sentiment_score": null,
-      "summary": null,
-      "category": null,
-      "analyzed": 0
+      "sentiment": "正面",
+      "sentiment_score": 0.9,
+      "summary": "周杰倫與昆凌一同現身澳洲工作，昆凌與凱莉米洛同框出席時尚活動，周杰倫的貼心舉動引發粉絲關注與熱議。",
+      "category": "生活",
+      "analyzed": 1
     },
     {
       "id": 2964,
@@ -42358,11 +42358,11 @@
       "snippet": "臺北流行音樂中心文化館常設展「唱 我們的歌 流行音樂故事展 2.0」將於12月5日正式開幕，本次以「島嶼百年生活圖鑑」為主題，從1930年代大稻埕的「孔雀珈琲店」，一路帶領觀眾走進臺灣近百年流行音樂發展，除了新增珍貴歷史場景，也展出周杰倫、江蕙、林俊傑及告五人等歌手的演唱會服裝與相關收藏，讓樂迷近距離感受不同世代的音樂魅力。",
       "published_at": "2026-11-18T22:46:46.000Z",
       "collected_at": "2026-11-19 07:49:09",
-      "sentiment": null,
-      "sentiment_score": null,
-      "summary": null,
-      "category": null,
-      "analyzed": 0
+      "sentiment": "正面",
+      "sentiment_score": 0.9,
+      "summary": "北流流行音樂故事展2.0將於12月展出周杰倫等天王天后的演唱會服裝與收藏。",
+      "category": "演唱會",
+      "analyzed": 1
     },
     {
       "id": 3027,
@@ -42372,11 +42372,11 @@
       "snippet": "台北流行音樂中心文化館常設展「唱 我們的歌 流行音樂故事展 2.0」將於12月5日盛大開幕，並自11月18日起搶先開賣預售優惠票。本次展覽以「島嶼百年生活圖鑑」為題，持續擴充臺灣流行音樂的歷史脈絡與當代音樂內容，透過不同年代的歌曲、珍貴展品與生活場景，呈現臺灣近百年來的社會變遷與生活記憶。展覽除了增設1930年代大稻埕經典「孔雀珈琲店」場景、豐富各語種選歌，也補充周杰倫、江蕙、林俊傑及告五人等歌手 ...",
       "published_at": "2026-11-18T15:51:17.000Z",
       "collected_at": "2026-11-19 07:49:09",
-      "sentiment": null,
-      "sentiment_score": null,
-      "summary": null,
-      "category": null,
-      "analyzed": 0
+      "sentiment": "正面",
+      "sentiment_score": 0.8,
+      "summary": "周杰倫與江蕙等歌手的珍藏品將於北流常設展2.0中罕見曝光，呈現臺灣百年流行音樂記憶。",
+      "category": "其他",
+      "analyzed": 1
     },
     {
       "id": 3028,
@@ -42386,11 +42386,11 @@
       "snippet": "周杰倫2027年世界巡迴演唱會武漢站門票資訊曝光，其中最低價人民幣580元的看台票因僅能透過場館大螢幕觀看演出，引發歌迷熱烈討論。雖然主辦單位已事先標註，但歌迷對於花錢進場卻無法直接看到主舞台與歌手看法兩極，也再次引發各界對演唱會視線受阻座位販售與消費者權益保障的關注。",
       "published_at": "2026-11-18T13:57:00.000Z",
       "collected_at": "2026-11-19 07:49:09",
-      "sentiment": null,
-      "sentiment_score": null,
-      "summary": null,
-      "category": null,
-      "analyzed": 0
+      "sentiment": "負面",
+      "sentiment_score": 0.2,
+      "summary": "周杰倫演唱會低價票僅能看大螢幕引發歌迷熱議與消費者權益的爭討。",
+      "category": "演唱會",
+      "analyzed": 1
     },
     {
       "id": 3029,
@@ -42400,11 +42400,11 @@
       "snippet": "天王周杰倫2027年武漢演唱會正式官宣，將於4月9日至11日在武漢體育中心主體育場連唱3天，沒想到最低票價580元（人民幣，下同，約台幣2856元）的座位，竟被標註為「大螢幕觀演區，僅能觀看大螢幕」，意味著花錢進場卻無法直接看到周杰倫本人，引發歌迷兩極反應。有人質疑，根本是花錢到現場看直播。",
       "published_at": "2026-11-17T03:18:00.000Z",
       "collected_at": "2026-11-19 07:49:09",
-      "sentiment": null,
-      "sentiment_score": null,
-      "summary": null,
-      "category": null,
-      "analyzed": 0
+      "sentiment": "負面",
+      "sentiment_score": 0.2,
+      "summary": "周杰倫武漢演唱會推出僅能看大螢幕的低價票，引發歌迷質疑是花錢進場看直播而引起不滿。",
+      "category": "演唱會",
+      "analyzed": 1
     },
     {
       "id": 3030,
@@ -42414,11 +42414,11 @@
       "snippet": "豪宅頂樓 戶因景觀、露臺及挑高設計，成為企業家與明星偏好的住宅選擇。根據 內政部 不動產資訊平台資料，今年第二季全國房屋稅籍住宅約955.03萬宅，其中16層以上住宅僅76.53萬宅，占比約8%。房產業者指出， 高樓層 住宅具備景觀與稀缺優勢，部分建商甚至會將頂樓戶保留自用，價格往往高於一般樓層。",
       "published_at": "2026-11-18T16:34:00.000Z",
       "collected_at": "2026-11-19 07:49:09",
-      "sentiment": null,
-      "sentiment_score": null,
-      "summary": null,
-      "category": null,
-      "analyzed": 0
+      "sentiment": "正面",
+      "sentiment_score": 0.8,
+      "summary": "周杰倫砸6.6億購入頂樓豪宅，凸顯高樓層住宅的景觀與稀缺優勢。",
+      "category": "生活",
+      "analyzed": 1
     },
     {
       "id": 3031,
@@ -42428,11 +42428,11 @@
       "snippet": "台北市長蔣萬安日前舉辦「安心大遊行」，活動中高唱周杰倫及蘇打綠歌曲引發版權爭議。雖然蔣萬安競辦強調已取得中華音樂著作權協會的公開演出與傳輸授權，但代理版權的環球音樂版權證實，YouTube影片回放涉及重製權，截至15日晚間尚未收到相關申請。對此，競辦回應將依各項著作財產權範圍妥善處理，爭議影片目前也已轉為私人觀看。",
       "published_at": "2026-11-16T19:44:00.000Z",
       "collected_at": "2026-11-19 07:49:09",
-      "sentiment": null,
-      "sentiment_score": null,
-      "summary": null,
-      "category": null,
-      "analyzed": 0
+      "sentiment": "中性",
+      "sentiment_score": 0.5,
+      "summary": "蔣萬安活動高唱周杰倫歌曲引發版權爭議，影片已轉為私人觀看並將妥善處理。",
+      "category": "爭議",
+      "analyzed": 1
     },
     {
       "id": 3032,
@@ -42442,11 +42442,11 @@
       "snippet": "「唱 我們的歌 流行音樂故事展2.0」在「音樂的魅力」展區中加入周杰倫、江蕙、林俊傑、告五人等人的演唱會服裝。北流提供 臺北流行音樂中心文化館常設展「唱 我們的歌 流行音樂故事展2.0」12月5日開幕，展覽除增設1930年代大稻埕經典「孔雀珈琲店」場景、豐富各語種選歌，也補充周杰倫、江蕙、林俊傑及「告五人」的演唱會服裝與珍貴展品。 本次展覽以「島嶼百年生活圖鑑」為題，除了原有的李宗盛、「五月天」阿 ...",
       "published_at": "2026-11-18T12:44:00.000Z",
       "collected_at": "2026-11-19 07:49:09",
-      "sentiment": null,
-      "sentiment_score": null,
-      "summary": null,
-      "category": null,
-      "analyzed": 0
+      "sentiment": "正面",
+      "sentiment_score": 0.8,
+      "summary": "周杰倫演唱會戰袍將在臺北流行音樂中心常設展2.0中展出，為展覽增添亮點。",
+      "category": "演唱會",
+      "analyzed": 1
     },
     {
       "id": 3033,
@@ -42456,11 +42456,11 @@
       "snippet": "臺北流行音樂中心文化館常設展《唱 我們的歌 流行音樂故事展 2.0》將於12月5日開幕，今（18日）起開賣預售優惠票。展覽以「島嶼百年生活圖鑑」為主題，集結周杰倫、江蕙、林俊傑及告五人等歌手的演唱會服裝與珍貴展品，還邀請五月天阿信、李宗盛、伍佰等21位音樂人擔任語音導覽，帶領觀眾重溫台灣流行音樂的百年記憶。",
       "published_at": "2026-11-18T13:12:00.000Z",
       "collected_at": "2026-11-19 07:49:09",
-      "sentiment": null,
-      "sentiment_score": null,
-      "summary": null,
-      "category": null,
-      "analyzed": 0
+      "sentiment": "正面",
+      "sentiment_score": 0.9,
+      "summary": "周杰倫與江蕙等歌手的珍貴演唱會戰袍將於台北流行音樂中心常設展2.0中展出，帶領觀眾重溫流行音樂記憶。",
+      "category": "演唱會",
+      "analyzed": 1
     },
     {
       "id": 3034,
@@ -42470,11 +42470,11 @@
       "snippet": "北流「唱 我們的歌 流行音樂故事展 2.0」將於12月5日盛大開幕。展覽以「島嶼百年生活圖鑑」為題，全新規劃復刻大稻埕美學的孔雀珈琲店，並擴充周杰倫、江蕙、林俊傑及告五人等天王天后與人氣樂團的珍貴展品與演唱會服裝。早鳥預售票於11月18日起全面開賣，並集結黃韻玲與許富凱等21位重量級導覽陣容，邀請樂迷一同沉浸於臺灣百年流行音樂的動人歷史記憶。",
       "published_at": "2026-11-17T23:48:00.000Z",
       "collected_at": "2026-11-19 07:49:09",
-      "sentiment": null,
-      "sentiment_score": null,
-      "summary": null,
-      "category": null,
-      "analyzed": 0
+      "sentiment": "正面",
+      "sentiment_score": 0.9,
+      "summary": "臺北流行音樂中心展覽升級，將展出周杰倫等天王天后的珍貴演唱會服裝與展品。",
+      "category": "演唱會",
+      "analyzed": 1
     },
     {
       "id": 3035,
@@ -42484,11 +42484,11 @@
       "snippet": "臺北流行音樂中心文化館常設展《唱 我們的歌 流行音樂故事展2.0》將於12月5日全新登場，這次一口氣集結周杰倫、江蕙、林俊傑及告五人等人氣歌手的珍貴演唱會服裝與音樂展品，更邀請李宗盛、五月天阿信、王力宏、伍佰等21位跨世代音樂人擔任語音導覽引言人，讓歌迷不只看得到偶像的舞台戰袍，還能透過熟悉的聲音，走進台灣近百年的流行音樂歷史。",
       "published_at": "2026-11-17T16:00:00.000Z",
       "collected_at": "2026-11-19 07:49:09",
-      "sentiment": null,
-      "sentiment_score": null,
-      "summary": null,
-      "category": null,
-      "analyzed": 0
+      "sentiment": "正面",
+      "sentiment_score": 0.9,
+      "summary": "周杰倫珍貴演唱會舞台戰袍將於12月北流音樂展2.0中亮相，讓歌迷一睹偶像風采。",
+      "category": "演唱會",
+      "analyzed": 1
     },
     {
       "id": 3036,
@@ -51701,6 +51701,90 @@
       "summary": "此內容為YouTube的Cookie與隱私權同意頁面，與周杰倫無實質關聯。",
       "category": "其他",
       "analyzed": 1
+    },
+    {
+      "id": 3694,
+      "title": "Listen to 太陽之子 - Album by Jay Chou",
+      "link": "https://open.spotify.com/intl-pl/album/4dMIYhrKin0DcYPyHTYFdN",
+      "source": "Tavily (open.spotify.com)",
+      "snippet": "# Your Library\nCookies\n\nEnglish\n\nResize main navigation \n\nPreview of Spotify\n\nSign up to get unlimited songs and podcasts with occasional ads. No credit card needed.\n\nSign up free\n\n-:--\n\nChange progress \n\n-:--\n\nChange volume \n\n太陽之子\n\nImage 1\n\nAlbum\n# 太陽之子\n\nImage 2: Jay Chou\n\nJay Chou\n\n•2026•\n\n13 songs, 48 min 28 sec\n\nList\n\n#\n\nTitle\n\n1\n\n太陽之子Jay Chou\n\n4:57\n\n2\n\n西西里Jay Chou\n\n3:49\n\n3\n\n那天下雨了Jay Chou\n\n3:43\n\n4\n\n湘女多情Jay Chou\n\n3:58\n\n5\n\n誰稀罕Jay Chou\n\n4:22\n\n6\n\n七月的極光Jay Chou\n\n3:13\n\n7\n\n愛琴海Jay Chou\n\n3:34\n\n8\n\nI DoJay Chou [...] \n\n3:36\n\n9\n\n聖徒Jay Chou\n\n2:55\n\n10\n\n女兒殿下Jay Chou\n\n3:44\n\n11\n\n淘金小鎮Jay Chou\n\n4:10\n\n12\n\n鄉間的路Jay Chou\n\n3:22\n\n13\n\n聖誕星 (feat. 楊瑞代)Jay Chou, Gary Yang\n\n3:01\n\nMarch 25, 2026\n\n© 2026 JVR MUSIC INTERNATIONAL LTD.\n\n℗ 2026 JVR MUSIC INTERNATIONAL LTD.\n\n## More by Jay Chou\n\nSee discography\n\nImage 3\n\n11月的蕭邦\n\n2005\n\nImage 4\n\n我很忙\n\n2007\n\nImage 5\n\n七里香\n\n2004\n\nImage 6\n\n魔杰座\n\n2008\n\nImage 7\n\n葉惠美\n\n2003\n\nImage 8\n\n范特西\n\n2001\n\nImage 9\n\n太陽之子\n\n2026\n\nImage 10\n\n最偉大的作品\n\n2022\n\nImage 11\n\n周杰倫的床邊故事\n\n2016\n\nImage 12 [...] \n## Choose a language\nSimplified Chinese 繁體中文 (香港)Chinese (Traditional) Hong Kong 中文 Traditional Chinese IsiZulu Zulu",
+      "published_at": "Tue, 08 Dec 2026 15:00:00 GMT",
+      "collected_at": "2026-12-13 13:46:42",
+      "sentiment": "正面",
+      "sentiment_score": 0.8,
+      "summary": "周杰倫於2026年推出全新專輯《太陽之子》，包含13首曲目，已在Spotify上架。",
+      "category": "新歌",
+      "analyzed": 1
+    },
+    {
+      "id": 3695,
+      "title": "雖然也喜歡周杰倫 但也沒喜歡到買26800的太陽之子 詐騙別煩。",
+      "link": "https://www.threads.com/@roskeon_/post/DgcpMycEhYG/%E9%9B%96%E7%84%B6%E4%B9%9F%E5%96%9C%E6%AD%A1%E5%91%A8%E6%9D%B0%E5%80%AB-%E4%BD%86%E4%B9%9F%E6%B2%92%E5%96%9C%E6%AD%A1%E5%88%B0%E8%B2%B726800%E7%9A%84%E5%A4%AA%E9%99%BD%E4%B9%8B%E5%AD%90-%E8%A9%90%E9%A8%99%E5%88%A5%E7%85%A9",
+      "source": "Tavily (www.threads.com)",
+      "snippet": "Home New thread Search Messages Activity Profile Insights Log in More Thread 314 views roskeon_ 12/02/26 雖然也喜歡周杰倫 但也沒喜歡到買26800的太陽之子 詐騙別煩。 Translate 11 1 Log in or sign up for Threads See what people are talking about and join the conversation. Log in with username instead",
+      "published_at": "Wed, 02 Dec 2026 13:18:03 GMT",
+      "collected_at": "2026-12-13 13:46:42",
+      "sentiment": "負面",
+      "sentiment_score": 0.2,
+      "summary": "民眾表示雖喜歡周杰倫但不會買高價票，並抱怨遇到詐騙。",
+      "category": "演唱會",
+      "analyzed": 1
+    },
+    {
+      "id": 3696,
+      "title": "M",
+      "link": "https://m.youtube.com/playlist?list=PL26a_F7HDuLSZ2kkMvxAu7bpRE1WlN4wd",
+      "source": "Tavily (m.youtube.com)",
+      "snippet": "... play this video. Learn more. M. Home. Shorts. Library. M. Telia Christin. Playlist•1 video•1 view. Play all · 4:30. 晴天. 周杰倫 Jay Chou. 74M views • 7 years",
+      "published_at": "2026-12-13T13:46:35.433Z",
+      "collected_at": "2026-12-13 13:46:42",
+      "sentiment": "中性",
+      "sentiment_score": 0.5,
+      "summary": "YouTube 平台上周杰倫歌曲《晴天》的播放數據與相關影片資訊",
+      "category": "其他",
+      "analyzed": 1
+    },
+    {
+      "id": 3697,
+      "title": "周",
+      "link": "https://www.youtube.com/playlist?list=PLUg6rtHrZuAo",
+      "source": "Tavily (www.youtube.com)",
+      "snippet": "Share your videos with friends, family, and the world.",
+      "published_at": "2026-12-13T13:46:35.433Z",
+      "collected_at": "2026-12-13 13:46:42",
+      "sentiment": "中性",
+      "sentiment_score": 0.5,
+      "summary": "與周杰倫相關的YouTube影片分享連結，內容資訊極少。",
+      "category": "其他",
+      "analyzed": 1
+    },
+    {
+      "id": 3698,
+      "title": "BookMyShow on Facebook: \"Jay Chou “Carnival Ⅱ” World Tour 2027 in Malaysia 「稻香 马来西亚 嘉年华Ⅱ」2027 周杰伦世界巡回演唱会 🎟️ 购票官网 : https://my…\"",
+      "link": "https://www.facebook.com/BookMyShowMalaysia/posts/jay-chou-carnival-%E2%85%A1-world-tour-2027-in-malaysia-%E7%A8%BB%E9%A6%99-%E9%A9%AC%E6%9D%A5%E8%A5%BF%E4%BA%9A-%E5%98%89%E5%B9%B4%E5%8D%8E%E2%85%A12027-%E5%91%A8%E6%9D%B0%E4%BC%A6%E4%B8%96%E7%95%8C%E5%B7%A1%E5%9B%9E%E6%BC%94%E5%94%B1%E4%BC%9A%EF%B8%8F-%E8%B4%AD%E7%A5%A8%E5%AE%98/2387653955307313",
+      "source": "Tavily (www.facebook.com)",
+      "snippet": "# BookMyShow on Facebook: \"Jay Chou “Carnival Ⅱ” World Tour 2027 in Malaysia 「稻香 马来西亚 嘉年华Ⅱ」2027 周杰伦世界巡回演唱会 🎟️ 购票官网 :\nJay Chou “Carnival Ⅱ” World Tour 2027 in Malaysia \n「稻香 马来西亚 嘉年华Ⅱ」2027 周杰伦世界巡回演唱会\n🎟️ 购票官网 : \n\n🎫 限量门票发售！ADDITIONAL TICKETS RELEASE!\n\n还没抢到票的歌迷朋友们，机会来了！\nHere’s your chance to secure your tickets!\n\n本次将限量加售侧视及视线受限座位门票。\nA limited number of side-view and restricted-view seats will be released. [...] 亲临现场，感受万人合唱的震撼.\nDon’t miss your chance to experience the incredible energy of the live concert.\n\nJay Chou “Carnival Ⅱ” World Tour 2027 in Malaysia \n「稻香 马来西亚 嘉年华Ⅱ」2027 周杰伦世界巡回演唱会\n📅 日期: 2027 年 1 月 23 日 \n⏰ 时间: 7:30 PM\n📍 地点: TM National Stadium Bukit Jalil\n\n#BookMyShowMY #JayChou #周杰伦 #JayChouConcert2027 #周杰伦演唱会2027\n#周杰伦演唱会 #稻香马来西亚 #嘉年华II #Carnival2\n#周杰伦马来西亚演唱会2027 #周杰伦嘉年华II #JayChouCarnival2\n\n[Image: May be an image of text] [...] \n- Author: BookMyShow\n- Posted: 2026-11-26T04:38:17+00:00\n- Shared link: \n- Links: , \n- Reactions: 215\n- Comment count: 69\n- Shares: 174\n- Privacy: Public",
+      "published_at": "Thu, 26 Nov 2026 04:38:17 GMT",
+      "collected_at": "2026-12-13 13:46:42",
+      "sentiment": "正面",
+      "sentiment_score": 0.9,
+      "summary": "BookMyShow宣布周杰倫2027年馬來西亞「嘉年華II」演唱會將限量加售門票。",
+      "category": "演唱會",
+      "analyzed": 1
+    },
+    {
+      "id": 3699,
+      "title": "周杰倫《驚嘆號》｜2013 魔天倫世界巡迴演唱會 Live・八塊肌的震撼開場【完全重製版】",
+      "link": "https://www.youtube.com/watch?v=HoE6_gGuqac",
+      "source": "Tavily (www.youtube.com)",
+      "snippet": "# 周杰倫《驚嘆號》｜2013 魔天倫世界巡迴演唱會 Live・八塊肌的震撼開場【完全重製版】\n大家好，好久不見了！\n\n我人還在，沒有消失\n平常也都會看看大家的留言，只是自從出了社會之後，真的比較沒有時間製作影片了。\n\n兩個月前，偶然看到了自己以前的影片，突然有了重新製作這個系列的想法，於是下定決心，花時間把它重新打造一次！\n\n而重製系列的第一首歌，當然就是這首《驚嘆號》啦！\n\n這次真的花了不少時間在剪輯和修復上，希望能帶給大家更好的視聽體驗。\n\n首先，感謝我的兄弟 @密碼x\n沒有他，就沒有現在的我，哈哈！\n\n再來，非常感謝阿煒 @Janhisn\n這次影片的音頻部分由他負責，整體聽感真的非常爽！強烈推薦大家戴上耳機，好好享受這次的作品。\n\n也感謝 @顛哥 提供部分視角的資源，讓這次的影片能夠更加完整。\n\n最後，真的非常感謝一直以來等待我的朋友們！\n謝謝大家這麼久以來的支持與陪伴。\n\n下一首歌我會盡量加快速度製作，接下來的歌曲也不會按照演唱會順序發布，大家敬請期待吧！\n\n我們下一首再見！\n\n📩 聯絡我：\njayspopforever@gmail.com [...] \n- Author: Jay Pop\n- Channel: \n- Published: 2026-11-27\n- View count: 637 views [...] \n\n## Related\n- \n- \n- \n- \n- \n- \n- \n- \n- \n- \n- \n- \n- \n- \n- \n- \n- \n- \n- \n-",
+      "published_at": "Fri, 27 Nov 2026 00:00:00 GMT",
+      "collected_at": "2026-12-13 13:46:42",
+      "sentiment": "正面",
+      "sentiment_score": 0.9,
+      "summary": "創作者推出周杰倫2013魔天倫演唱會《驚嘆號》完全重製版影片，感謝粉絲長期等待與支持。",
+      "category": "演唱會",
+      "analyzed": 1
     }
   ],
   "analysis_reports": [
@@ -55242,6 +55326,17 @@
       "daily_summary": "今日共搜集 50 篇周杰倫相關新聞。",
       "key_events": "#周杰伦 《#太阳之子 》MV公开，拍摄过程像一部大片，创下单支MV最高成本#周杰伦新歌 #周杰伦太阳之子MV、鄭嘉嘉 on Facebook: \"周杰倫最新專輯首刷預購版降價求有緣人 和特製畫 因舊疾又復發 右膝ACL PCL recon少MCL半月板鈣化 骨刺 脊椎側彎 左膝ACL torn 半月板損傷 專輯只要700含運 畫因被惡意拒收只要…\"、售 二手(有使用痕跡) 周杰倫專輯 2010年版 跨時代 3D鐵盒版(CD+DVD) $500 可開賣便貨+38",
       "created_at": "2026-12-12 15:01:47"
+    },
+    {
+      "id": 264,
+      "report_date": "2026-12-13",
+      "total_articles": 6,
+      "positive_count": 3,
+      "negative_count": 1,
+      "neutral_count": 2,
+      "daily_summary": "今日共搜集 50 篇周杰倫相關新聞。",
+      "key_events": "Listen to 太陽之子 - Album by Jay Chou、雖然也喜歡周杰倫 但也沒喜歡到買26800的太陽之子 詐騙別煩。、M",
+      "created_at": "2026-12-13 13:47:14"
     }
   ],
   "notification_logs": [
@@ -59010,11 +59105,25 @@
       "message": "每日報告",
       "status": "成功",
       "sent_at": "2026-12-12 15:01:49"
+    },
+    {
+      "id": 539,
+      "channel": "Line",
+      "message": "每日報告",
+      "status": "成功",
+      "sent_at": "2026-12-13 13:47:14"
+    },
+    {
+      "id": 540,
+      "channel": "Telegram",
+      "message": "每日報告",
+      "status": "成功",
+      "sent_at": "2026-12-13 13:47:15"
     }
   ],
   "_meta": {
-    "nextArticleId": 3694,
-    "nextReportId": 264,
-    "nextLogId": 539
+    "nextArticleId": 3700,
+    "nextReportId": 265,
+    "nextLogId": 541
   }
 }
