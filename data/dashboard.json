@@ -1,26 +1,18 @@
 {
   "todayStats": {
-    "total": 6,
-    "positive": 3,
-    "negative": 1,
+    "total": 2,
+    "positive": 0,
+    "negative": 0,
     "neutral": 2
   },
   "allTimeStats": {
-    "total": 3501,
-    "positive": 1327,
+    "total": 3531,
+    "positive": 1345,
     "negative": 146,
-    "neutral": 2028,
+    "neutral": 2040,
     "avg_score": 0.64
   },
   "trend": [
-    {
-      "date": "2026-11-29",
-      "total": 60,
-      "positive": 17,
-      "negative": 3,
-      "neutral": 40,
-      "avg_score": 0.61
-    },
     {
       "date": "2026-11-30",
       "total": 30,
@@ -124,9 +116,45 @@
       "negative": 1,
       "neutral": 2,
       "avg_score": 0.63
+    },
+    {
+      "date": "2026-12-14",
+      "total": 2,
+      "positive": 0,
+      "negative": 0,
+      "neutral": 2,
+      "avg_score": 0.5
     }
   ],
   "recentArticles": [
+    {
+      "id": 3700,
+      "title": "😛 - YouTube",
+      "link": "https://www.youtube.com/playlist?list=PLCNApomDucwc",
+      "source": "Tavily (www.youtube.com)",
+      "snippet": "珊瑚海. 周杰倫 Jay Chou. 33M views · 7 years ago ; colors. Gareth.T · 6.4M views · 1 year ago ; glass. Gareth.T · 10M views · 6 months ago.",
+      "published_at": "2026-12-14T14:48:07.535Z",
+      "collected_at": "2026-12-14 14:48:16",
+      "sentiment": "中性",
+      "sentiment_score": 0.5,
+      "summary": "😛 - YouTube",
+      "category": "其他",
+      "analyzed": 1
+    },
+    {
+      "id": 3701,
+      "title": "Before you continue to YouTube",
+      "link": "https://m.youtube.com/playlist?list=PL18OfZAGVKuXX_0x39LF8bLhChNHqsau1",
+      "source": "Tavily (m.youtube.com)",
+      "snippet": "- EnglishUnited States\n- Deutsch\n- English\n- Español\n- Français\n- Italiano\n- All languages\n- Afrikaans\n- azərbaycan\n- bosanski\n- català\n- Čeština\n- Cymraeg\n- Dansk\n- Deutsch\n- eesti\n- EnglishUnited Kingdom\n- EspañolEspaña\n- EspañolLatinoamérica\n- euskara\n- Filipino\n- FrançaisCanada\n- FrançaisFrance\n- Gaeilge\n- galego\n- Hrvatski\n- Indonesia\n- isiZulu\n- íslenska\n- Italiano\n- Kiswahili\n- latviešu\n- lietuvių\n- magyar\n- Melayu\n- Nederlands\n- norsk\n- o‘zbek\n- polski\n- PortuguêsBrasil [...] \n- PortuguêsPortugal\n- română\n- shqip\n- Slovenčina\n- slovenščina\n- srpski (latinica)\n- Suomi\n- Svenska\n- Tiếng Việt\n- Türkçe\n- Ελληνικά\n- беларуская\n- български\n- кыргызча\n- қазақ тілі\n- македонски\n- монгол\n- Русский\n- српски\n- Українська\n- ქართული\n- հայերեն\n- עברית\n- اردو\n- العربية\n- فارسی\n- አማርኛ\n- नेपाली\n- मराठी\n- हिन्दी\n- অসমীয়া\n- বাংলা\n- ਪੰਜਾਬੀ\n- ગુજરાતી\n- ଓଡ଼ିଆ\n- தமிழ்\n- తెలుగు\n- ಕನ್ನಡ\n- മലയാളം\n- සිංහල\n- ไทย\n- ລາວ\n- မြန်မာ\n- ខ្មែរ\n- 한국어\n- 日本語\n- 简体中文\n- 繁體中文\n- 繁體中文香港 [...] \n\n# Before you continue to YouTube\ndata for advertising.\n\nWe use cookies and data, including IP addresses, to\n- Deliver and maintain Google services\n- Track outages and protect against spam, fraud, and abuse\n- Measure audience engagement and site statistics to understand how our services are used and enhance the quality of those services\nIf you choose to “Accept all,” we will also use cookies and data, including IP addresses, to",
+      "published_at": "2026-12-14T14:48:07.535Z",
+      "collected_at": "2026-12-14 14:48:16",
+      "sentiment": "中性",
+      "sentiment_score": 0.5,
+      "summary": "此內容為YouTube的Cookie與隱私權同意頁面，與周杰倫無實質關聯。",
+      "category": "其他",
+      "analyzed": 1
+    },
     {
       "id": 3694,
       "title": "Listen to 太陽之子 - Album by Jay Chou",
@@ -518,48 +546,39 @@
       "summary": "周杰倫推出新專輯《太陽之子》，曝光了包含同名歌曲在內的多首曲目資訊。",
       "category": "新歌",
       "analyzed": 1
-    },
-    {
-      "id": 3670,
-      "title": "周杰倫21年前就寫《紐約地鐵》 心碎呼應華人廚師命案｜壹蘋新聞網",
-      "link": "https://news.nextapple.com/entertainment/20261209/C48EC75E97288E1A44D74E57B3452133",
-      "source": "Tavily (news.nextapple.com)",
-      "snippet": "# 周杰倫21年前就寫《紐約地鐵》 心碎呼應華人廚師命案\n## 描繪亞裔在異鄉底層掙扎 只曾公開Demo帶\n> 【吳惠菁／綜合報導】華語天王周杰倫昨轉發林書豪的IG動態，同聲悼念在紐約地鐵被3名青少年圍毆致死的42歲中國廚師梁傑財，周杰倫並分享募款網址，喊話：「請別再傷害這些在異鄉努力生活的人。」其實他在21年前曾和作詞人黃俊郎共同創作歌曲《紐約地鐵》，描繪亞裔在異鄉底層掙扎的處境，和梁傑財身亡的悲劇形成令人心碎的呼應。\n\n周杰倫（左二）曾創作《紐約地鐵》歌曲且在紐約拍MV，最後因風格過於黑暗而未收進專輯。翻攝周杰倫YT\n\n### 已在布魯克林拍MV\n\n《紐約地鐵》誕生於2005年專輯《十一月的蕭邦》籌備期，由周杰倫作曲、黃俊郎作詞，因風格過於黑暗，後來被《逆鱗》替換，直到2022年才以Demo形式公開。樂評人指出，歌曲靈感源自2000年代紐約的華裔遇襲事件，編曲中甚至加入了槍聲音效增加寫實氛圍。 [...] 我的打拼 是用生命 肩膀的痛  \n有時夢到被人開槍 醒來還是害怕  \n你可知道 我哭的時候絕對不出聲  \n笑的時候我會故意越來越大聲  \n我的故鄉 到底在哪 你可知道  \n在我的雙腳 只能可以這樣一直走  \n為了一塊餅 一台車 一個避雨的屋簷  \n要是倒下去的時候想要倒在這  \n（台語原文：我的拍拚 是用性命 肩胛頭的疼  \n有時夢著予人開銃 醒來嘛是會驚  \n你甘知影 我哭的時陣絕對袂出聲  \n笑的時陣 我會刁工越來越大聲  \n我的故鄉 到底佇佗 你甘知影  \n佇我的雙跤 干焦會當按呢一直行  \n為著一塊餅 一台車 一个避雨的厝簷  \n若是倒落去的時陣 我想欲倒佇遮）\n\n我們的天真只能後退 生存的街 沒有無邪  \n每個深夜都該學會 用冷笑包圍痛的懊悔  \n站在紐約的地下鐵 我的寂寞更加深邃  \n這個世界 想要活著 就不要有感覺 [...] 異鄉 陌生的香 刺眼的光  \n小小的床 白色的牆  \n十字的長廊 排斥的目光 浪潮般的沮喪  \n失望  \n我爬的方向應該向著陽光  \n讓背後的傷趕不上 不會被挫折埋葬  \n我要更強 我會超出你想像  \n我不想成為像詩人書裡的一句感傷  \n我不是好萊塢電影裡面的過場\n\n我的打拼 是用生命 肩膀的痛  \n有時夢到被人開槍 醒來還是害怕  \n你可知道 我哭的時候絕對不出聲  \n笑的時候我會故意越來越大聲  \n我的故鄉 到底在哪 你可知道  \n在我的雙腳 只能可以這樣一直走  \n為了一塊餅 一台車 一個避雨的屋簷  \n要是倒下去的時候想要倒在這\n\n我們的天真只能後退  \n生存的街 沒有無邪  \n每個深夜都該學會 用冷笑包圍痛的懊悔  \n站在紐約的地下鐵 我的寂寞更加深邃  \n這個世界 想要活著 就不要有感覺",
-      "published_at": "Wed, 09 Dec 2026 03:08:00 GMT",
-      "collected_at": "2026-12-09 11:54:17",
-      "sentiment": "負面",
-      "sentiment_score": 0.2,
-      "summary": "周杰倫悼念紐約華裔廚師命案，並呼應其21年前創作描繪異鄉亞裔掙扎的未發行歌曲《紐約地鐵》。",
-      "category": "生活",
-      "analyzed": 1
-    },
-    {
-      "id": 3671,
-      "title": "華裔廚師紐約遭攻擊身亡 周杰倫罕見表態強硬發聲 - 自由娛樂",
-      "link": "https://ent.ltn.com.tw/news/breakingnews/5667017",
-      "source": "Tavily (ent.ltn.com.tw)",
-      "snippet": "# 華裔廚師紐約遭攻擊身亡 周杰倫罕見表態強硬發聲\n「周董」周杰倫。（資料照，記者胡舜翔攝）「周董」周杰倫。（資料照，記者胡舜翔攝）\n\n〔記者陽昕翰／台北報導〕42歲華裔廚師梁傑財日前在紐約搭乘地鐵返家時，遭未成年人攻擊，重傷送醫後仍不治身亡，事件震驚亞裔社群。繼奧斯卡影后楊紫瓊、奧斯卡得主關繼威、好萊塢男星劉思慕、前籃球明星林書豪等人相繼發聲後，亞洲天王周杰倫也加入聲援行列，沉痛喊話：「請別再傷害這些在異鄉努力生活的人。」\n\n周杰倫曾出演好萊塢電影《青蜂俠》，也多次在美國舉辦巡迴演唱會。他今（8）日透過社群聲援梁傑財，先是轉發好友林書豪的發文，隨後分享捐款連結，呼籲大眾伸出援手，支持死者家屬。\n\n請繼續往下閱讀...\n\n這起事件也引發演藝圈熱烈響應，根據目前公開的捐款芳名錄，王嘉爾捐出10萬美元（約329萬元台幣），排名第一；劉亦菲捐出6萬美元（約197萬元台幣），楊紫瓊則捐出2.5萬美元（約82萬元台幣），目前總捐款金額已逼近700萬美元（約2.3億元台幣）。\n\n點圖放大header",
-      "published_at": "Tue, 08 Dec 2026 12:33:50 GMT",
-      "collected_at": "2026-12-09 11:54:17",
-      "sentiment": "正面",
-      "sentiment_score": 0.7,
-      "summary": "周杰倫罕見針對華裔廚師紐約遇害事件強硬發聲並呼籲捐款，展現對亞裔社群的關懷與支持。",
-      "category": "其他",
-      "analyzed": 1
     }
   ],
   "latestReport": {
-    "id": 264,
-    "report_date": "2026-12-13",
-    "total_articles": 6,
-    "positive_count": 3,
-    "negative_count": 1,
+    "id": 265,
+    "report_date": "2026-12-14",
+    "total_articles": 2,
+    "positive_count": 0,
+    "negative_count": 0,
     "neutral_count": 2,
-    "daily_summary": "今日共搜集 50 篇周杰倫相關新聞。",
-    "key_events": "Listen to 太陽之子 - Album by Jay Chou、雖然也喜歡周杰倫 但也沒喜歡到買26800的太陽之子 詐騙別煩。、M",
-    "created_at": "2026-12-13 13:47:14"
+    "daily_summary": "周杰倫近期話題不斷，新專輯《太陽之子》與全新MV正式公開引發熱烈討論，更榮登台灣最受歡迎歌手。演唱會方面，除了解鎖杭州首站彩排與演唱新歌，官方也正式官宣2027年武漢「嘉年華II」世界巡演。此外，針對紐約華裔廚師不幸遇害事件，周杰倫也罕見強硬發聲，感嘆21年前舊歌《紐約地鐵》的巧合。",
+    "key_events": [
+      "新專輯太陽之子熱烈發行",
+      "官宣2027武漢演唱會",
+      "痛心發聲悼念紐約廚師"
+    ],
+    "created_at": "2026-12-14 14:51:06"
   },
   "recentReports": [
+    {
+      "id": 265,
+      "report_date": "2026-12-14",
+      "total_articles": 2,
+      "positive_count": 0,
+      "negative_count": 0,
+      "neutral_count": 2,
+      "daily_summary": "周杰倫近期話題不斷，新專輯《太陽之子》與全新MV正式公開引發熱烈討論，更榮登台灣最受歡迎歌手。演唱會方面，除了解鎖杭州首站彩排與演唱新歌，官方也正式官宣2027年武漢「嘉年華II」世界巡演。此外，針對紐約華裔廚師不幸遇害事件，周杰倫也罕見強硬發聲，感嘆21年前舊歌《紐約地鐵》的巧合。",
+      "key_events": [
+        "新專輯太陽之子熱烈發行",
+        "官宣2027武漢演唱會",
+        "痛心發聲悼念紐約廚師"
+      ],
+      "created_at": "2026-12-14 14:51:06"
+    },
     {
       "id": 264,
       "report_date": "2026-12-13",
@@ -629,17 +648,6 @@
         "歡慶出道26週年紀念"
       ],
       "created_at": "2026-12-08 11:15:04"
-    },
-    {
-      "id": 258,
-      "report_date": "2026-12-07",
-      "total_articles": 8,
-      "positive_count": 4,
-      "negative_count": 0,
-      "neutral_count": 4,
-      "daily_summary": "今日共搜集 50 篇周杰倫相關新聞。",
-      "key_events": "NeonMusic on Instagram: \"Jay Chou Jie Lun / 周杰倫 - Children of the Sun 太陽之子 CD Jay Chou's sixteenth album. Released in 2026. N…\"、周杰伦太阳之子 - YouTube、JAY CHOU周杰倫 新專輯 【太陽之子】-11 淘金小鎮",
-      "created_at": "2026-12-07 08:51:17"
     }
   ]
 }
