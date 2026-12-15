@@ -1,26 +1,18 @@
 {
   "todayStats": {
-    "total": 2,
-    "positive": 0,
+    "total": 3,
+    "positive": 1,
     "negative": 0,
     "neutral": 2
   },
   "allTimeStats": {
-    "total": 3531,
-    "positive": 1345,
+    "total": 3561,
+    "positive": 1358,
     "negative": 146,
-    "neutral": 2040,
+    "neutral": 2057,
     "avg_score": 0.64
   },
   "trend": [
-    {
-      "date": "2026-11-30",
-      "total": 30,
-      "positive": 9,
-      "negative": 5,
-      "neutral": 16,
-      "avg_score": 0.59
-    },
     {
       "date": "2026-12-01",
       "total": 15,
@@ -124,9 +116,59 @@
       "negative": 0,
       "neutral": 2,
       "avg_score": 0.5
+    },
+    {
+      "date": "2026-12-15",
+      "total": 3,
+      "positive": 1,
+      "negative": 0,
+      "neutral": 2,
+      "avg_score": 0.58
     }
   ],
   "recentArticles": [
+    {
+      "id": 3702,
+      "title": "周杰倫廣州演唱會粉絲擠爆！多人強闖場地保全攔不住 警方緊急介入 | 娛樂星聞",
+      "link": "https://star.setn.com/news/1950001",
+      "source": "Tavily (star.setn.com)",
+      "snippet": "周杰倫傳出近日在廣州演唱會，粉絲擠爆現場甚至還硬闖。（圖／杰威爾提供）\n\n天王周杰倫出道26年人氣依舊驚人，暌違10年重返廣州開唱，昨（4日）晚間在天河體育中心舉辦首場演出，沒想到現場竟爆發多人強行闖入事件，即使保全全力阻攔，仍有人成功突破圍欄，驚動警方介入處理。消息曝光後迅速登上微博熱搜，周杰倫演唱會的超強號召力與現場安全問題也引發討論。 [...] 根據中國媒體報導，演唱會期間有多名網友在社群平台上傳現場影片，畫面中可見有人試圖強行跨越場地圍欄，保全人員發現後立即上前阻止，但現場一度陷入混亂，仍有部分人士成功闖入。一名目擊者受訪時透露，當時保全已經全力阻擋，否則恐怕會有更多人闖入。廣州市天河南派出所也證實警方已介入處理，不過實際闖入人數及後續處置情況，目前尚未對外公布。周杰倫此次「嘉年華」世界巡迴演唱會廣州站，從12月4日至6日一連舉辦3場，這也是他繼2016年「地表最強」巡演後，睽違10年再度在廣州舉辦個人演唱會。由於演唱會消息早已引起高度關注，今年9月正式官宣時，兩大售票平台累計就有超過254萬人登記「想看」，門票競爭相當激烈。演出結束後，場館周邊也湧現大量人潮，廣州地鐵針對鄰近場館的部分車站實施人流管制，足見天王登場帶來的驚人吸引力。\n\n周杰倫傳出近日在廣州演唱會，粉絲擠爆現場甚至還硬闖。（圖／杰威爾提供） [...] 除了現場演唱會熱度持續延燒，周杰倫近期在數位音樂市場的成績同樣亮眼。Spotify公布2026年台灣年度音樂榜單，他第8度拿下最受歡迎台灣歌手及組合冠軍，再次證明跨世代的音樂影響力；Apple Music日前公布2026年中國大陸年度百大熱門歌曲，周杰倫更憑藉〈晴天〉、〈擱淺〉及〈七里香〉包辦榜單前三名，3首作品發行至今都已超過20年，依然受到大批聽眾喜愛。從演唱會門票開賣前超過254萬人登記想看，到經典歌曲多年後仍霸榜，周杰倫的市場號召力顯然不受時間影響。此次廣州演唱會首場卻發生闖入事件，也讓外界開始關注大型演出現場的人流管理及安全維護。\n\n周杰倫自2000年推出首張個人專輯《Jay》正式出道，至今縱橫華語樂壇26年，從〈可愛女人〉、〈雙截棍〉到〈晴天〉、〈七里香〉，一首首作品陪伴不同世代成長，即使音樂市場不斷變化，新生代歌手接連崛起，他依舊穩坐華語樂壇天王地位。這次睽違10年重返廣州，原本就是歌迷期待已久的重要演出，沒想到首場便發生意外插曲。目前警方已介入處理，後續相關情況仍有待進一步釐清，而接下來12月5日、6日的演出，也讓歌迷更加關注現場秩序與安全措施。",
+      "published_at": "Sat, 05 Dec 2026 15:44:00 GMT",
+      "collected_at": "2026-12-15 19:47:43",
+      "sentiment": "中性",
+      "sentiment_score": 0.5,
+      "summary": "周杰倫睽違10年重返廣州舉辦演唱會人氣爆棚，雖發生歌迷強闖場地的安全插曲，但其音樂作品與演唱會號召力依舊展現出強大的天王地位。",
+      "category": "演唱會",
+      "analyzed": 1
+    },
+    {
+      "id": 3703,
+      "title": "Before you continue to YouTube",
+      "link": "https://www.youtube.com/playlist?list=PLxLQgCIdRLAP2_zS1aLKuhx7AVHwwIvq9",
+      "source": "Tavily (www.youtube.com)",
+      "snippet": "We use cookies and data, including IP addresses, to\n\nIf you choose to “Accept all,” we will also use cookies and data, including IP addresses, to\n\nIf you choose to “Reject all,” we will not use cookies or IP addresses for these additional purposes. [...] Non-personalized content and ads are influenced by things like the content you’re currently viewing and your location (ad serving is based on general location). Personalized content and ads can also include things like video recommendations, a customized YouTube homepage, and tailored ads based on past activity, like the videos you watch and the things you search for on YouTube. We also use cookies and data to tailor the experience to be age-appropriate, if relevant. [...] Select “More options” to see additional information, including details about managing your privacy settings. You can also visit g.co/privacytools at any time.",
+      "published_at": "Fri, 20 Nov 2026 00:00:00 GMT",
+      "collected_at": "2026-12-15 19:47:43",
+      "sentiment": "中性",
+      "sentiment_score": 0.5,
+      "summary": "此為YouTube的隱私權與Cookie同意頁面，內容與周杰倫無直接相關。",
+      "category": "其他",
+      "analyzed": 1
+    },
+    {
+      "id": 3704,
+      "title": "周杰倫演唱會 - 粉絲安全代購演唱會、熱門活動門票之平台",
+      "link": "https://gotixinn.com/star.php?id=23",
+      "source": "Tavily (gotixinn.com)",
+      "snippet": "# 周杰倫演唱會\n有 0 個代購服務\n\n暫無票券\n\n###### 1/8 新加坡國家體育場\n\n1 Stadium Dr, Singapore 397629\n\n國外場次\n\n2027 周杰伦世界巡回演唱会「晴天 新加坡 嘉年华 II」\n\n2027-01-08 (五)08:00 PM\n\n有 0 個代購服務\n\n暫無票券\n\n###### 12/06 廣州天河體育場 周杰倫時光機\n\n廣東省廣州市天河體育場\n\n國外場次\n\n周杰倫《時光機》廣州嘉年華！\n\n2026-12-06 (日)06:30 PM\n\n有 1 個代購服務\n\n找代go\n\n###### 12/05 廣州天河體育場 周杰倫時光機\n\n廣東省廣州市天河體育場\n\n國外場次\n\n周杰倫《時光機》廣州嘉年華！\n\n2026-12-05 (六)06:30 PM\n\n有 1 個代購服務\n\n找代go\n\n###### 12/04 廣州天河體育場 周杰倫時光機\n\n廣東省廣州市天河體育場\n\n國外場次\n\n周杰倫《時光機》廣州嘉年華！\n\n2026-12-04 (五)02:58 PM\n\n有 1 個代購服務\n\n找代go\n\npastpast [...] \n\n###### 不限日期 台北大巨蛋\n\n信義區忠孝東路四段515號\n\n台北市\n\n周杰倫「嘉年華」世界巡迴演唱會台北場\n\n2030-01-01 (二)10:31 AM\n\n已結束\n\n###### 6/29 啟德體育園 啟德主場館\n\n九龍啟德承啟道38號\n\n國外場次\n\n周杰倫嘉年華世界巡迴演唱會 2025 香港站\n\n2025-06-29 (日)07:00 PM\n\n已結束\n\n###### 6/28 啟德體育園 啟德主場館\n\n九龍啟德承啟道38號\n\n國外場次\n\n周杰倫嘉年華世界巡迴演唱會 2025 香港站\n\n2025-06-28 (六)07:00 PM\n\n已結束\n\n###### 6/27 啟德體育園 啟德主場館\n\n九龍啟德承啟道38號\n\n國外場次\n\n周杰倫嘉年華世界巡迴演唱會 2025 香港站\n\n2025-06-27 (五)07:00 PM\n\n已結束\n\n###### 3/30 三亞市體育中心白鷺體育場\n\n國外場次\n\n周杰倫嘉年華世界巡迴演唱會 2025 三亞站\n\n2025-03-30 (日)07:00 PM\n\n已結束 [...] \n\n###### 3/29 三亞市體育中心白鷺體育場\n\n國外場次\n\n周杰倫嘉年華世界巡迴演唱會 2025 三亞站\n\n2025-03-29 (六)07:00 PM\n\n已結束\n\n###### 3/28 三亞市體育中心白鷺體育場\n\n國外場次\n\n周杰倫嘉年華世界巡迴演唱會 2025 三亞站\n\n2025-03-28 (五)07:00 PM\n\n已結束\n\n###### 1/5 迪拜可口可樂體育館 (Coca-Cola Arena, Dubai)\n\n國外場次\n\n周杰倫嘉年華世界巡迴演唱會 2025 杜拜站\n\n2025-01-05 (日)07:00 PM\n\n已結束\n\n###### 1/4 迪拜可口可樂體育館 (Coca-Cola Arena, Dubai)\n\n國外場次\n\n周杰倫嘉年華世界巡迴演唱會 2025 杜拜站\n\n2025-01-04 (六)08:00 PM\n\n已結束\n\npastpast",
+      "published_at": "Sun, 06 Dec 2026 00:00:00 GMT",
+      "collected_at": "2026-12-15 19:47:43",
+      "sentiment": "正面",
+      "sentiment_score": 0.75,
+      "summary": "整理了周杰倫多場世界巡迴演唱會的資訊與門票代購狀態，包含新加坡、廣州及香港等場次。",
+      "category": "演唱會",
+      "analyzed": 1
+    },
     {
       "id": 3700,
       "title": "😛 - YouTube",
@@ -504,66 +546,31 @@
       "summary": "粉絲幽默調侃周杰倫常忘記新歌與老歌歌詞的可愛趣事。",
       "category": "生活",
       "analyzed": 1
-    },
-    {
-      "id": 3667,
-      "title": "周杰伦太阳之子",
-      "link": "https://www.youtube.com/playlist?list=PLIHZ3zi25h2Up732cwxN6S486FvazZksH",
-      "source": "Tavily (www.youtube.com)",
-      "snippet": "周杰伦太阳之子. Anthony Heng. Playlist•13 videos•36 views. Play all ... 太陽之子. 周杰倫Jay Chou. 2.9M views • 8 months ago.",
-      "published_at": "2026-12-09T11:54:00.522Z",
-      "collected_at": "2026-12-09 11:54:17",
-      "sentiment": "正面",
-      "sentiment_score": 0.6,
-      "summary": "YouTube平台上出現關於周杰倫的影片內容與播放清單。",
-      "category": "其他",
-      "analyzed": 1
-    },
-    {
-      "id": 3668,
-      "title": "库库",
-      "link": "https://kuku.baidu.com/landing/tscp_doc/ce400afa029203cbc48b36deba6f164d",
-      "source": "Tavily (kuku.baidu.com)",
-      "snippet": "办公 日常 新建任务 团队 专家 · 技能 · 连接器 资料库 知识广场 自动化任务 远程连接 研报 会议助理 项目 对话 专业办公 教育科研 选择项目 AI 专家 AI 工具 内容由AI生成 请核实重要信息",
-      "published_at": "Sun, 06 Dec 2026 07:00:00 GMT",
-      "collected_at": "2026-12-09 11:54:17",
-      "sentiment": "中性",
-      "sentiment_score": 0.5,
-      "summary": "該內容為百度平台的自動化辦公與AI工具選單，與周杰倫無實質關聯。",
-      "category": "其他",
-      "analyzed": 1
-    },
-    {
-      "id": 3669,
-      "title": "周董",
-      "link": "https://m.youtube.com/playlist?list=PLLeCyAw07cF0",
-      "source": "Tavily (m.youtube.com)",
-      "snippet": "JAY CHOU周杰倫新專輯【太陽之子】- 01 太陽之子 · JAY CHOU周杰倫新專輯【太陽之子】- 02 西西里 · JAY CHOU周杰倫新專輯【太陽之子】- 03 那天下雨了 · JAY CHOU周杰倫新",
-      "published_at": "2026-12-09T11:54:04.275Z",
-      "collected_at": "2026-12-09 11:54:17",
-      "sentiment": "正面",
-      "sentiment_score": 0.8,
-      "summary": "周杰倫推出新專輯《太陽之子》，曝光了包含同名歌曲在內的多首曲目資訊。",
-      "category": "新歌",
-      "analyzed": 1
     }
   ],
   "latestReport": {
-    "id": 265,
-    "report_date": "2026-12-14",
-    "total_articles": 2,
-    "positive_count": 0,
+    "id": 266,
+    "report_date": "2026-12-15",
+    "total_articles": 3,
+    "positive_count": 1,
     "negative_count": 0,
     "neutral_count": 2,
-    "daily_summary": "周杰倫近期話題不斷，新專輯《太陽之子》與全新MV正式公開引發熱烈討論，更榮登台灣最受歡迎歌手。演唱會方面，除了解鎖杭州首站彩排與演唱新歌，官方也正式官宣2027年武漢「嘉年華II」世界巡演。此外，針對紐約華裔廚師不幸遇害事件，周杰倫也罕見強硬發聲，感嘆21年前舊歌《紐約地鐵》的巧合。",
-    "key_events": [
-      "新專輯太陽之子熱烈發行",
-      "官宣2027武漢演唱會",
-      "痛心發聲悼念紐約廚師"
-    ],
-    "created_at": "2026-12-14 14:51:06"
+    "daily_summary": "今日共搜集 50 篇周杰倫相關新聞。",
+    "key_events": "周杰倫廣州演唱會粉絲擠爆！多人強闖場地保全攔不住 警方緊急介入 | 娛樂星聞、Before you continue to YouTube、周杰倫演唱會 - 粉絲安全代購演唱會、熱門活動門票之平台",
+    "created_at": "2026-12-15 19:48:15"
   },
   "recentReports": [
+    {
+      "id": 266,
+      "report_date": "2026-12-15",
+      "total_articles": 3,
+      "positive_count": 1,
+      "negative_count": 0,
+      "neutral_count": 2,
+      "daily_summary": "今日共搜集 50 篇周杰倫相關新聞。",
+      "key_events": "周杰倫廣州演唱會粉絲擠爆！多人強闖場地保全攔不住 警方緊急介入 | 娛樂星聞、Before you continue to YouTube、周杰倫演唱會 - 粉絲安全代購演唱會、熱門活動門票之平台",
+      "created_at": "2026-12-15 19:48:15"
+    },
     {
       "id": 265,
       "report_date": "2026-12-14",
@@ -633,21 +640,6 @@
       "daily_summary": "今日共搜集 50 篇周杰倫相關新聞。",
       "key_events": "周杰伦太阳之子、库库、周董",
       "created_at": "2026-12-09 11:55:32"
-    },
-    {
-      "id": 259,
-      "report_date": "2026-12-08",
-      "total_articles": 4,
-      "positive_count": 3,
-      "negative_count": 0,
-      "neutral_count": 1,
-      "daily_summary": "周杰倫近期話題不斷，除歡慶出道26週年，全新第16張專輯《太陽之子》全面數位發行，新曲〈湘女多情〉更空降YouTube熱播音樂影片日榜冠軍。此外，「嘉年華II」世界巡迴演唱會正式官宣2027年武漢與福州站行程，引發粉絲熱烈搶票與期待。",
-      "key_events": [
-        "新專輯太陽之子發行",
-        "官宣2027巡演武漢福州站",
-        "歡慶出道26週年紀念"
-      ],
-      "created_at": "2026-12-08 11:15:04"
     }
   ]
 }

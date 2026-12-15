@@ -36422,11 +36422,11 @@
       "snippet": "周杰倫墨爾本街頭彈琴沒人認出！網笑：是我也不信這是周杰倫  COOL-STYLE 潮流生活網",
       "published_at": "2026-10-15T07:00:00.000Z",
       "collected_at": "2026-11-12 07:37:14",
-      "sentiment": null,
-      "sentiment_score": null,
-      "summary": null,
-      "category": null,
-      "analyzed": 0
+      "sentiment": "中性",
+      "sentiment_score": 0.5,
+      "summary": "周杰倫墨爾本街頭彈琴沒人認出！網笑：是我也不信這是周杰倫 - COOL-STYLE 潮流生活網",
+      "category": "生活",
+      "analyzed": 1
     },
     {
       "id": 2603,
@@ -36436,11 +36436,11 @@
       "snippet": "爆娶周杰倫MV混血女星！百億富二代霍啟山傳發喜帖成家　「最美妲己」收服豪門  鏡週刊Mirror Media",
       "published_at": "2026-11-11T09:44:00.000Z",
       "collected_at": "2026-11-12 07:37:14",
-      "sentiment": null,
-      "sentiment_score": null,
-      "summary": null,
-      "category": null,
-      "analyzed": 0
+      "sentiment": "中性",
+      "sentiment_score": 0.5,
+      "summary": "曾演出周杰倫MV的混血女星傳出將嫁給百億富二代霍啟山，引發媒體關注。",
+      "category": "其他",
+      "analyzed": 1
     },
     {
       "id": 2604,
@@ -36450,11 +36450,11 @@
       "snippet": "周杰倫巨星傳奇｜旗下全球首間科技Cafe直擊 咖啡師竟唔係人？  HK01",
       "published_at": "2026-11-11T10:41:53.000Z",
       "collected_at": "2026-11-12 07:37:14",
-      "sentiment": null,
-      "sentiment_score": null,
-      "summary": null,
-      "category": null,
-      "analyzed": 0
+      "sentiment": "正面",
+      "sentiment_score": 0.8,
+      "summary": "周杰倫旗下巨星傳奇開設全球首間科技Cafe，由機器人擔任咖啡師引發關注。",
+      "category": "生活",
+      "analyzed": 1
     },
     {
       "id": 2605,
@@ -36464,11 +36464,11 @@
       "snippet": "黃仁勳再爆撻已婚女高層 周杰倫成「台灣男人最後防線」  on.cc東網",
       "published_at": "2026-11-12T04:59:16.000Z",
       "collected_at": "2026-11-12 07:37:14",
-      "sentiment": null,
-      "sentiment_score": null,
-      "summary": null,
-      "category": null,
-      "analyzed": 0
+      "sentiment": "正面",
+      "sentiment_score": 0.6,
+      "summary": "媒體以娛樂性角度將周杰倫形容為「台灣男人最後防線」，引發網路話題。",
+      "category": "其他",
+      "analyzed": 1
     },
     {
       "id": 2606,
@@ -36478,11 +36478,11 @@
       "snippet": "周杰倫一頓晚餐太狂！4瓶神酒近200萬　其中1瓶就要100萬 | 娛樂 | CTWANT  CTWANT",
       "published_at": "2026-11-08T08:33:42.000Z",
       "collected_at": "2026-11-12 07:37:14",
-      "sentiment": null,
-      "sentiment_score": null,
-      "summary": null,
-      "category": null,
-      "analyzed": 0
+      "sentiment": "正面",
+      "sentiment_score": 0.7,
+      "summary": "周杰倫享用總價近200萬元的奢華晚餐，其中包含價值百萬的神酒引發關注。",
+      "category": "生活",
+      "analyzed": 1
     },
     {
       "id": 2607,
@@ -36492,11 +36492,11 @@
       "snippet": "周董又曬超狂訂製克羅心牛仔褲！豹紋毛皮材質搭配經典十字銀飾太兇狠  JUKSY 街星",
       "published_at": "2026-11-09T11:03:13.000Z",
       "collected_at": "2026-11-12 07:37:14",
-      "sentiment": null,
-      "sentiment_score": null,
-      "summary": null,
-      "category": null,
-      "analyzed": 0
+      "sentiment": "正面",
+      "sentiment_score": 0.8,
+      "summary": "周杰倫晒出訂製的克羅心豹紋毛皮牛仔褲，搭配經典十字銀飾，造型十分吸睛搶眼。",
+      "category": "生活",
+      "analyzed": 1
     },
     {
       "id": 2608,
@@ -36506,11 +36506,11 @@
       "snippet": "周杰倫看球賽狂被叫名字！回頭霸氣比「噓」　變風紀股長維持秩序  三立新聞網SETN.com",
       "published_at": "2026-10-08T07:00:00.000Z",
       "collected_at": "2026-11-12 07:37:14",
-      "sentiment": null,
-      "sentiment_score": null,
-      "summary": null,
-      "category": null,
-      "analyzed": 0
+      "sentiment": "正面",
+      "sentiment_score": 0.8,
+      "summary": "周杰倫觀看球賽時霸氣比出「噓」手勢維持現場秩序，展現逗趣且具氣場的風紀股長形象。",
+      "category": "生活",
+      "analyzed": 1
     },
     {
       "id": 2609,
@@ -36520,11 +36520,11 @@
       "snippet": "周杰倫轉發「中國歌手」介紹…身分引爭議 中國國台辦回應：真摯情感流露  Yahoo新聞",
       "published_at": "2026-10-21T07:00:00.000Z",
       "collected_at": "2026-11-12 07:37:14",
-      "sentiment": null,
-      "sentiment_score": null,
-      "summary": null,
-      "category": null,
-      "analyzed": 0
+      "sentiment": "中性",
+      "sentiment_score": 0.5,
+      "summary": "周杰倫轉發中國歌手介紹引發身分爭議，國台辦對此回應為真摯情感流露。",
+      "category": "爭議",
+      "analyzed": 1
     },
     {
       "id": 2610,
@@ -36534,11 +36534,11 @@
       "snippet": "聽亡父的話！林逸欣沒失約 合體小鐘「成為周杰倫」  噓！星聞",
       "published_at": "2026-11-08T16:06:41.000Z",
       "collected_at": "2026-11-12 07:37:14",
-      "sentiment": null,
-      "sentiment_score": null,
-      "summary": null,
-      "category": null,
-      "analyzed": 0
+      "sentiment": "正面",
+      "sentiment_score": 0.7,
+      "summary": "藝人林逸欣合體小鐘完成亡父遺願，新聞標題趣味引用「成為周杰倫」來形容此合作。",
+      "category": "其他",
+      "analyzed": 1
     },
     {
       "id": 2611,
@@ -36548,11 +36548,11 @@
       "snippet": "周杰倫帶4歲小女兒放風！　她「1浪漫舉動」被誇：完全遺傳爸爸  鏡週刊Mirror Media",
       "published_at": "2026-10-24T07:00:00.000Z",
       "collected_at": "2026-11-12 07:37:14",
-      "sentiment": null,
-      "sentiment_score": null,
-      "summary": null,
-      "category": null,
-      "analyzed": 0
+      "sentiment": "中性",
+      "sentiment_score": 0.6,
+      "summary": "周杰倫帶4歲小女兒放風！　她「1浪漫舉動」被誇：完全遺傳爸爸 - 鏡週刊Mirror Media",
+      "category": "其他",
+      "analyzed": 1
     },
     {
       "id": 2612,
@@ -36562,11 +36562,11 @@
       "snippet": "霍啟山未婚妻娜然起底 173cm俄蒙混血名模曾出演周杰倫MV女主  香港01",
       "published_at": "2026-11-11T10:30:28.000Z",
       "collected_at": "2026-11-12 07:37:14",
-      "sentiment": null,
-      "sentiment_score": null,
-      "summary": null,
-      "category": null,
-      "analyzed": 0
+      "sentiment": "中性",
+      "sentiment_score": 0.5,
+      "summary": "霍啟山未婚妻娜然起底 173cm俄蒙混血名模曾出演周杰倫MV女主 - 香港01",
+      "category": "新歌",
+      "analyzed": 1
     },
     {
       "id": 2613,
@@ -36576,11 +36576,11 @@
       "snippet": "【周杰倫｜Romanée-Conti】晚餐曬4瓶頂級紅酒 「世界酒王」羅曼尼康帝一瓶值22萬港元  香港經濟日報HKET",
       "published_at": "2026-11-09T15:24:59.000Z",
       "collected_at": "2026-11-12 07:37:14",
-      "sentiment": null,
-      "sentiment_score": null,
-      "summary": null,
-      "category": null,
-      "analyzed": 0
+      "sentiment": "正面",
+      "sentiment_score": 0.8,
+      "summary": "周杰倫在晚餐時分享了4瓶總價高昂的頂級世界酒王羅曼尼康帝紅酒。",
+      "category": "生活",
+      "analyzed": 1
     },
     {
       "id": 2614,
@@ -36590,11 +36590,11 @@
       "snippet": "周杰倫Chrome Hearts定製豹紋十字貼皮牛仔褲曝光 刷新舞台美學  香港01",
       "published_at": "2026-11-09T09:52:52.000Z",
       "collected_at": "2026-11-12 07:37:14",
-      "sentiment": null,
-      "sentiment_score": null,
-      "summary": null,
-      "category": null,
-      "analyzed": 0
+      "sentiment": "正面",
+      "sentiment_score": 0.85,
+      "summary": "周杰倫曝光Chrome Hearts定製豹紋十字貼皮牛仔褲，展現獨特的舞台時尚美學。",
+      "category": "其他",
+      "analyzed": 1
     },
     {
       "id": 2615,
@@ -36604,11 +36604,11 @@
       "snippet": "周杰倫被介紹為「Chinese singer」 國台辦：認同身分是真摯情感流露  udn",
       "published_at": "2026-10-21T07:00:00.000Z",
       "collected_at": "2026-11-12 07:37:14",
-      "sentiment": null,
-      "sentiment_score": null,
-      "summary": null,
-      "category": null,
-      "analyzed": 0
+      "sentiment": "中性",
+      "sentiment_score": 0.5,
+      "summary": "周杰倫被介紹為「Chinese singer」 國台辦：認同身分是真摯情感流露 - udn",
+      "category": "其他",
+      "analyzed": 1
     },
     {
       "id": 2616,
@@ -36618,11 +36618,11 @@
       "snippet": "周杰倫曬愛馬仕小房子！是昆凌送的生日禮物？神級系列破百萬，有錢也不一定買得到  女人我最大",
       "published_at": "2026-09-30T07:00:00.000Z",
       "collected_at": "2026-11-12 07:37:14",
-      "sentiment": null,
-      "sentiment_score": null,
-      "summary": null,
-      "category": null,
-      "analyzed": 0
+      "sentiment": "中性",
+      "sentiment_score": 0.5,
+      "summary": "周杰倫曬愛馬仕小房子！是昆凌送的生日禮物？神級系列破百萬，有錢也不一定買得到 - 女人我最大",
+      "category": "生活",
+      "analyzed": 1
     },
     {
       "id": 2617,
@@ -36632,11 +36632,11 @@
       "snippet": "周杰倫賣機械狗？巨星傳奇聯手宇樹 售價¥4.3萬全球限量2千台  香港01",
       "published_at": "2026-11-07T11:00:32.000Z",
       "collected_at": "2026-11-12 07:37:14",
-      "sentiment": null,
-      "sentiment_score": null,
-      "summary": null,
-      "category": null,
-      "analyzed": 0
+      "sentiment": "中性",
+      "sentiment_score": 0.5,
+      "summary": "周杰倫賣機械狗？巨星傳奇聯手宇樹 售價¥4.3萬全球限量2千台 - 香港01",
+      "category": "其他",
+      "analyzed": 1
     },
     {
       "id": 2618,
@@ -36646,11 +36646,11 @@
       "snippet": "周杰倫帶昆凌現身澳洲！老婆同框國際巨星　他1舉動甜翻粉絲 | 娛樂 | CTWANT  CTWANT",
       "published_at": "2026-11-06T08:13:02.000Z",
       "collected_at": "2026-11-12 07:37:14",
-      "sentiment": null,
-      "sentiment_score": null,
-      "summary": null,
-      "category": null,
-      "analyzed": 0
+      "sentiment": "中性",
+      "sentiment_score": 0.5,
+      "summary": "周杰倫帶昆凌現身澳洲！老婆同框國際巨星　他1舉動甜翻粉絲 | 娛樂 | CTWANT - CTWANT",
+      "category": "生活",
+      "analyzed": 1
     },
     {
       "id": 2619,
@@ -36660,11 +36660,11 @@
       "snippet": "周杰倫「0遮掩」帶昆凌吃飯　服務生目睹他私下寵妻「甜蜜舉動」  三立新聞網SETN.com",
       "published_at": "2026-10-08T07:00:00.000Z",
       "collected_at": "2026-11-12 07:37:14",
-      "sentiment": null,
-      "sentiment_score": null,
-      "summary": null,
-      "category": null,
-      "analyzed": 0
+      "sentiment": "中性",
+      "sentiment_score": 0.5,
+      "summary": "周杰倫「0遮掩」帶昆凌吃飯　服務生目睹他私下寵妻「甜蜜舉動」 - 三立新聞網SETN.com",
+      "category": "生活",
+      "analyzed": 1
     },
     {
       "id": 2620,
@@ -36674,11 +36674,11 @@
       "snippet": "被主持稱中國知名歌手！周杰倫IG轉發影片「認證」 兩岸網民對轟  香港01",
       "published_at": "2026-10-13T07:00:00.000Z",
       "collected_at": "2026-11-12 07:37:14",
-      "sentiment": null,
-      "sentiment_score": null,
-      "summary": null,
-      "category": null,
-      "analyzed": 0
+      "sentiment": "中性",
+      "sentiment_score": 0.5,
+      "summary": "周杰倫轉發被稱為中國知名歌手的影片引發兩岸網民爭論。",
+      "category": "爭議",
+      "analyzed": 1
     },
     {
       "id": 2621,
@@ -36688,11 +36688,11 @@
       "snippet": "周杰倫概念股聯手宇樹推機器狗 限量產品獲千台採購  澳門力報",
       "published_at": "2026-11-08T06:27:39.000Z",
       "collected_at": "2026-11-12 07:37:14",
-      "sentiment": null,
-      "sentiment_score": null,
-      "summary": null,
-      "category": null,
-      "analyzed": 0
+      "sentiment": "中性",
+      "sentiment_score": 0.5,
+      "summary": "周杰倫概念股聯手宇樹推機器狗 限量產品獲千台採購 - 澳門力報",
+      "category": "其他",
+      "analyzed": 1
     },
     {
       "id": 2622,
@@ -36702,11 +36702,11 @@
       "snippet": "周杰倫一家認養長頸鹿！昆凌手繪「CHOU FAMILY」牌暖心曝光 這句話暖翻全網  Yahoo新聞",
       "published_at": "2026-10-13T07:00:00.000Z",
       "collected_at": "2026-11-12 07:37:14",
-      "sentiment": null,
-      "sentiment_score": null,
-      "summary": null,
-      "category": null,
-      "analyzed": 0
+      "sentiment": "中性",
+      "sentiment_score": 0.6,
+      "summary": "周杰倫一家認養長頸鹿！昆凌手繪「CHOU FAMILY」牌暖心曝光 這句話暖翻全網 - Yahoo新聞",
+      "category": "生活",
+      "analyzed": 1
     },
     {
       "id": 2623,
@@ -36716,11 +36716,11 @@
       "snippet": "澳洲街頭驚見超大咖天王身影！近看竟是周杰倫、昆凌　緊黏凱莉米洛合照  娛樂星聞",
       "published_at": "2026-11-06T14:15:56.000Z",
       "collected_at": "2026-11-12 07:37:14",
-      "sentiment": null,
-      "sentiment_score": null,
-      "summary": null,
-      "category": null,
-      "analyzed": 0
+      "sentiment": "中性",
+      "sentiment_score": 0.5,
+      "summary": "澳洲街頭驚見超大咖天王身影！近看竟是周杰倫、昆凌　緊黏凱莉米洛合照 - 娛樂星聞",
+      "category": "生活",
+      "analyzed": 1
     },
     {
       "id": 2624,
@@ -36730,11 +36730,11 @@
       "snippet": "昆凌澳洲同框流行天后！周杰倫限動轉發悄放閃　網：大嫂氣質太好  ETtoday星光雲| ETtoday新聞雲",
       "published_at": "2026-11-06T05:14:00.000Z",
       "collected_at": "2026-11-12 07:37:14",
-      "sentiment": null,
-      "sentiment_score": null,
-      "summary": null,
-      "category": null,
-      "analyzed": 0
+      "sentiment": "中性",
+      "sentiment_score": 0.5,
+      "summary": "昆凌澳洲同框流行天后！周杰倫限動轉發悄放閃　網：大嫂氣質太好 - ETtoday星光雲| ETtoday新聞雲",
+      "category": "生活",
+      "analyzed": 1
     },
     {
       "id": 2625,
@@ -39306,11 +39306,11 @@
       "snippet": "周杰倫與老婆昆凌近日雙雙現身澳洲，夫妻倆各自忙著工作，卻意外因一張合照掀起熱議。昆凌受邀出席香奈兒（CHANEL）時尚活動，驚喜與澳洲流行天后凱莉米洛（Kylie ...",
       "published_at": "2026-11-06T08:13:00.000Z",
       "collected_at": "2026-11-13 07:07:16",
-      "sentiment": null,
-      "sentiment_score": null,
-      "summary": null,
-      "category": null,
-      "analyzed": 0
+      "sentiment": "正面",
+      "sentiment_score": 0.9,
+      "summary": "周杰倫陪伴昆凌赴澳洲工作，夫妻倆甜蜜互動與同框國際巨星引發粉絲熱議。",
+      "category": "生活",
+      "analyzed": 1
     },
     {
       "id": 2809,
@@ -39320,11 +39320,11 @@
       "snippet": "周杰倫6日迎來出道26週年的紀念日，他近來正在積極進行巡演，也不忘跟著老婆一起趴趴走，他分享人正在澳洲，跟化妝師杜哥等一群快樂小夥伴，一起逛街跟喝咖啡，而老婆昆凌則在澳洲出席精品活動，還跟澳洲天后凱莉米洛合照。",
       "published_at": "2026-11-06T09:17:00.000Z",
       "collected_at": "2026-11-13 07:07:16",
-      "sentiment": null,
-      "sentiment_score": null,
-      "summary": null,
-      "category": null,
-      "analyzed": 0
+      "sentiment": "正面",
+      "sentiment_score": 0.9,
+      "summary": "周杰倫歡慶出道26週年，在澳洲巡演空檔開心逛街喝咖啡並參加網球賽拿下雙打亞軍。",
+      "category": "生活",
+      "analyzed": 1
     },
     {
       "id": 2810,
@@ -39334,11 +39334,11 @@
       "snippet": "本網站使用相關技術提供更好的閱讀體驗，同時尊重使用者隱私，點這裡瞭解中央社隱私聲明。當您關閉此視窗，代表您同意 ...",
       "published_at": "2026-04-02T14:06:00.000Z",
       "collected_at": "2026-11-13 07:07:16",
-      "sentiment": null,
-      "sentiment_score": null,
-      "summary": null,
-      "category": null,
-      "analyzed": 0
+      "sentiment": "正面",
+      "sentiment_score": 0.9,
+      "summary": "周杰倫分享私生活並在新歌MV中公開求婚昆凌的畫面，展現甜蜜與幸福。",
+      "category": "新歌",
+      "analyzed": 1
     },
     {
       "id": 2811,
@@ -39348,11 +39348,11 @@
       "snippet": "周杰倫澳網「一球決勝大滿貫」首秀今日登場，引發網球圈與華語圈共同關注。周杰倫以球員身分出現在澳洲網球公開賽的官方籤表上，排序第46號，姓名標示為「CHOU，Jay」，但備註欄國籍卻 ...",
       "published_at": "2026-01-14T09:05:00.000Z",
       "collected_at": "2026-11-13 07:07:16",
-      "sentiment": null,
-      "sentiment_score": null,
-      "summary": null,
-      "category": null,
-      "analyzed": 0
+      "sentiment": "正面",
+      "sentiment_score": 0.8,
+      "summary": "周杰倫以球員身分受邀參加澳洲網球公開賽的「一球決勝大滿貫」賽事，引發熱烈關注。",
+      "category": "生活",
+      "analyzed": 1
     },
     {
       "id": 2812,
@@ -51813,6 +51813,48 @@
       "summary": "此內容為YouTube的Cookie與隱私權同意頁面，與周杰倫無實質關聯。",
       "category": "其他",
       "analyzed": 1
+    },
+    {
+      "id": 3702,
+      "title": "周杰倫廣州演唱會粉絲擠爆！多人強闖場地保全攔不住 警方緊急介入 | 娛樂星聞",
+      "link": "https://star.setn.com/news/1950001",
+      "source": "Tavily (star.setn.com)",
+      "snippet": "周杰倫傳出近日在廣州演唱會，粉絲擠爆現場甚至還硬闖。（圖／杰威爾提供）\n\n天王周杰倫出道26年人氣依舊驚人，暌違10年重返廣州開唱，昨（4日）晚間在天河體育中心舉辦首場演出，沒想到現場竟爆發多人強行闖入事件，即使保全全力阻攔，仍有人成功突破圍欄，驚動警方介入處理。消息曝光後迅速登上微博熱搜，周杰倫演唱會的超強號召力與現場安全問題也引發討論。 [...] 根據中國媒體報導，演唱會期間有多名網友在社群平台上傳現場影片，畫面中可見有人試圖強行跨越場地圍欄，保全人員發現後立即上前阻止，但現場一度陷入混亂，仍有部分人士成功闖入。一名目擊者受訪時透露，當時保全已經全力阻擋，否則恐怕會有更多人闖入。廣州市天河南派出所也證實警方已介入處理，不過實際闖入人數及後續處置情況，目前尚未對外公布。周杰倫此次「嘉年華」世界巡迴演唱會廣州站，從12月4日至6日一連舉辦3場，這也是他繼2016年「地表最強」巡演後，睽違10年再度在廣州舉辦個人演唱會。由於演唱會消息早已引起高度關注，今年9月正式官宣時，兩大售票平台累計就有超過254萬人登記「想看」，門票競爭相當激烈。演出結束後，場館周邊也湧現大量人潮，廣州地鐵針對鄰近場館的部分車站實施人流管制，足見天王登場帶來的驚人吸引力。\n\n周杰倫傳出近日在廣州演唱會，粉絲擠爆現場甚至還硬闖。（圖／杰威爾提供） [...] 除了現場演唱會熱度持續延燒，周杰倫近期在數位音樂市場的成績同樣亮眼。Spotify公布2026年台灣年度音樂榜單，他第8度拿下最受歡迎台灣歌手及組合冠軍，再次證明跨世代的音樂影響力；Apple Music日前公布2026年中國大陸年度百大熱門歌曲，周杰倫更憑藉〈晴天〉、〈擱淺〉及〈七里香〉包辦榜單前三名，3首作品發行至今都已超過20年，依然受到大批聽眾喜愛。從演唱會門票開賣前超過254萬人登記想看，到經典歌曲多年後仍霸榜，周杰倫的市場號召力顯然不受時間影響。此次廣州演唱會首場卻發生闖入事件，也讓外界開始關注大型演出現場的人流管理及安全維護。\n\n周杰倫自2000年推出首張個人專輯《Jay》正式出道，至今縱橫華語樂壇26年，從〈可愛女人〉、〈雙截棍〉到〈晴天〉、〈七里香〉，一首首作品陪伴不同世代成長，即使音樂市場不斷變化，新生代歌手接連崛起，他依舊穩坐華語樂壇天王地位。這次睽違10年重返廣州，原本就是歌迷期待已久的重要演出，沒想到首場便發生意外插曲。目前警方已介入處理，後續相關情況仍有待進一步釐清，而接下來12月5日、6日的演出，也讓歌迷更加關注現場秩序與安全措施。",
+      "published_at": "Sat, 05 Dec 2026 15:44:00 GMT",
+      "collected_at": "2026-12-15 19:47:43",
+      "sentiment": "中性",
+      "sentiment_score": 0.5,
+      "summary": "周杰倫睽違10年重返廣州舉辦演唱會人氣爆棚，雖發生歌迷強闖場地的安全插曲，但其音樂作品與演唱會號召力依舊展現出強大的天王地位。",
+      "category": "演唱會",
+      "analyzed": 1
+    },
+    {
+      "id": 3703,
+      "title": "Before you continue to YouTube",
+      "link": "https://www.youtube.com/playlist?list=PLxLQgCIdRLAP2_zS1aLKuhx7AVHwwIvq9",
+      "source": "Tavily (www.youtube.com)",
+      "snippet": "We use cookies and data, including IP addresses, to\n\nIf you choose to “Accept all,” we will also use cookies and data, including IP addresses, to\n\nIf you choose to “Reject all,” we will not use cookies or IP addresses for these additional purposes. [...] Non-personalized content and ads are influenced by things like the content you’re currently viewing and your location (ad serving is based on general location). Personalized content and ads can also include things like video recommendations, a customized YouTube homepage, and tailored ads based on past activity, like the videos you watch and the things you search for on YouTube. We also use cookies and data to tailor the experience to be age-appropriate, if relevant. [...] Select “More options” to see additional information, including details about managing your privacy settings. You can also visit g.co/privacytools at any time.",
+      "published_at": "Fri, 20 Nov 2026 00:00:00 GMT",
+      "collected_at": "2026-12-15 19:47:43",
+      "sentiment": "中性",
+      "sentiment_score": 0.5,
+      "summary": "此為YouTube的隱私權與Cookie同意頁面，內容與周杰倫無直接相關。",
+      "category": "其他",
+      "analyzed": 1
+    },
+    {
+      "id": 3704,
+      "title": "周杰倫演唱會 - 粉絲安全代購演唱會、熱門活動門票之平台",
+      "link": "https://gotixinn.com/star.php?id=23",
+      "source": "Tavily (gotixinn.com)",
+      "snippet": "# 周杰倫演唱會\n有 0 個代購服務\n\n暫無票券\n\n###### 1/8 新加坡國家體育場\n\n1 Stadium Dr, Singapore 397629\n\n國外場次\n\n2027 周杰伦世界巡回演唱会「晴天 新加坡 嘉年华 II」\n\n2027-01-08 (五)08:00 PM\n\n有 0 個代購服務\n\n暫無票券\n\n###### 12/06 廣州天河體育場 周杰倫時光機\n\n廣東省廣州市天河體育場\n\n國外場次\n\n周杰倫《時光機》廣州嘉年華！\n\n2026-12-06 (日)06:30 PM\n\n有 1 個代購服務\n\n找代go\n\n###### 12/05 廣州天河體育場 周杰倫時光機\n\n廣東省廣州市天河體育場\n\n國外場次\n\n周杰倫《時光機》廣州嘉年華！\n\n2026-12-05 (六)06:30 PM\n\n有 1 個代購服務\n\n找代go\n\n###### 12/04 廣州天河體育場 周杰倫時光機\n\n廣東省廣州市天河體育場\n\n國外場次\n\n周杰倫《時光機》廣州嘉年華！\n\n2026-12-04 (五)02:58 PM\n\n有 1 個代購服務\n\n找代go\n\npastpast [...] \n\n###### 不限日期 台北大巨蛋\n\n信義區忠孝東路四段515號\n\n台北市\n\n周杰倫「嘉年華」世界巡迴演唱會台北場\n\n2030-01-01 (二)10:31 AM\n\n已結束\n\n###### 6/29 啟德體育園 啟德主場館\n\n九龍啟德承啟道38號\n\n國外場次\n\n周杰倫嘉年華世界巡迴演唱會 2025 香港站\n\n2025-06-29 (日)07:00 PM\n\n已結束\n\n###### 6/28 啟德體育園 啟德主場館\n\n九龍啟德承啟道38號\n\n國外場次\n\n周杰倫嘉年華世界巡迴演唱會 2025 香港站\n\n2025-06-28 (六)07:00 PM\n\n已結束\n\n###### 6/27 啟德體育園 啟德主場館\n\n九龍啟德承啟道38號\n\n國外場次\n\n周杰倫嘉年華世界巡迴演唱會 2025 香港站\n\n2025-06-27 (五)07:00 PM\n\n已結束\n\n###### 3/30 三亞市體育中心白鷺體育場\n\n國外場次\n\n周杰倫嘉年華世界巡迴演唱會 2025 三亞站\n\n2025-03-30 (日)07:00 PM\n\n已結束 [...] \n\n###### 3/29 三亞市體育中心白鷺體育場\n\n國外場次\n\n周杰倫嘉年華世界巡迴演唱會 2025 三亞站\n\n2025-03-29 (六)07:00 PM\n\n已結束\n\n###### 3/28 三亞市體育中心白鷺體育場\n\n國外場次\n\n周杰倫嘉年華世界巡迴演唱會 2025 三亞站\n\n2025-03-28 (五)07:00 PM\n\n已結束\n\n###### 1/5 迪拜可口可樂體育館 (Coca-Cola Arena, Dubai)\n\n國外場次\n\n周杰倫嘉年華世界巡迴演唱會 2025 杜拜站\n\n2025-01-05 (日)07:00 PM\n\n已結束\n\n###### 1/4 迪拜可口可樂體育館 (Coca-Cola Arena, Dubai)\n\n國外場次\n\n周杰倫嘉年華世界巡迴演唱會 2025 杜拜站\n\n2025-01-04 (六)08:00 PM\n\n已結束\n\npastpast",
+      "published_at": "Sun, 06 Dec 2026 00:00:00 GMT",
+      "collected_at": "2026-12-15 19:47:43",
+      "sentiment": "正面",
+      "sentiment_score": 0.75,
+      "summary": "整理了周杰倫多場世界巡迴演唱會的資訊與門票代購狀態，包含新加坡、廣州及香港等場次。",
+      "category": "演唱會",
+      "analyzed": 1
     }
   ],
   "analysis_reports": [
@@ -55380,6 +55422,17 @@
         "痛心發聲悼念紐約廚師"
       ],
       "created_at": "2026-12-14 14:51:06"
+    },
+    {
+      "id": 266,
+      "report_date": "2026-12-15",
+      "total_articles": 3,
+      "positive_count": 1,
+      "negative_count": 0,
+      "neutral_count": 2,
+      "daily_summary": "今日共搜集 50 篇周杰倫相關新聞。",
+      "key_events": "周杰倫廣州演唱會粉絲擠爆！多人強闖場地保全攔不住 警方緊急介入 | 娛樂星聞、Before you continue to YouTube、周杰倫演唱會 - 粉絲安全代購演唱會、熱門活動門票之平台",
+      "created_at": "2026-12-15 19:48:15"
     }
   ],
   "notification_logs": [
@@ -59176,11 +59229,25 @@
       "message": "每日報告",
       "status": "成功",
       "sent_at": "2026-12-14 14:51:08"
+    },
+    {
+      "id": 543,
+      "channel": "Line",
+      "message": "每日報告",
+      "status": "成功",
+      "sent_at": "2026-12-15 19:48:15"
+    },
+    {
+      "id": 544,
+      "channel": "Telegram",
+      "message": "每日報告",
+      "status": "成功",
+      "sent_at": "2026-12-15 19:48:16"
     }
   ],
   "_meta": {
-    "nextArticleId": 3702,
-    "nextReportId": 266,
-    "nextLogId": 543
+    "nextArticleId": 3705,
+    "nextReportId": 267,
+    "nextLogId": 545
   }
 }
