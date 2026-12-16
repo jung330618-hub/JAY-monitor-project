@@ -36744,11 +36744,11 @@
       "snippet": "霍啟山未婚妻背景曝光 29歲女星娜然被封「最美妲己」 曾拍周杰倫〈告白氣球〉破億MV  星島頭條",
       "published_at": "2026-11-11T14:00:00.000Z",
       "collected_at": "2026-11-12 07:37:14",
-      "sentiment": null,
-      "sentiment_score": null,
-      "summary": null,
-      "category": null,
-      "analyzed": 0
+      "sentiment": "正面",
+      "sentiment_score": 0.7,
+      "summary": "曾出演周杰倫破億點擊率MV〈告白氣球〉的女星娜然，近期因感情動態備受關注。",
+      "category": "影視",
+      "analyzed": 1
     },
     {
       "id": 2626,
@@ -36758,11 +36758,11 @@
       "snippet": "周杰倫出道26年行蹤曝光狂語重現 昆凌會凱莉米洛美成這樣  自由娛樂",
       "published_at": "2026-11-06T03:03:16.000Z",
       "collected_at": "2026-11-12 07:37:14",
-      "sentiment": null,
-      "sentiment_score": null,
-      "summary": null,
-      "category": null,
-      "analyzed": 0
+      "sentiment": "正面",
+      "sentiment_score": 0.8,
+      "summary": "周杰倫出道26年行蹤曝光且重現經典狂語，妻子昆凌則與凱莉米洛相見展現美貌。",
+      "category": "生活",
+      "analyzed": 1
     },
     {
       "id": 2627,
@@ -36772,11 +36772,11 @@
       "snippet": "周杰倫帥拎73萬元小巧柏金包！稱「老婆買的生日禮物」 用絕版棒球帽偷放閃  ETtoday新聞雲",
       "published_at": "2026-09-30T07:00:00.000Z",
       "collected_at": "2026-11-12 07:37:14",
-      "sentiment": null,
-      "sentiment_score": null,
-      "summary": null,
-      "category": null,
-      "analyzed": 0
+      "sentiment": "正面",
+      "sentiment_score": 0.9,
+      "summary": "周杰倫背著老婆昆凌送的73萬元柏金包，並戴著絕版棒球帽甜蜜放閃。",
+      "category": "生活",
+      "analyzed": 1
     },
     {
       "id": 2628,
@@ -36786,11 +36786,11 @@
       "snippet": "周董留名新晶片／周杰倫出圈齊名貝多芬 Jay Chou成AI晶片代號歷史留名  Yahoo新聞",
       "published_at": "2026-10-04T07:00:00.000Z",
       "collected_at": "2026-11-12 07:37:14",
-      "sentiment": null,
-      "sentiment_score": null,
-      "summary": null,
-      "category": null,
-      "analyzed": 0
+      "sentiment": "正面",
+      "sentiment_score": 0.95,
+      "summary": "周杰倫的名字被選為新AI晶片的代號，與貝多芬齊名，實現歷史留名",
+      "category": "其他",
+      "analyzed": 1
     },
     {
       "id": 2629,
@@ -36800,11 +36800,11 @@
       "snippet": "周杰倫出賽前突發意外！「唯一球拍突斷線」急借拍 親揭錯失冠軍原因  Yahoo新聞",
       "published_at": "2026-11-06T04:06:13.000Z",
       "collected_at": "2026-11-12 07:37:14",
-      "sentiment": null,
-      "sentiment_score": null,
-      "summary": null,
-      "category": null,
-      "analyzed": 0
+      "sentiment": "中性",
+      "sentiment_score": 0.5,
+      "summary": "周杰倫比賽前唯一的球拍斷線需緊急借拍，因而親自揭露錯失冠軍的原因。",
+      "category": "生活",
+      "analyzed": 1
     },
     {
       "id": 2630,
@@ -36814,11 +36814,11 @@
       "snippet": "主持人介紹「中國知名歌手」　周杰倫轉PO影片到IG讓粉絲吵翻了  NOWnews今日新聞",
       "published_at": "2026-10-11T07:00:00.000Z",
       "collected_at": "2026-11-12 07:37:14",
-      "sentiment": null,
-      "sentiment_score": null,
-      "summary": null,
-      "category": null,
-      "analyzed": 0
+      "sentiment": "中性",
+      "sentiment_score": 0.5,
+      "summary": "周杰倫轉發主持人介紹為中國知名歌手的影片引發粉絲爭議。",
+      "category": "爭議",
+      "analyzed": 1
     },
     {
       "id": 2631,
@@ -36828,11 +36828,11 @@
       "snippet": "周杰倫參加網球賽出意外弄斷球拍無緣奪冠  鏡週刊Mirror Media",
       "published_at": "2026-11-06T04:07:00.000Z",
       "collected_at": "2026-11-12 07:37:14",
-      "sentiment": null,
-      "sentiment_score": null,
-      "summary": null,
-      "category": null,
-      "analyzed": 0
+      "sentiment": "負面",
+      "sentiment_score": 0.3,
+      "summary": "周杰倫參加網球賽因意外弄斷球拍而無緣奪冠。",
+      "category": "生活",
+      "analyzed": 1
     },
     {
       "id": 2632,
@@ -36842,11 +36842,11 @@
       "snippet": "林逸欣父逝世後首辦生日音樂會 小鐘耍冷竟有「成為周杰倫感覺」  自由娛樂",
       "published_at": "2026-11-08T11:55:22.000Z",
       "collected_at": "2026-11-12 07:37:14",
-      "sentiment": null,
-      "sentiment_score": null,
-      "summary": null,
-      "category": null,
-      "analyzed": 0
+      "sentiment": "中性",
+      "sentiment_score": 0.5,
+      "summary": "藝人小鐘在林逸欣的生日音樂會上耍冷，笑稱自己有「成為周杰倫的感覺」。",
+      "category": "其他",
+      "analyzed": 1
     },
     {
       "id": 2633,
@@ -36856,11 +36856,11 @@
       "snippet": "ETtoday新聞雲. . 周杰倫開唱〈女兒殿下〉 「我美嗎女士」台下監督中  Facebook",
       "published_at": "2026-10-19T07:00:00.000Z",
       "collected_at": "2026-11-12 07:37:14",
-      "sentiment": null,
-      "sentiment_score": null,
-      "summary": null,
-      "category": null,
-      "analyzed": 0
+      "sentiment": "正面",
+      "sentiment_score": 0.8,
+      "summary": "周杰倫演唱會上演唱〈女兒殿下〉，現場互動溫馨且充滿家庭趣味。",
+      "category": "演唱會",
+      "analyzed": 1
     },
     {
       "id": 2634,
@@ -36870,11 +36870,11 @@
       "snippet": "周杰倫晒天價紅酒 一餐飲一架靚車  東方日報",
       "published_at": "2026-11-10T22:26:34.000Z",
       "collected_at": "2026-11-12 07:37:14",
-      "sentiment": null,
-      "sentiment_score": null,
-      "summary": null,
-      "category": null,
-      "analyzed": 0
+      "sentiment": "正面",
+      "sentiment_score": 0.8,
+      "summary": "周杰倫在社群媒體上分享天價紅酒，奢華的生活方式引發媒體關注。",
+      "category": "生活",
+      "analyzed": 1
     },
     {
       "id": 2635,
@@ -36884,11 +36884,11 @@
       "snippet": "周杰倫太狂了！「Jay Chou」竟被拿來命名AI晶片　背後藏暖心往事  噓！星聞",
       "published_at": "2026-10-05T07:00:00.000Z",
       "collected_at": "2026-11-12 07:37:14",
-      "sentiment": null,
-      "sentiment_score": null,
-      "summary": null,
-      "category": null,
-      "analyzed": 0
+      "sentiment": "正面",
+      "sentiment_score": 0.9,
+      "summary": "周杰倫的名字被用來命名AI晶片，背後藏有暖心故事，展現其巨大影響力。",
+      "category": "其他",
+      "analyzed": 1
     },
     {
       "id": 2636,
@@ -36898,11 +36898,11 @@
       "snippet": "阿信唱《雙截棍》周杰倫對這點有意見 吳建豪提一要求8萬人期待  自由娛樂",
       "published_at": "2026-10-04T07:00:00.000Z",
       "collected_at": "2026-11-12 07:37:14",
-      "sentiment": null,
-      "sentiment_score": null,
-      "summary": null,
-      "category": null,
-      "analyzed": 0
+      "sentiment": "正面",
+      "sentiment_score": 0.8,
+      "summary": "阿信演唱《雙截棍》引發周杰倫幽默回應與吳建豪的合作期待，備受粉絲關注。",
+      "category": "演唱會",
+      "analyzed": 1
     },
     {
       "id": 2637,
@@ -36912,11 +36912,11 @@
       "snippet": "娜然傳與霍啟山12月結婚 曾拍周杰倫MV 憑「妲己」走紅  Singtaousa",
       "published_at": "2026-11-11T08:35:19.000Z",
       "collected_at": "2026-11-12 07:37:14",
-      "sentiment": null,
-      "sentiment_score": null,
-      "summary": null,
-      "category": null,
-      "analyzed": 0
+      "sentiment": "中性",
+      "sentiment_score": 0.5,
+      "summary": "曾演出周杰倫MV的藝人娜然傳出婚訊，引發媒體關注。",
+      "category": "生活",
+      "analyzed": 1
     },
     {
       "id": 2638,
@@ -36926,11 +36926,11 @@
       "snippet": "國台辦稱讚周杰倫! 《逐玉》張淩赫訪台被拒 北京重批了…..  Newtalk新聞",
       "published_at": "2026-10-21T07:00:00.000Z",
       "collected_at": "2026-11-12 07:37:14",
-      "sentiment": null,
-      "sentiment_score": null,
-      "summary": null,
-      "category": null,
-      "analyzed": 0
+      "sentiment": "正面",
+      "sentiment_score": 0.7,
+      "summary": "國台辦公開稱讚周杰倫，引發媒體關注與討論。",
+      "category": "其他",
+      "analyzed": 1
     },
     {
       "id": 2639,
@@ -36940,11 +36940,11 @@
       "snippet": "周杰倫轉發「中國歌手」影片引議 陸國台辦：真摯情感流露  Yahoo新聞",
       "published_at": "2026-10-20T07:00:00.000Z",
       "collected_at": "2026-11-12 07:37:14",
-      "sentiment": null,
-      "sentiment_score": null,
-      "summary": null,
-      "category": null,
-      "analyzed": 0
+      "sentiment": "中性",
+      "sentiment_score": 0.5,
+      "summary": "周杰倫轉發中國歌手影片引發討論，國台辦對此回應為真摯情感流露。",
+      "category": "爭議",
+      "analyzed": 1
     },
     {
       "id": 2640,
@@ -36954,11 +36954,11 @@
       "snippet": "不響應BTS抵制！周杰倫、JENNIE照報葛萊美 連趙露思都報名了  自由娛樂",
       "published_at": "2026-10-11T07:00:00.000Z",
       "collected_at": "2026-11-12 07:37:14",
-      "sentiment": null,
-      "sentiment_score": null,
-      "summary": null,
-      "category": null,
-      "analyzed": 0
+      "sentiment": "中性",
+      "sentiment_score": 0.5,
+      "summary": "周杰倫未響應BTS抵制行動，與JENNIE、趙露思等人一同報名葛萊美獎。",
+      "category": "其他",
+      "analyzed": 1
     },
     {
       "id": 2641,
@@ -36968,11 +36968,11 @@
       "snippet": "金曲獎擊敗周杰倫　饒舌天才迎48歲冥誕  鏡週刊Mirror Media",
       "published_at": "2026-11-06T00:01:00.000Z",
       "collected_at": "2026-11-12 07:37:14",
-      "sentiment": null,
-      "sentiment_score": null,
-      "summary": null,
-      "category": null,
-      "analyzed": 0
+      "sentiment": "中性",
+      "sentiment_score": 0.5,
+      "summary": "報導回顧金曲獎擊敗周杰倫的已故饒舌歌手迎接48歲冥誕的相關新聞。",
+      "category": "其他",
+      "analyzed": 1
     },
     {
       "id": 2642,
@@ -36982,11 +36982,11 @@
       "snippet": "周杰倫又有新收藏！「入手6300萬名畫」 為它尋合適的畫框  Yahoo新聞",
       "published_at": "2026-11-03T08:00:00.000Z",
       "collected_at": "2026-11-12 07:37:14",
-      "sentiment": null,
-      "sentiment_score": null,
-      "summary": null,
-      "category": null,
-      "analyzed": 0
+      "sentiment": "正面",
+      "sentiment_score": 0.8,
+      "summary": "周杰倫再添藝術新收藏，砸下6300萬購入名畫並正為其尋找合適的畫框。",
+      "category": "生活",
+      "analyzed": 1
     },
     {
       "id": 2643,
@@ -36996,11 +36996,11 @@
       "snippet": "ITF參賽奪2亞軍！周杰倫笑談球拍斷線錯失冠軍 曬獎牌感謝神隊友  Yahoo新聞",
       "published_at": "2026-11-04T08:54:00.000Z",
       "collected_at": "2026-11-12 07:37:14",
-      "sentiment": null,
-      "sentiment_score": null,
-      "summary": null,
-      "category": null,
-      "analyzed": 0
+      "sentiment": "正面",
+      "sentiment_score": 0.9,
+      "summary": "周杰倫參加ITF賽事奪下雙亞軍，幽默看待球拍斷線錯失冠軍，並曬出獎牌感謝神隊友。",
+      "category": "生活",
+      "analyzed": 1
     },
     {
       "id": 2644,
@@ -37010,11 +37010,11 @@
       "snippet": "周杰倫墨爾本街頭彈鋼琴 「長得好像原唱」網驚竟沒人圍觀  Yahoo新聞",
       "published_at": "2026-10-14T07:00:00.000Z",
       "collected_at": "2026-11-12 07:37:14",
-      "sentiment": null,
-      "sentiment_score": null,
-      "summary": null,
-      "category": null,
-      "analyzed": 0
+      "sentiment": "正面",
+      "sentiment_score": 0.8,
+      "summary": "周杰倫現身墨爾本街頭彈鋼琴，引發網友笑稱長得像原唱且竟然沒有人圍觀。",
+      "category": "生活",
+      "analyzed": 1
     },
     {
       "id": 2645,
@@ -37024,11 +37024,11 @@
       "snippet": "【周杰倫真的來大巨蛋了！驚喜合體BIGBANG「合照含金量破表」】 （#大表哥）  Facebook",
       "published_at": "2026-10-09T07:00:00.000Z",
       "collected_at": "2026-11-12 07:37:14",
-      "sentiment": null,
-      "sentiment_score": null,
-      "summary": null,
-      "category": null,
-      "analyzed": 0
+      "sentiment": "正面",
+      "sentiment_score": 0.95,
+      "summary": "周杰倫驚喜現身大巨蛋並與BIGBANG合體，引發粉絲高度關注與熱議。",
+      "category": "演唱會",
+      "analyzed": 1
     },
     {
       "id": 2646,
@@ -37038,11 +37038,11 @@
       "snippet": "周杰倫〈女兒殿下〉MV釋出！網友瘋猜「女兒本兒」Hathaway、Jacinda皆演出  Vogue Taiwan",
       "published_at": "2026-06-15T07:00:00.000Z",
       "collected_at": "2026-11-12 07:37:14",
-      "sentiment": null,
-      "sentiment_score": null,
-      "summary": null,
-      "category": null,
-      "analyzed": 0
+      "sentiment": "中性",
+      "sentiment_score": 0.5,
+      "summary": "周杰倫〈女兒殿下〉MV釋出！網友瘋猜「女兒本兒」Hathaway、Jacinda皆演出 - Vogue Taiwan",
+      "category": "新歌",
+      "analyzed": 1
     },
     {
       "id": 2647,
@@ -37052,11 +37052,11 @@
       "snippet": "周杰倫驚喜現身大巨蛋！和BIGBANG後台合照曝光 他嗨喊：開心見到你們  Yahoo新聞",
       "published_at": "2026-10-09T07:00:00.000Z",
       "collected_at": "2026-11-12 07:37:14",
-      "sentiment": null,
-      "sentiment_score": null,
-      "summary": null,
-      "category": null,
-      "analyzed": 0
+      "sentiment": "中性",
+      "sentiment_score": 0.6,
+      "summary": "周杰倫驚喜現身大巨蛋！和BIGBANG後台合照曝光 他嗨喊：開心見到你們 - Yahoo新聞",
+      "category": "其他",
+      "analyzed": 1
     },
     {
       "id": 2648,
@@ -37066,11 +37066,11 @@
       "snippet": "變音樂遊戲？神人用《薩爾達傳說 時之笛》吹出周杰倫〈青花瓷〉  NOWnews今日新聞",
       "published_at": "2026-11-08T10:03:43.000Z",
       "collected_at": "2026-11-12 07:37:14",
-      "sentiment": null,
-      "sentiment_score": null,
-      "summary": null,
-      "category": null,
-      "analyzed": 0
+      "sentiment": "正面",
+      "sentiment_score": 0.8,
+      "summary": "有神人玩家利用經典遊戲《薩爾達傳說 時之笛》吹奏出周杰倫的名曲〈青花瓷〉，引發關注。",
+      "category": "其他",
+      "analyzed": 1
     },
     {
       "id": 2649,
@@ -37080,11 +37080,11 @@
       "snippet": "整個橫濱中華街滿滿周杰倫？日本版專輯發行紀念聯名活動好盛大  Yahoo新聞",
       "published_at": "2026-11-03T08:00:00.000Z",
       "collected_at": "2026-11-12 07:37:14",
-      "sentiment": null,
-      "sentiment_score": null,
-      "summary": null,
-      "category": null,
-      "analyzed": 0
+      "sentiment": "正面",
+      "sentiment_score": 0.9,
+      "summary": "日本橫濱中華街為周杰倫日本版專輯發行舉辦了盛大的聯名紀念活動。",
+      "category": "新歌",
+      "analyzed": 1
     },
     {
       "id": 2650,
@@ -37094,11 +37094,11 @@
       "snippet": "周杰倫現身BIGBANG演唱會！與GD交情超好 曝2人「共通語言」  Yahoo新聞",
       "published_at": "2026-10-09T07:00:00.000Z",
       "collected_at": "2026-11-12 07:37:14",
-      "sentiment": null,
-      "sentiment_score": null,
-      "summary": null,
-      "category": null,
-      "analyzed": 0
+      "sentiment": "正面",
+      "sentiment_score": 0.9,
+      "summary": "周杰倫現身BIGBANG演唱會，展現與GD的好交情並透露兩人擁有共通語言。",
+      "category": "演唱會",
+      "analyzed": 1
     },
     {
       "id": 2651,
@@ -37108,11 +37108,11 @@
       "snippet": "周杰倫大巨蛋首唱「關鍵人物曝光」！遠雄巨蛋老總爆料幕後秘辛  噓！星聞",
       "published_at": "2026-09-22T07:00:00.000Z",
       "collected_at": "2026-11-12 07:37:14",
-      "sentiment": null,
-      "sentiment_score": null,
-      "summary": null,
-      "category": null,
-      "analyzed": 0
+      "sentiment": "正面",
+      "sentiment_score": 0.8,
+      "summary": "遠雄巨蛋總經理爆料周杰倫大巨蛋首唱的幕後關鍵人物與秘辛。",
+      "category": "演唱會",
+      "analyzed": 1
     },
     {
       "id": 2652,
@@ -51855,6 +51855,48 @@
       "summary": "整理了周杰倫多場世界巡迴演唱會的資訊與門票代購狀態，包含新加坡、廣州及香港等場次。",
       "category": "演唱會",
       "analyzed": 1
+    },
+    {
+      "id": 3705,
+      "title": "Jay Chou: Recordings in Order",
+      "link": "https://www.youtube.com/playlist?list=PLJoF_aq9ya30",
+      "source": "Tavily (www.youtube.com)",
+      "snippet": "# Jay Chou: Recordings in Order\n## 周杰倫 Jay Chou【鬥牛 Basketball Match】-Official Music Video\n2.8M 14y ago\n\nImage 29 4:45\n\nImage 30\n\n### 周杰倫 Jay Chou【黑色幽默 Dark Humor】-Official Music Video\n\n周杰倫 Jay Chou\n\n13M 14y ago\n\nImage 31 3:40\n\nImage 32\n\n### 找自己\n\n周杰倫 Jay Chou\n\n61K 7y ago\n\nImage 33 4:15\n\nImage 34\n\n### 周杰倫 Jay Chou【龍捲風 Tornado】-Official Music Video\n\n周杰倫 Jay Chou\n\n26M 14y ago\n\nImage 35 4:18\n\nImage 36\n\n### 周杰倫 Jay Chou【星晴 Starry Mood】-Official Music Video\n\n周杰倫 Jay Chou\n\n13M 14y ago\n\nImage 37 4:39\n\nImage 38\n\n### 周杰倫 Jay Chou【龍拳 Dragon Fist】Official MV\n\n周杰倫 Jay Chou\n\n3.5M 13y ago [...] \n\nImage 39 3:50\n\nImage 40\n\n### 周杰倫Jay - 你怎麼連話都說不清楚\n\n甄佑明\n\n841K 15y ago\n\nImage 41 5:44\n\nImage 42\n\n### 周杰倫 Jay Chou【最後的戰役 The Final Battle】Official MV\n\n周杰倫 Jay Chou\n\n5.6M 14y ago\n\nImage 43 4:08\n\nImage 44\n\n### 周杰倫 Jay Chou【半獸人 Half-beast Human】Official MV\n\n周杰倫 Jay Chou\n\n5.6M 13y ago\n\nImage 45 4:38\n\nImage 46\n\n### 周杰倫 Jay Chou【火車叨位去 The Train's Destination】Official MV\n\n周杰倫 Jay Chou\n\n2.5M 13y ago\n\nImage 47 3:56\n\nImage 48\n\n### 周杰倫 - 米蘭的小鐵匠 HQ\n\nJacky Jay\n\n75K 15y ago\n\nImage 49 6:04 [...] \n## 周杰倫 Jay Chou【她的睫毛 Her Eyelashes】-Official Music Video\nImage 66\n\n### 周杰倫 Jay Chou【愛情懸崖 Cliff】-Official Music Video\n\n周杰倫 Jay Chou\n\n3.9M 13y ago\n\nImage 67 3:29\n\nImage 68\n\n### 周杰倫 Jay Chou【梯田 Terrace Field】-Official Music Video\n\n周杰倫 Jay Chou\n\n2M 13y ago\n\nImage 69 6:12\n\nImage 70\n\n### 周杰倫 Jay Chou 【雙刀 Double Blade】-Official Music Video\n\n周杰倫 Jay Chou\n\n1.4M 13y ago\n\nImage 71 5:26\n\nImage 72\n\n### 周杰倫 Jay Chou【 軌跡 Tracks】Official MV\n\n周杰倫 Jay Chou\n\n26M 5y ago\n\nImage 73 4:55\n\nImage 74\n\n### 周杰倫 Jay Chou【斷了的弦 Broken Strings】Official MV\n\n周杰倫 Jay Chou\n\n10M 5y ago",
+      "published_at": "2026-12-16T11:54:10.163Z",
+      "collected_at": "2026-12-16 11:54:19",
+      "sentiment": "正面",
+      "sentiment_score": 0.8,
+      "summary": "整理並列出了周杰倫多首經典歌曲與官方音樂錄影帶的播放清單資訊。",
+      "category": "其他",
+      "analyzed": 1
+    },
+    {
+      "id": 3706,
+      "title": "Before you continue to YouTube",
+      "link": "https://www.youtube.com/playlist?list=PLdfMjeytGc4c",
+      "source": "Tavily (www.youtube.com)",
+      "snippet": "We use cookies and data, including IP addresses, to\n\nIf you choose to “Accept all,” we will also use cookies and data, including IP addresses, to\n\nIf you choose to “Reject all,” we will not use cookies or IP addresses for these additional purposes. [...] Select “More options” to see additional information, including details about managing your privacy settings. You can also visit g.co/privacytools at any time.",
+      "published_at": "Mon, 23 Nov 2026 00:00:00 GMT",
+      "collected_at": "2026-12-16 11:54:19",
+      "sentiment": "中性",
+      "sentiment_score": 0.5,
+      "summary": "YouTube的隱私權與Cookie同意頁面，與周杰倫無實質關聯。",
+      "category": "其他",
+      "analyzed": 1
+    },
+    {
+      "id": 3707,
+      "title": "2026年12月必聽新歌 | KKBOX華語單曲排行週榜 🎧 總會有人，我會等，斷送青春愛錯人，跳楼机，會呼吸的痛｜周杰倫 、王嘉尔、周興哲、林俊傑 、G.E.M.鄧紫棋 2026 十二月新歌",
+      "link": "https://www.youtube.com/watch?v=CRP-A6psAXk",
+      "source": "Tavily (www.youtube.com)",
+      "snippet": "# 2026年12月必聽新歌 / KKBOX華語單曲排行週榜 🎧 總會有人，我會等，斷送青春愛錯人，跳楼机，會呼吸的痛｜周杰倫 、王嘉尔、周興哲、林俊傑 、G.E.M.鄧紫棋 2026 十二月新歌\n## Channel: 音乐梦\n1.29K subscribers\n\n### Description\n2,968 views\n2026年12月必聽新歌 | KKBOX華語單曲排行週榜 🎧 總會有人，我會等，斷送青春愛錯人，跳楼机，會呼吸的痛｜周杰倫 、王嘉尔、周興哲、林俊傑 、G.E.M.鄧紫棋 2026 十二月新歌\n\n🎧 把音量調大！2026年12月必聽新歌來了，讓 音乐梦 陪你度過每一個美好時刻！✨\n\n精選2026年十二月最新華語流行歌曲，帶你沉浸在KKBOX華語單曲排行週榜的精彩音樂世界。本期整理多首超好聽的熱門中文歌曲，融合抖音爆紅神曲、深情療癒情歌、網路熱門旋律與經典流行金曲，打造一份不容錯過的2026年12月必聽歌單！\n\n無論是開車通勤、工作讀書、休閒放鬆，還是夜深人靜時，都適合播放這份十二月最新歌曲合集。讓動人的旋律陪伴你的每一天，享受最美好的華語音樂時光！ [...] 💿 2026年12月必聽新歌｜KKBOX華語單曲排行週榜｜2026十二月新歌｜2026流行歌曲｜十二月熱門歌曲｜華語流行音樂｜抖音神曲2026｜超好聽中文歌單\n\n❤️ 這期歌單中，哪一首歌曲最讓你心動？歡迎在留言區分享你的最愛，也告訴我們你最期待的下一期音樂歌單！\n\n👍 喜歡這份音樂合集，記得按讚、訂閱 音乐梦，並開啟小鈴鐺🔔，一起聆聽更多好聽的華語流行音樂！\n\n🎶 音乐梦 —— 用音樂陪伴生活，讓每一段旋律都有故事！\n\n#音乐梦 #2026年12月必聽新歌 #KKBOX華語單曲排行週榜 #2026十二月新歌 #2026流行歌曲  #抖音神曲2026",
+      "published_at": "2026-12-16T11:54:18.076Z",
+      "collected_at": "2026-12-16 11:54:19",
+      "sentiment": "正面",
+      "sentiment_score": 0.8,
+      "summary": "周杰倫的新歌入選2026年12月KKBOX華語單曲排行週榜及必聽歌單。",
+      "category": "新歌",
+      "analyzed": 1
     }
   ],
   "analysis_reports": [
@@ -55433,6 +55475,21 @@
       "daily_summary": "今日共搜集 50 篇周杰倫相關新聞。",
       "key_events": "周杰倫廣州演唱會粉絲擠爆！多人強闖場地保全攔不住 警方緊急介入 | 娛樂星聞、Before you continue to YouTube、周杰倫演唱會 - 粉絲安全代購演唱會、熱門活動門票之平台",
       "created_at": "2026-12-15 19:48:15"
+    },
+    {
+      "id": 267,
+      "report_date": "2026-12-16",
+      "total_articles": 3,
+      "positive_count": 2,
+      "negative_count": 0,
+      "neutral_count": 1,
+      "daily_summary": "周杰倫近期話題不斷，新專輯《太陽之子》與MV正式公開掀起熱議，高規格製作與預購周邊也引發粉絲討論。演唱會方面，廣州場因粉絲強闖引起警方介入，而2027年大馬與武漢「嘉年華II」巡演也已官宣。此外，針對紐約華裔廚師遭襲身亡事件，周杰倫罕見發聲痛心呼應舊作，展現對社會議題的關注。",
+      "key_events": [
+        "新專輯太陽之子發行",
+        "廣州演唱會粉絲強闖",
+        "痛心發聲關注社會命案"
+      ],
+      "created_at": "2026-12-16 11:57:04"
     }
   ],
   "notification_logs": [
@@ -59243,11 +59300,25 @@
       "message": "每日報告",
       "status": "成功",
       "sent_at": "2026-12-15 19:48:16"
+    },
+    {
+      "id": 545,
+      "channel": "Line",
+      "message": "每日報告",
+      "status": "成功",
+      "sent_at": "2026-12-16 11:57:05"
+    },
+    {
+      "id": 546,
+      "channel": "Telegram",
+      "message": "每日報告",
+      "status": "成功",
+      "sent_at": "2026-12-16 11:57:06"
     }
   ],
   "_meta": {
-    "nextArticleId": 3705,
-    "nextReportId": 267,
-    "nextLogId": 545
+    "nextArticleId": 3708,
+    "nextReportId": 268,
+    "nextLogId": 547
   }
 }

@@ -1,26 +1,18 @@
 {
   "todayStats": {
     "total": 3,
-    "positive": 1,
+    "positive": 2,
     "negative": 0,
-    "neutral": 2
+    "neutral": 1
   },
   "allTimeStats": {
-    "total": 3561,
-    "positive": 1358,
-    "negative": 146,
-    "neutral": 2057,
+    "total": 3591,
+    "positive": 1377,
+    "negative": 147,
+    "neutral": 2067,
     "avg_score": 0.64
   },
   "trend": [
-    {
-      "date": "2026-12-01",
-      "total": 15,
-      "positive": 7,
-      "negative": 1,
-      "neutral": 7,
-      "avg_score": 0.68
-    },
     {
       "date": "2026-12-02",
       "total": 11,
@@ -124,9 +116,59 @@
       "negative": 0,
       "neutral": 2,
       "avg_score": 0.58
+    },
+    {
+      "date": "2026-12-16",
+      "total": 3,
+      "positive": 2,
+      "negative": 0,
+      "neutral": 1,
+      "avg_score": 0.7
     }
   ],
   "recentArticles": [
+    {
+      "id": 3705,
+      "title": "Jay Chou: Recordings in Order",
+      "link": "https://www.youtube.com/playlist?list=PLJoF_aq9ya30",
+      "source": "Tavily (www.youtube.com)",
+      "snippet": "# Jay Chou: Recordings in Order\n## 周杰倫 Jay Chou【鬥牛 Basketball Match】-Official Music Video\n2.8M 14y ago\n\nImage 29 4:45\n\nImage 30\n\n### 周杰倫 Jay Chou【黑色幽默 Dark Humor】-Official Music Video\n\n周杰倫 Jay Chou\n\n13M 14y ago\n\nImage 31 3:40\n\nImage 32\n\n### 找自己\n\n周杰倫 Jay Chou\n\n61K 7y ago\n\nImage 33 4:15\n\nImage 34\n\n### 周杰倫 Jay Chou【龍捲風 Tornado】-Official Music Video\n\n周杰倫 Jay Chou\n\n26M 14y ago\n\nImage 35 4:18\n\nImage 36\n\n### 周杰倫 Jay Chou【星晴 Starry Mood】-Official Music Video\n\n周杰倫 Jay Chou\n\n13M 14y ago\n\nImage 37 4:39\n\nImage 38\n\n### 周杰倫 Jay Chou【龍拳 Dragon Fist】Official MV\n\n周杰倫 Jay Chou\n\n3.5M 13y ago [...] \n\nImage 39 3:50\n\nImage 40\n\n### 周杰倫Jay - 你怎麼連話都說不清楚\n\n甄佑明\n\n841K 15y ago\n\nImage 41 5:44\n\nImage 42\n\n### 周杰倫 Jay Chou【最後的戰役 The Final Battle】Official MV\n\n周杰倫 Jay Chou\n\n5.6M 14y ago\n\nImage 43 4:08\n\nImage 44\n\n### 周杰倫 Jay Chou【半獸人 Half-beast Human】Official MV\n\n周杰倫 Jay Chou\n\n5.6M 13y ago\n\nImage 45 4:38\n\nImage 46\n\n### 周杰倫 Jay Chou【火車叨位去 The Train's Destination】Official MV\n\n周杰倫 Jay Chou\n\n2.5M 13y ago\n\nImage 47 3:56\n\nImage 48\n\n### 周杰倫 - 米蘭的小鐵匠 HQ\n\nJacky Jay\n\n75K 15y ago\n\nImage 49 6:04 [...] \n## 周杰倫 Jay Chou【她的睫毛 Her Eyelashes】-Official Music Video\nImage 66\n\n### 周杰倫 Jay Chou【愛情懸崖 Cliff】-Official Music Video\n\n周杰倫 Jay Chou\n\n3.9M 13y ago\n\nImage 67 3:29\n\nImage 68\n\n### 周杰倫 Jay Chou【梯田 Terrace Field】-Official Music Video\n\n周杰倫 Jay Chou\n\n2M 13y ago\n\nImage 69 6:12\n\nImage 70\n\n### 周杰倫 Jay Chou 【雙刀 Double Blade】-Official Music Video\n\n周杰倫 Jay Chou\n\n1.4M 13y ago\n\nImage 71 5:26\n\nImage 72\n\n### 周杰倫 Jay Chou【 軌跡 Tracks】Official MV\n\n周杰倫 Jay Chou\n\n26M 5y ago\n\nImage 73 4:55\n\nImage 74\n\n### 周杰倫 Jay Chou【斷了的弦 Broken Strings】Official MV\n\n周杰倫 Jay Chou\n\n10M 5y ago",
+      "published_at": "2026-12-16T11:54:10.163Z",
+      "collected_at": "2026-12-16 11:54:19",
+      "sentiment": "正面",
+      "sentiment_score": 0.8,
+      "summary": "整理並列出了周杰倫多首經典歌曲與官方音樂錄影帶的播放清單資訊。",
+      "category": "其他",
+      "analyzed": 1
+    },
+    {
+      "id": 3706,
+      "title": "Before you continue to YouTube",
+      "link": "https://www.youtube.com/playlist?list=PLdfMjeytGc4c",
+      "source": "Tavily (www.youtube.com)",
+      "snippet": "We use cookies and data, including IP addresses, to\n\nIf you choose to “Accept all,” we will also use cookies and data, including IP addresses, to\n\nIf you choose to “Reject all,” we will not use cookies or IP addresses for these additional purposes. [...] Select “More options” to see additional information, including details about managing your privacy settings. You can also visit g.co/privacytools at any time.",
+      "published_at": "Mon, 23 Nov 2026 00:00:00 GMT",
+      "collected_at": "2026-12-16 11:54:19",
+      "sentiment": "中性",
+      "sentiment_score": 0.5,
+      "summary": "YouTube的隱私權與Cookie同意頁面，與周杰倫無實質關聯。",
+      "category": "其他",
+      "analyzed": 1
+    },
+    {
+      "id": 3707,
+      "title": "2026年12月必聽新歌 | KKBOX華語單曲排行週榜 🎧 總會有人，我會等，斷送青春愛錯人，跳楼机，會呼吸的痛｜周杰倫 、王嘉尔、周興哲、林俊傑 、G.E.M.鄧紫棋 2026 十二月新歌",
+      "link": "https://www.youtube.com/watch?v=CRP-A6psAXk",
+      "source": "Tavily (www.youtube.com)",
+      "snippet": "# 2026年12月必聽新歌 / KKBOX華語單曲排行週榜 🎧 總會有人，我會等，斷送青春愛錯人，跳楼机，會呼吸的痛｜周杰倫 、王嘉尔、周興哲、林俊傑 、G.E.M.鄧紫棋 2026 十二月新歌\n## Channel: 音乐梦\n1.29K subscribers\n\n### Description\n2,968 views\n2026年12月必聽新歌 | KKBOX華語單曲排行週榜 🎧 總會有人，我會等，斷送青春愛錯人，跳楼机，會呼吸的痛｜周杰倫 、王嘉尔、周興哲、林俊傑 、G.E.M.鄧紫棋 2026 十二月新歌\n\n🎧 把音量調大！2026年12月必聽新歌來了，讓 音乐梦 陪你度過每一個美好時刻！✨\n\n精選2026年十二月最新華語流行歌曲，帶你沉浸在KKBOX華語單曲排行週榜的精彩音樂世界。本期整理多首超好聽的熱門中文歌曲，融合抖音爆紅神曲、深情療癒情歌、網路熱門旋律與經典流行金曲，打造一份不容錯過的2026年12月必聽歌單！\n\n無論是開車通勤、工作讀書、休閒放鬆，還是夜深人靜時，都適合播放這份十二月最新歌曲合集。讓動人的旋律陪伴你的每一天，享受最美好的華語音樂時光！ [...] 💿 2026年12月必聽新歌｜KKBOX華語單曲排行週榜｜2026十二月新歌｜2026流行歌曲｜十二月熱門歌曲｜華語流行音樂｜抖音神曲2026｜超好聽中文歌單\n\n❤️ 這期歌單中，哪一首歌曲最讓你心動？歡迎在留言區分享你的最愛，也告訴我們你最期待的下一期音樂歌單！\n\n👍 喜歡這份音樂合集，記得按讚、訂閱 音乐梦，並開啟小鈴鐺🔔，一起聆聽更多好聽的華語流行音樂！\n\n🎶 音乐梦 —— 用音樂陪伴生活，讓每一段旋律都有故事！\n\n#音乐梦 #2026年12月必聽新歌 #KKBOX華語單曲排行週榜 #2026十二月新歌 #2026流行歌曲  #抖音神曲2026",
+      "published_at": "2026-12-16T11:54:18.076Z",
+      "collected_at": "2026-12-16 11:54:19",
+      "sentiment": "正面",
+      "sentiment_score": 0.8,
+      "summary": "周杰倫的新歌入選2026年12月KKBOX華語單曲排行週榜及必聽歌單。",
+      "category": "新歌",
+      "analyzed": 1
+    },
     {
       "id": 3702,
       "title": "周杰倫廣州演唱會粉絲擠爆！多人強闖場地保全攔不住 警方緊急介入 | 娛樂星聞",
@@ -504,62 +546,39 @@
       "summary": "Spotify平台展示周杰倫於2016年發行的專輯《周杰倫的床邊故事》曲目及相關歷年專輯資訊。",
       "category": "其他",
       "analyzed": 1
-    },
-    {
-      "id": 3678,
-      "title": "霈霈🌊 on Instagram: \"周杰倫新歌那個搖滾聖徒真的是太經典了，聽完直接靈魂出竅，腦中一直重播這首。 #周杰倫 #搖滾聖徒\"",
-      "link": "https://www.instagram.com/p/Dgjynp8Iz2c",
-      "source": "Tavily (www.instagram.com)",
-      "snippet": "# 霈霈🌊 on Instagram: \"周杰倫新歌那個搖滾聖徒真的是太經典了，聽完直接靈魂出竅，腦中一直重播這首。 #周杰倫 #搖滾聖徒\"\n周杰倫新歌那個搖滾聖徒真的是太經典了，聽完直接靈魂出竅，腦中一直重播這首。\n#周杰倫 #搖滾聖徒\n\n[Image: Photo by 霈霈🌊 on December 04, 2026. May be an image of one or more people, bangs, top, concert and text.]\n- Author: @peipei_chennn (霈霈🌊)\n- Posted: 2026-12-05T07:55:03+00:00\n- Type: feed\n- Hashtags: #周杰倫 #搖滾聖徒\n- Likes: 0\n- Comments: 0",
-      "published_at": "Sat, 05 Dec 2026 07:55:03 GMT",
-      "collected_at": "2026-12-10 14:47:49",
-      "sentiment": "正面",
-      "sentiment_score": 0.95,
-      "summary": "歌迷大讚周杰倫新歌《搖滾聖徒》非常經典，聽完直呼靈魂出竅且腦中不斷重播。",
-      "category": "新歌",
-      "analyzed": 1
-    },
-    {
-      "id": 3679,
-      "title": "周杰倫開始彩排！杭州首站預定三首新歌？ #周杰倫 #周杰倫杭州演唱會 #周杰倫彩排那天下雨了 #那天下雨了（2026）｜劇情介紹",
-      "link": "https://www.iq.com/wiki/zh_tw/album/%E5%91%A8%E6%9D%B0%E5%80%AB%E9%96%8B%E5%A7%8B%E5%BD%A9%E6%8E%92-%E6%9D%AD%E5%B7%9E%E9%A6%96%E7%AB%99%E9%A0%90%E5%AE%9A%E4%B8%89%E9%A6%96%E6%96%B0%E6%AD%8C%EF%BC%9F-%E5%91%A8%E6%9D%B0%E5%80%AB-%E5%91%A8%E6%9D%B0%E5%80%AB%E6%9D%AD%E5%B7%9E%E6%BC%94%E5%94%B1%E6%9C%83-%E5%91%A8%E6%9D%B0%E5%80%AB%E5%BD%A9%E6%8E%92%E9%82%A3%E5%A4%A9%E4%B8%8B%E9%9B%A8%E4%BA%86-%E9%82%A3%E5%A4%A9%E4%B8%8B%E9%9B%A8%E4%BA%86-2026-1fi30r3u83k",
-      "source": "Tavily (www.iq.com)",
-      "snippet": "# 周杰倫開始彩排！杭州首站預定三首新歌？ #周杰倫 #周杰倫杭州演唱會 #周杰倫彩排那天下雨了 #那天下雨了（2026）\n立即觀看\n\n## 一句話摘要（TL;DR）\n\n分級 13+，於 iQIYI 國際站（iq.com）發行，支援 4K 解析度。\n\n## 劇情簡介\n\n周杰倫開始彩排！杭州首站預定三首新歌？ #周杰倫 #周杰倫杭州演唱會 #周杰倫彩排那天下雨了 #那天下雨了 [...] \n\n## 基本資訊\n|  |  |\n|---|---|\n| 劇集名稱 | 周杰倫開始彩排！杭州首站預定三首新歌？ #周杰倫 #周杰倫杭州演唱會 #周杰倫彩排那天下雨了 #那天下雨了 |\n| 是否愛奇藝獨播 | 否 |",
-      "published_at": "Wed, 18 Nov 2026 04:29:16 GMT",
-      "collected_at": "2026-12-10 14:47:49",
-      "sentiment": "正面",
-      "sentiment_score": 0.8,
-      "summary": "周杰倫為杭州演唱會積極彩排，傳出可能將首唱三首新歌。",
-      "category": "演唱會",
-      "analyzed": 1
-    },
-    {
-      "id": 3680,
-      "title": "這話他可太常說了🤣 周杰倫就是新歌太新記不住，老歌太老忘記了🤣",
-      "link": "https://www.threads.com/@laiyigang_19980126/post/DgfKZnhkpBE/%E9%80%99%E8%A9%B1%E4%BB%96%E5%8F%AF%E5%A4%AA%E5%B8%B8%E8%AA%AA%E4%BA%86%E6%96%B0%E6%AD%8C%E5%A4%AA%E6%96%B0%E8%A8%98%E4%B8%8D%E4%BD%8F%E8%80%81%E6%AD%8C%E5%A4%AA%E8%80%81%E5%BF%98%E8%A8%98%E4%BA%86",
-      "source": "Tavily (www.threads.com)",
-      "snippet": "Home New thread Search Messages Activity Profile Insights Log in More Thread 150 views laiyigang\\_19980126 5d 這話他可太常說了🤣 周杰倫就是新歌太新記不住，老歌太老忘記了🤣 Translate 2 Log in or sign up for Threads See what people are talking about and join the conversation. Log in with username instead",
-      "published_at": "Thu, 03 Dec 2026 12:46:39 GMT",
-      "collected_at": "2026-12-10 14:47:49",
-      "sentiment": "正面",
-      "sentiment_score": 0.8,
-      "summary": "粉絲幽默調侃周杰倫常忘記新歌與老歌歌詞的可愛趣事。",
-      "category": "生活",
-      "analyzed": 1
     }
   ],
   "latestReport": {
-    "id": 266,
-    "report_date": "2026-12-15",
+    "id": 267,
+    "report_date": "2026-12-16",
     "total_articles": 3,
-    "positive_count": 1,
+    "positive_count": 2,
     "negative_count": 0,
-    "neutral_count": 2,
-    "daily_summary": "今日共搜集 50 篇周杰倫相關新聞。",
-    "key_events": "周杰倫廣州演唱會粉絲擠爆！多人強闖場地保全攔不住 警方緊急介入 | 娛樂星聞、Before you continue to YouTube、周杰倫演唱會 - 粉絲安全代購演唱會、熱門活動門票之平台",
-    "created_at": "2026-12-15 19:48:15"
+    "neutral_count": 1,
+    "daily_summary": "周杰倫近期話題不斷，新專輯《太陽之子》與MV正式公開掀起熱議，高規格製作與預購周邊也引發粉絲討論。演唱會方面，廣州場因粉絲強闖引起警方介入，而2027年大馬與武漢「嘉年華II」巡演也已官宣。此外，針對紐約華裔廚師遭襲身亡事件，周杰倫罕見發聲痛心呼應舊作，展現對社會議題的關注。",
+    "key_events": [
+      "新專輯太陽之子發行",
+      "廣州演唱會粉絲強闖",
+      "痛心發聲關注社會命案"
+    ],
+    "created_at": "2026-12-16 11:57:04"
   },
   "recentReports": [
+    {
+      "id": 267,
+      "report_date": "2026-12-16",
+      "total_articles": 3,
+      "positive_count": 2,
+      "negative_count": 0,
+      "neutral_count": 1,
+      "daily_summary": "周杰倫近期話題不斷，新專輯《太陽之子》與MV正式公開掀起熱議，高規格製作與預購周邊也引發粉絲討論。演唱會方面，廣州場因粉絲強闖引起警方介入，而2027年大馬與武漢「嘉年華II」巡演也已官宣。此外，針對紐約華裔廚師遭襲身亡事件，周杰倫罕見發聲痛心呼應舊作，展現對社會議題的關注。",
+      "key_events": [
+        "新專輯太陽之子發行",
+        "廣州演唱會粉絲強闖",
+        "痛心發聲關注社會命案"
+      ],
+      "created_at": "2026-12-16 11:57:04"
+    },
     {
       "id": 266,
       "report_date": "2026-12-15",
@@ -629,17 +648,6 @@
       "daily_summary": "今日共搜集 50 篇周杰倫相關新聞。",
       "key_events": "周杰倫歌曲大約187首而已（加上原聲帶自己有錄音的 和新專輯）、華裔廚師遭圍毆亡！周杰倫痛心發聲 21年前舊歌〈紐約地鐵〉竟藏神巧合、Listen to Jay Chou's Bedtime Stories - Album by Jay Chou",
       "created_at": "2026-12-10 14:48:47"
-    },
-    {
-      "id": 260,
-      "report_date": "2026-12-09",
-      "total_articles": 8,
-      "positive_count": 5,
-      "negative_count": 1,
-      "neutral_count": 2,
-      "daily_summary": "今日共搜集 50 篇周杰倫相關新聞。",
-      "key_events": "周杰伦太阳之子、库库、周董",
-      "created_at": "2026-12-09 11:55:32"
     }
   ]
 }
