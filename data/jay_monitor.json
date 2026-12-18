@@ -37486,11 +37486,11 @@
       "snippet": "《VOGUE MAN HONG KONG》九月刊封面人物Jay Chou周杰倫 經過時間淬煉 展現無窮想像  Vogue Hong Kong",
       "published_at": "2024-08-31T07:00:00.000Z",
       "collected_at": "2026-11-12 07:37:14",
-      "sentiment": null,
-      "sentiment_score": null,
-      "summary": null,
-      "category": null,
-      "analyzed": 0
+      "sentiment": "正面",
+      "sentiment_score": 0.9,
+      "summary": "周杰倫登上《VOGUE MAN HONG KONG》九月刊封面人物，展現經過時間淬煉的無窮想像力。",
+      "category": "其他",
+      "analyzed": 1
     },
     {
       "id": 2679,
@@ -37500,11 +37500,11 @@
       "snippet": "SPEAK UP: Singer Jay Chou becomes first to rock Taipei Dome (2/2) 周董大巨蛋歷史首唱（下）  Taipei Times",
       "published_at": "2024-12-06T08:00:00.000Z",
       "collected_at": "2026-11-12 07:37:14",
-      "sentiment": null,
-      "sentiment_score": null,
-      "summary": null,
-      "category": null,
-      "analyzed": 0
+      "sentiment": "正面",
+      "sentiment_score": 0.95,
+      "summary": "周杰倫成為首位在台北大巨蛋舉辦個人演唱會的歌手，寫下歷史新頁。",
+      "category": "演唱會",
+      "analyzed": 1
     },
     {
       "id": 2680,
@@ -37514,11 +37514,11 @@
       "snippet": "Style File：華語樂壇天王Jay Chou 周杰倫晉身Dior新任全球品牌代言人！一覽各種舞台及時裝週造型的時尚進化史  Vogue Hong Kong",
       "published_at": "2023-05-05T08:24:01.000Z",
       "collected_at": "2026-11-12 07:37:14",
-      "sentiment": null,
-      "sentiment_score": null,
-      "summary": null,
-      "category": null,
-      "analyzed": 0
+      "sentiment": "正面",
+      "sentiment_score": 0.95,
+      "summary": "周杰倫正式晉身為Dior新任全球品牌代言人，Vogue Hong Kong回顧其時尚進化史。",
+      "category": "代言",
+      "analyzed": 1
     },
     {
       "id": 2681,
@@ -37528,11 +37528,11 @@
       "snippet": "亞洲天王 Jay Chou 與時尚大師 Jimmy Choo 現身 PHANTACi 吉隆坡店  www.kiks.com.tw",
       "published_at": "2023-01-18T08:00:00.000Z",
       "collected_at": "2026-11-12 07:37:14",
-      "sentiment": null,
-      "sentiment_score": null,
-      "summary": null,
-      "category": null,
-      "analyzed": 0
+      "sentiment": "正面",
+      "sentiment_score": 0.9,
+      "summary": "亞洲天王周杰倫與時尚大師Jimmy Choo共同現身PHANTACi吉隆坡店。",
+      "category": "生活",
+      "analyzed": 1
     },
     {
       "id": 2682,
@@ -37542,11 +37542,11 @@
       "snippet": "杰倫 (Jay) / 周杰倫 / Jay Chou  Hitoradio.com",
       "published_at": "2023-10-31T01:14:29.000Z",
       "collected_at": "2026-11-12 07:37:14",
-      "sentiment": null,
-      "sentiment_score": null,
-      "summary": null,
-      "category": null,
-      "analyzed": 0
+      "sentiment": "中性",
+      "sentiment_score": 0.5,
+      "summary": "周杰倫相關的Hitoradio廣播電台頁面與基本資訊",
+      "category": "其他",
+      "analyzed": 1
     },
     {
       "id": 2683,
@@ -37556,11 +37556,11 @@
       "snippet": "縱橫樂壇多年，周杰倫 Jay Chou 竟然還帶火了「這些球鞋」  www.kiks.com.tw",
       "published_at": "2024-04-19T07:00:00.000Z",
       "collected_at": "2026-11-12 07:37:14",
-      "sentiment": null,
-      "sentiment_score": null,
-      "summary": null,
-      "category": null,
-      "analyzed": 0
+      "sentiment": "正面",
+      "sentiment_score": 0.8,
+      "summary": "周杰倫縱橫樂壇多年，其影響力不僅在音樂上，還成功帶動了多款球鞋的流行風潮。",
+      "category": "生活",
+      "analyzed": 1
     },
     {
       "id": 2684,
@@ -37570,11 +37570,11 @@
       "snippet": "跨時代/ 周杰倫 / Jay Chou  Hitoradio.com",
       "published_at": "2023-11-05T04:09:48.000Z",
       "collected_at": "2026-11-12 07:37:14",
-      "sentiment": null,
-      "sentiment_score": null,
-      "summary": null,
-      "category": null,
-      "analyzed": 0
+      "sentiment": "中性",
+      "sentiment_score": 0.5,
+      "summary": "Hit Fm聯播網關於周杰倫音樂作品跨時代的電台頁面資訊",
+      "category": "其他",
+      "analyzed": 1
     },
     {
       "id": 2685,
@@ -37584,11 +37584,11 @@
       "snippet": "周杰倫《最偉大的作品》專輯封面曝光！遠赴法國「天空之城」超美取景  Vogue Taiwan",
       "published_at": "2022-07-13T07:00:00.000Z",
       "collected_at": "2026-11-12 07:37:14",
-      "sentiment": null,
-      "sentiment_score": null,
-      "summary": null,
-      "category": null,
-      "analyzed": 0
+      "sentiment": "正面",
+      "sentiment_score": 0.9,
+      "summary": "周杰倫新專輯《最偉大的作品》封面曝光，遠赴法國天空之城取景畫面相當唯美。",
+      "category": "新歌",
+      "analyzed": 1
     },
     {
       "id": 2686,
@@ -37598,11 +37598,11 @@
       "snippet": "最偉大的作品/ 周杰倫 / Jay Chou  Hitoradio.com",
       "published_at": "2023-11-05T12:19:37.000Z",
       "collected_at": "2026-11-12 07:37:14",
-      "sentiment": null,
-      "sentiment_score": null,
-      "summary": null,
-      "category": null,
-      "analyzed": 0
+      "sentiment": "正面",
+      "sentiment_score": 0.8,
+      "summary": "周杰倫的作品《最偉大的作品》獲得Hitoradio電台的關注與收錄。",
+      "category": "新歌",
+      "analyzed": 1
     },
     {
       "id": 2687,
@@ -37612,11 +37612,11 @@
       "snippet": "Jay Chou Taiwan's most popular singer: 2 music-streaming sites|English News  僑新聞",
       "published_at": "2020-01-25T08:00:00.000Z",
       "collected_at": "2026-11-12 07:37:14",
-      "sentiment": null,
-      "sentiment_score": null,
-      "summary": null,
-      "category": null,
-      "analyzed": 0
+      "sentiment": "正面",
+      "sentiment_score": 0.9,
+      "summary": "周杰倫被兩個音樂串流平台評選為台灣最受歡迎的歌手。",
+      "category": "其他",
+      "analyzed": 1
     },
     {
       "id": 2688,
@@ -37626,11 +37626,11 @@
       "snippet": "Jay Chou, G.E.M. and BTS become Taiwan’s most-streamed acts 周董、鄧紫棋、BTS 榮登最佳串流藝人  Taipei Times",
       "published_at": "2021-01-06T08:00:00.000Z",
       "collected_at": "2026-11-12 07:37:14",
-      "sentiment": null,
-      "sentiment_score": null,
-      "summary": null,
-      "category": null,
-      "analyzed": 0
+      "sentiment": "中性",
+      "sentiment_score": 0.5,
+      "summary": "Jay Chou, G.E.M. and BTS become Taiwan’s most-streamed acts 周董、鄧紫棋、BTS 榮登最佳串流藝人 - Taipei Times",
+      "category": "其他",
+      "analyzed": 1
     },
     {
       "id": 2689,
@@ -37640,11 +37640,11 @@
       "snippet": "NBA》Doncic也愛周杰倫！ 聽《七里香》給滿分好評「像Justin Bieber」  Yahoo運動",
       "published_at": "2026-01-26T08:00:00.000Z",
       "collected_at": "2026-11-12 07:37:14",
-      "sentiment": null,
-      "sentiment_score": null,
-      "summary": null,
-      "category": null,
-      "analyzed": 0
+      "sentiment": "中性",
+      "sentiment_score": 0.6,
+      "summary": "NBA》Doncic也愛周杰倫！ 聽《七里香》給滿分好評「像Justin Bieber」 - Yahoo運動",
+      "category": "其他",
+      "analyzed": 1
     },
     {
       "id": 2690,
@@ -37654,11 +37654,11 @@
       "snippet": "十一月的蕭邦/ 周杰倫 (Jay Chou) 推薦人：賴床DJ / AARON  Hitoradio.com",
       "published_at": "2023-10-17T22:33:24.000Z",
       "collected_at": "2026-11-12 07:37:14",
-      "sentiment": null,
-      "sentiment_score": null,
-      "summary": null,
-      "category": null,
-      "analyzed": 0
+      "sentiment": "中性",
+      "sentiment_score": 0.5,
+      "summary": "十一月的蕭邦/ 周杰倫 (Jay Chou) 推薦人：賴床DJ / AARON - Hitoradio.com",
+      "category": "其他",
+      "analyzed": 1
     },
     {
       "id": 2691,
@@ -37668,11 +37668,11 @@
       "snippet": "周杰倫的床邊故事/ 周杰倫 / Jay Chou  Hitoradio.com",
       "published_at": "2023-11-09T00:44:25.000Z",
       "collected_at": "2026-11-12 07:37:14",
-      "sentiment": null,
-      "sentiment_score": null,
-      "summary": null,
-      "category": null,
-      "analyzed": 0
+      "sentiment": "中性",
+      "sentiment_score": 0.5,
+      "summary": "周杰倫的床邊故事/ 周杰倫 / Jay Chou - Hitoradio.com",
+      "category": "其他",
+      "analyzed": 1
     },
     {
       "id": 2692,
@@ -37682,11 +37682,11 @@
       "snippet": "Singer Jay Chou curates Sotheby’s first Asian contemporary auctions 周董攜手蘇富比首拍創下31億佳績  Taipei Times",
       "published_at": "2021-06-23T07:00:00.000Z",
       "collected_at": "2026-11-12 07:37:14",
-      "sentiment": null,
-      "sentiment_score": null,
-      "summary": null,
-      "category": null,
-      "analyzed": 0
+      "sentiment": "中性",
+      "sentiment_score": 0.5,
+      "summary": "Singer Jay Chou curates Sotheby’s first Asian contemporary auctions 周董攜手蘇富比首拍創下31億佳績 - Taipei Times",
+      "category": "其他",
+      "analyzed": 1
     },
     {
       "id": 2693,
@@ -37696,11 +37696,11 @@
       "snippet": "Jay Chou X Sotheby's 「Contemporary Curated：Asia」拍賣預展來港！周杰倫親自設計場景整理必看重點  Vogue Hong Kong",
       "published_at": "2021-06-11T07:00:00.000Z",
       "collected_at": "2026-11-12 07:37:14",
-      "sentiment": null,
-      "sentiment_score": null,
-      "summary": null,
-      "category": null,
-      "analyzed": 0
+      "sentiment": "正面",
+      "sentiment_score": 0.85,
+      "summary": "周杰倫與蘇富比合作的「Contemporary Curated：Asia」拍賣預展來港，並親自設計展覽場景。",
+      "category": "生活",
+      "analyzed": 1
     },
     {
       "id": 2694,
@@ -37710,11 +37710,11 @@
       "snippet": "哎呦，不錯哦/ 周杰倫 / Jay Chou  Hitoradio.com",
       "published_at": "2023-11-09T03:10:42.000Z",
       "collected_at": "2026-11-12 07:37:14",
-      "sentiment": null,
-      "sentiment_score": null,
-      "summary": null,
-      "category": null,
-      "analyzed": 0
+      "sentiment": "中性",
+      "sentiment_score": 0.5,
+      "summary": "哎呦，不錯哦/ 周杰倫 / Jay Chou - Hitoradio.com",
+      "category": "其他",
+      "analyzed": 1
     },
     {
       "id": 2695,
@@ -37724,11 +37724,11 @@
       "snippet": "周杰倫 Jay Chou首次穿帽T出席Balenciaga巴黎大秀超疑惑：確定可以這樣嗎？｜Getting Ready With  Vogue Taiwan",
       "published_at": "2022-10-17T07:00:00.000Z",
       "collected_at": "2026-11-12 07:37:14",
-      "sentiment": null,
-      "sentiment_score": null,
-      "summary": null,
-      "category": null,
-      "analyzed": 0
+      "sentiment": "正面",
+      "sentiment_score": 0.75,
+      "summary": "周杰倫首次穿帽T出席巴黎Balenciaga大秀，展現獨特幽默與時尚風格。",
+      "category": "代言",
+      "analyzed": 1
     },
     {
       "id": 2696,
@@ -37738,11 +37738,11 @@
       "snippet": "Jay Chou, Post Malone crowned Taiwan’s, world’s most-streamed acts 周杰倫、巨星馬龍榮登台灣、全球最佳串流藝人  Taipei Times",
       "published_at": "2020-01-10T08:00:00.000Z",
       "collected_at": "2026-11-12 07:37:14",
-      "sentiment": null,
-      "sentiment_score": null,
-      "summary": null,
-      "category": null,
-      "analyzed": 0
+      "sentiment": "中性",
+      "sentiment_score": 0.5,
+      "summary": "Jay Chou, Post Malone crowned Taiwan’s, world’s most-streamed acts 周杰倫、巨星馬龍榮登台灣、全球最佳串流藝人 - Taipei Times",
+      "category": "其他",
+      "analyzed": 1
     },
     {
       "id": 2697,
@@ -37752,11 +37752,11 @@
       "snippet": "周杰倫曬20年前「清純帥照」登微博熱搜！周董「青澀照」回顧，全是歌迷才懂的回憶殺  ELLE",
       "published_at": "2020-08-24T07:00:00.000Z",
       "collected_at": "2026-11-12 07:37:14",
-      "sentiment": null,
-      "sentiment_score": null,
-      "summary": null,
-      "category": null,
-      "analyzed": 0
+      "sentiment": "中性",
+      "sentiment_score": 0.5,
+      "summary": "周杰倫曬20年前「清純帥照」登微博熱搜！周董「青澀照」回顧，全是歌迷才懂的回憶殺 - ELLE",
+      "category": "其他",
+      "analyzed": 1
     },
     {
       "id": 2698,
@@ -37766,11 +37766,11 @@
       "snippet": "Jay Chou, BTS, Justin Bieber, G.E.M., and more top Spotify Wrapped Taiwan 2021  Bandwagon",
       "published_at": "2021-12-03T08:00:00.000Z",
       "collected_at": "2026-11-12 07:37:14",
-      "sentiment": null,
-      "sentiment_score": null,
-      "summary": null,
-      "category": null,
-      "analyzed": 0
+      "sentiment": "正面",
+      "sentiment_score": 0.9,
+      "summary": "周杰倫榮登2021年Spotify台灣年度熱門歌手榜首。",
+      "category": "其他",
+      "analyzed": 1
     },
     {
       "id": 2699,
@@ -37780,11 +37780,11 @@
       "snippet": "PHANTACi 吉隆坡店隆重邀請亞洲天王Jay Chou與時尚大師Jimmy Choo，驚喜同框互動，可望共譜世紀合作  JUKSY 街星",
       "published_at": "2023-01-18T08:00:00.000Z",
       "collected_at": "2026-11-12 07:37:14",
-      "sentiment": null,
-      "sentiment_score": null,
-      "summary": null,
-      "category": null,
-      "analyzed": 0
+      "sentiment": "正面",
+      "sentiment_score": 0.7,
+      "summary": "PHANTACi 吉隆坡店隆重邀請亞洲天王Jay Chou與時尚大師Jimmy Choo，驚喜同框互動，可望共譜世紀合作 - JUKSY 街星",
+      "category": "其他",
+      "analyzed": 1
     },
     {
       "id": 2700,
@@ -51953,6 +51953,118 @@
       "summary": "獲取到的是 YouTube 的隱私權與 Cookie 同意頁面，並未包含實質的周杰倫相關新聞內容。",
       "category": "其他",
       "analyzed": 1
+    },
+    {
+      "id": 3712,
+      "title": "王子邱勝翊搬離昆凌豪宅 傳周杰倫態度成關鍵 - 星島日報",
+      "link": "https://www.singtaousa.com/2026/12/13/entertainment/prince-chou-sell-house-eviction",
+      "source": "Tavily (www.singtaousa.com)",
+      "snippet": "# 四年免租情誼 因醜聞風波生變\n王子與毛弟多年來為父還債，經濟負擔不輕。好友昆凌自2021年起，將名下內湖豪宅無償借給兩兄弟居住，估計為他們省下近千萬新台幣租金。這份雪中送炭的情誼，卻因王子去年被爆與人妻粿粿發展超友誼關係，今年4月再捲入「閃兵案」而蒙上陰影。連串負面新聞令外界關注作為業主的昆凌，甚至波及其丈夫周杰倫的形象。\n\n## 周杰倫罕有表態 昆凌成「夾心人」\n\n據悉，隨著王子醜聞風波愈演愈烈，批判聲浪也指向借出豪宅的昆凌。報道指，一向注重公眾形象的周杰倫，私下道德標準極高，對於王子鬧出的風波，罕有地向太太詢問處理想法。昆凌因而驚覺老公承受外界壓力，事態嚴重。為了在丈夫與多年好友之間取得平衡，昆凌最終選擇以準備「賣樓」這個較為婉轉的理由，向王子兄弟提出收回物業的要求。 [...] \n# 王子兄弟火速搬遷 新居曝光\n（TVBS新聞網圖片）「王子」邱勝翊露面時神情憔悴。（TVBS新聞網圖片）「王子」邱勝翊面對鏡頭不發一言。（TVBS新聞網圖片）「王子」邱勝翊被檢方依妨害兵役條例及偽造文書罪移送新北地檢署。（TVBS新聞網圖片）「王子」邱勝翊雙手合十向在場人士道謝。（TVBS新聞網圖片）「王子」邱勝翊鞠躬後快步離開。（TVBS新聞網圖片）周杰倫作為台灣天王巨星，據指在2017至2020年間收入高達21億人民幣。周杰倫與昆凌結婚後，形象一直是好丈夫、好爸爸。周杰倫與昆凌於2015年1月舉行婚禮。周杰倫與愛妻昆凌在2025年1月慶祝結婚10周年時曾分享照片。昆凌為周杰倫誕下兩女一子。周杰倫與昆凌多年來相當保護三名子女，甚少公開孩子正面。周杰倫與兒子長得十分相似。周杰倫曾公開兒子照片，當時樣貌未算非常相似。周杰倫夫婦近日現身澳洲網球公開賽，意外讓8歲兒子正面曝光。周杰倫與兒子Romeo的動作「神同步」。周杰倫的兒子被形容如「迷你版周杰倫」。周杰倫的兒子早在3歲時已開始接觸網球。周杰倫為兒子的表現感到自豪。早前有傳二人打算為大女兒Hathaway報讀澳洲名校。據指該校學費高達14萬元。 [...] 周杰倫希望子女能在被大自然環抱的校園中愉快學習。周杰倫與昆凌非常重視子女教育。周杰倫為女兒選校時挑選昆凌的家鄉澳洲，估計是方便太太往返探親。周杰倫與昆凌的女兒Hathaway與兒子Romeo，遺傳了爸爸的音樂細胞。周杰倫與昆凌結婚多年。周杰倫與昆凌感情非常恩愛。二人曾在歐洲拍攝新一輯浪漫唯美的婚紗照。昆凌當時所戴的頭紗來頭不小，由CHANEL旗下帽飾工坊Maison Michel特別訂製。周杰倫將以球員身份參與澳網活動。周杰倫在IG宣佈將以業餘選手身分參加澳網全新賽制「1分大滿貫」。周杰倫參加澳網「一分大滿貫」賽事時迅速落敗。（澳網社交平台）周杰倫笑言「如果可以，我選擇我發球，至少可以碰到球」。周杰倫與太太昆凌曾現身上海觀看網球賽。",
+      "published_at": "Mon, 14 Dec 2026 04:31:59 GMT",
+      "collected_at": "2026-12-18 05:49:34",
+      "sentiment": "負面",
+      "sentiment_score": 0.3,
+      "summary": "王子邱勝翊因負面新聞纏身，傳出周杰倫與昆凌為維護形象而要求其搬離名下豪宅。",
+      "category": "爭議",
+      "analyzed": 1
+    },
+    {
+      "id": 3713,
+      "title": "巨星入京 周杰倫IP旗艦店落戶北京 - 財經 - 香港文匯報",
+      "link": "https://www.wenweipo.com/a/202612/17/AP6b22f087e4b028ec01986207.html",
+      "source": "Tavily (www.wenweipo.com)",
+      "snippet": "香港文匯報訊（記者 任芳頡 北京報道）近年來，內地IP衍生品、線下體驗、演唱會等文娛消費持續擴張，粉絲群體成為年輕消費市場重要的支撐力量，品牌亦在加快布局線下實體空間承接情感消費需求。被市場視為「周杰倫概念股」的巨星傳奇（6683），亦正加速推進線上流量向線下商業變現的閉環布局。巨星傳奇旗下CHOUCHOU&FRIENDS北京旗艦店昨在北京朝陽合生匯開業，該店以「巨星入京」為主題，融合周杰倫經典音樂意象與北京文化特色，打造集潮玩零售、打卡、粉絲互動於一體的體驗空間。\n\n巨星傳奇稱，CHOUCHOU&FRIENDS品牌定位不止是潮玩零售店，而是粉絲線下情感空間，希望把線上粉絲的情感聯結落到線下，依託國風內容，持續打造面向全球的潮流明星IP平台。 [...] 門店12月11日起試業，期間上線137款、共290個SKU單品，涵蓋收藏級手辦盲盒、主題毛絨、潮流配飾、生活家居、數碼周邊、城市限定、跨界聯名七大品類，後續SKU將擴充至600個。本次首發陣容中，耳機周周、12月的星願、舊時光織夢、奶茶周周、范特西紅帽等多款毛絨與手辦集中上新。同時，巨星傳奇旗下原創IP MAJI DOGGIE、WAKAEMO等產品同步入駐。\n\n「一城一定製」 推京城地標產品\n\n「我們是北京首家旗艦店，試營業這一周，全國各地的杰迷、歌迷都過來購物、打卡。」店內工作人員接受香港文匯報採訪表示，每個城市都有每個城市的特色，北京門店限定款結合了祈年殿、頤和園，把周同學形象和京城地標放在一起，深受消費者喜愛。她補充，臨近聖誕上新的聖誕限定娃娃也很受歡迎，不少粉絲帶着它到處打卡。另外，耳機周周、專輯周邊同樣是店裏賣得很好的單品。 [...] 品牌透露，爆款「耳機周周」系列自6月推出，全品類累計銷量突破6萬個，其中毛絨盲盒超4萬個，新上線的周周熒光棒盲盒開售3天即售罄1.2萬個。紅帽、聖誕限定系列上線即售罄。北京店特別推出「周同學漫遊北京」城市限定周邊，以天壇、長城等元素設計，還有結合《千山萬水》《龍拳》打造的獨家國風限定款也將在該店獨家發售。\n\n後續將舉辦一系列活動\n\n這家店是品牌「一城一店、一城一定製」模式落地華北的起點。此前上海、長沙旗艦店已開業，下一步計劃拓展成都、廣州等核心城市。門店後續將持續舉辦新品分享會、主題打卡、粉絲活動，靈活更新場景內容。後續計劃引入更多海內外藝人IP，同時聯動宇樹科技探索「潮流IP+智能硬件」的創新賽道。\n\n巨星傳奇商業模式深度綁定知名歌手周杰倫及劉畊宏，已打造「周同學」、「劉教練」等IP，累計粉絲量達2.8億。同時布局全球IP，戰略入股韓國經紀公司Galaxy，手握權志龍等國際藝人資源，亦參股鳥巢（國家體育場）運營主體，成為鳥巢目前唯一的民營企業股東。",
+      "published_at": "Wed, 16 Dec 2026 19:00:00 GMT",
+      "collected_at": "2026-12-18 05:49:34",
+      "sentiment": "正面",
+      "sentiment_score": 0.9,
+      "summary": "周杰倫IP旗艦店正式落戶北京朝陽合生匯，結合在地文化推出限定周邊，吸引大批粉絲朝聖並創下銷售佳績。",
+      "category": "其他",
+      "analyzed": 1
+    },
+    {
+      "id": 3714,
+      "title": "Mandarin pop idol Jay Chou considers return to One Point Slam at Australian Open | South China Morning Post",
+      "link": "https://www.scmp.com/sport/tennis/article/3378352/mandarin-pop-idol-jay-chou-considers-return-one-point-slam-australian-open",
+      "source": "Tavily (www.scmp.com)",
+      "snippet": "Advertisement\n\n# Mandarin pop idol Jay Chou considers return to One Point Slam at Australian Open\n\n### Taiwanese star lost without hitting the ball at this year’s event and is asking his online followers whether he should play again in January\n\n2-MIN READ2-MIN\n\nListen\n\nSinger Jay Chou has asked his online followers whether he should play at the One Point Slam again next month. Photo: Getty Images [...] Mandarin pop idol Jay Chou has been asked to return to the One Point Slam at the Australian Open, even though he admitted his performance losing in the first round was “embarrassing” earlier this year.\n\nThe Taiwanese star, who lost without hitting the ball, has asked his online followers whether he should play again next month. [...] The innovative sudden-death contest at a sold-out Rod Laver Arena in January pitted 24 professionals led by Carlos Alcaraz, Jannik Sinner, Iga Swiatek and Coco Gauff alongside 24 amateurs and celebrity wild cards.",
+      "published_at": "Wed, 16 Dec 2026 13:00:11 GMT",
+      "collected_at": "2026-12-18 05:49:34",
+      "sentiment": "正面",
+      "sentiment_score": 0.75,
+      "summary": "周杰倫考慮是否受邀重返明年一月的澳洲網球公開賽「One Point Slam」趣味賽事，並向粉絲徵詢意見。",
+      "category": "生活",
+      "analyzed": 1
+    },
+    {
+      "id": 3715,
+      "title": "Jay Chou’s PHANTACi and Converse Celebrate Bubble Tea on New Two-Pack Collab",
+      "link": "https://www.soleretriever.com/news/articles/phantaci-x-converse-bubble-tea-pack-release-date-december-2026",
+      "source": "Tavily (www.soleretriever.com)",
+      "snippet": "# Jay Chou’s PHANTACi and Converse Celebrate Bubble Tea on New Two-Pack Collab\n## Quick Facts\n- The PHANTACi x Converse Bubble Tea Collection is a two-pack of sweet, milky style on the Chuck 70 X and Jack Purcell PDM\n- On both pairs, PHANTACi pours up a mix of brown and tan canvas like a boba base immediately after getting an infusion of oat milk\n- The PHANTACi x Converse Bubble Tea Collection will be released December 17, 2026, at a Shanghai pop-up with PHANTACi, followed by a wider China release on December 19 and a global drop on December 21, 2026 [...] \nSometimes, you blink, and a product is a global cultural phenomenon. Like so many other Asian sweets, bubble tea has evolved over the past couple of decades from a niche beverage in the US to a staple in cities and towns from sea to shining sea. Like bubble tea, Taiwanese singer, actor, and all-around cultural force Jay Chou is a global sensation, and for his clothing label PHANTACi’s latest footwear collab, Chou and team are bringing bubble tea to the sneaker world. [...] \n## PHANTACi x Converse Bubble Tea Collection Release Details\nThe PHANTACi x Converse Bubble Tea Collection will be released December 17, 2026, at a Shanghai pop-up with PHANTACi, followed by a wider China release on December 19 and a global drop on December 21, 2026, through Converse and select retailers in-store and online. Available in unisex sizing, the retail prices are still TBD. To keep up with all the latest Converse collab news and drop info, download the Sole Retriever App.",
+      "published_at": "Sat, 12 Dec 2026 05:00:00 GMT",
+      "collected_at": "2026-12-18 05:49:34",
+      "sentiment": "正面",
+      "sentiment_score": 0.9,
+      "summary": "周杰倫旗下品牌 PHANTACi 與 Converse 合作推出珍珠奶茶主題的全新聯名鞋款，預計於2026年12月全球發售。",
+      "category": "代言",
+      "analyzed": 1
+    },
+    {
+      "id": 3716,
+      "title": "周杰倫太狂！254萬人搶看廣州演唱會 現場民眾強闖圍欄驚動警方、畫面曝光",
+      "link": "https://tw.news.yahoo.com/%E5%91%A8%E6%9D%B0%E5%80%AB%E5%A4%AA%E7%8B%82-254%E8%90%AC%E4%BA%BA%E6%90%B6%E7%9C%8B%E5%BB%A3%E5%B7%9E%E6%BC%94%E5%94%B1%E6%9C%83-%E7%8F%BE%E5%A0%B4%E6%B0%91%E7%9C%BE%E5%BC%B7%E9%97%96%E5%9C%8D%E6%AC%84%E9%A9%9A%E5%8B%95%E8%AD%A6%E6%96%B9-%E7%95%AB%E9%9D%A2%E6%9B%9D%E5%85%89-064800328.html",
+      "source": "Tavily (tw.news.yahoo.com)",
+      "snippet": "# 周杰倫太狂！254萬人搶看廣州演唱會 現場民眾強闖圍欄驚動警方、畫面曝光\n周杰倫暌違10年重返廣州舉辦個人演唱會，首場演出發生多人強行闖入場地的事件，警方已介入處理。圖／右翻攝微博、左翻攝jaychou IG\n\n天王周杰倫（周董）出道26年，魅力絲毫不減！暌違10年重返廣州舉辦個人演唱會的他，昨（4日）晚間在廣州天河體育中心登場，沒想到首場演出就發生多人強行闖入場地的事件，即使現場保全極力阻攔，仍有人成功闖入，驚動當地警方介入處理，相關話題今天持續在微博引發熱議。事實上，周杰倫這次廣州演唱會早在門票開賣前，就吸引超過254萬人登記「想看」，足見他在華語樂壇的驚人號召力。\n\n## 周杰倫演唱會遭多人強闖 目擊者還原現場情況\n\n據中國媒體報導，昨晚有多名網友上傳演唱會現場影片，只見有人強行闖過場地圍欄，現場保全人員見狀立即上前阻攔，仍未能阻止所有闖入者。一名目擊者受訪透露，當時保全人員已全力阻擋，否則恐怕會有更多人闖入。廣州市天河南派出所證實，警方已介入處理，至於實際闖入人數及後續處置情況，目前尚未公布。 [...] 周杰倫此次「嘉年華」世界巡迴演唱會廣州站，於12月4日至6日一連舉辦3場，也是他繼2016年「地表最強」演唱會後，時隔10年再度於廣州舉辦個人演唱會。早在今年9月演唱會官宣時，兩大售票平台累計已有超過254萬人表達觀賞意願。昨晚演唱會散場後，由於周邊人潮眾多，廣州地鐵也針對鄰近場館的部分車站實施人流管制。\n\n周杰倫暌違10年重返廣州舉辦個人演唱會，首場演出發生多人強行闖入場地的事件，警方已介入處理。圖／翻攝微博周杰倫出道26年人氣依舊驚人，日前第8度奪下Spotify最受歡迎台灣歌手及組合冠軍。圖／翻攝jaychou IG\n\n## 出道26年天王地位難撼動 音樂串流平台再奪冠\n\n不只演唱會票房號召力驚人，周杰倫在數位音樂市場的表現同樣亮眼。日前Spotify公布2026年台灣年度音樂榜單，周杰倫第8度拿下最受歡迎台灣歌手及組合冠軍，人氣超狂。此外，Apple Music日前公布2026年中國大陸年度百大熱門歌曲，周杰倫更憑藉〈晴天〉、〈擱淺〉及〈七里香〉一舉包辦榜單前3名，3首歌曲發行至今皆已超過20年。 [...] 自2000年推出首張個人專輯《Jay》正式出道以來，周杰倫縱橫華語樂壇26年，歷經不同世代歌手崛起及音樂市場更迭，依舊能以經典作品及全新創作稱霸排行榜，天王地位至今難以撼動。\n\n周杰倫出道26年人氣依舊驚人，日前第8度奪下Spotify最受歡迎台灣歌手及組合冠軍。圖／翻攝jaychou IG周杰倫出道26年人氣依舊驚人，演唱會所到之處一票難求。圖／翻攝jaychou IG\n\n更多鏡報報導陳淑樺當年有多紅？8歲擊敗成人奪冠　締造台灣首張百萬銷量國語專輯言承旭驚吐錄音室內幕！曾怕阿信不再找他組團　吳建豪台上突哽咽獨家／停工8年宣布復出！張宇罹罕病「僵直性聲音痙攣」控制得宜　出道33年舉辦首場個人巡演　經紀人鬆口證實巴菲特「3人行婚姻」相處模式曝！分居妻託友照顧尪　她熬到60歲才扶正",
+      "published_at": "Sat, 05 Dec 2026 06:48:00 GMT",
+      "collected_at": "2026-12-18 05:49:34",
+      "sentiment": "正面",
+      "sentiment_score": 0.75,
+      "summary": "周杰倫睽違10年重返廣州開唱吸引254萬人搶票，雖發生民眾強闖圍欄插曲但同時也展現其驚人天王氣勢與數位音樂榜單奪冠的好成績。",
+      "category": "演唱會",
+      "analyzed": 1
+    },
+    {
+      "id": 3717,
+      "title": "周杰倫演唱會廣州夫婦代購132張｢內部票｣ 熟人不翼而飛遭騙46萬",
+      "link": "https://www.hk01.com/%E5%A4%A7%E5%9C%8B%E5%B0%8F%E4%BA%8B/60422212/%E5%91%A8%E6%9D%B0%E5%80%AB%E6%BC%94%E5%94%B1%E6%9C%83%E5%BB%A3%E5%B7%9E%E5%A4%AB%E5%A9%A6%E4%BB%A3%E8%B3%BC132%E5%BC%B5-%E5%85%A7%E9%83%A8%E7%A5%A8-%E7%86%9F%E4%BA%BA%E4%B8%8D%E7%BF%BC%E8%80%8C%E9%A3%9B%E9%81%AD%E9%A8%9946%E8%90%AC",
+      "source": "Tavily (www.hk01.com)",
+      "snippet": "# 周杰倫演唱會廣州夫婦代購132張｢內部票｣ 熟人不翼而飛遭騙46萬\n本想以半價購入周杰倫演唱會門票，順便幫親友、同事「搶飛」，沒想到最終連一張門票也未能拿到，更損失逾46萬元（人民幣，下同）。廣東廣州一對夫婦今年8月收到好友消息，聲稱可透過演唱會主辦方的內部渠道，以低於市價一半的價格購入周杰倫廣州演唱會門票。兩人先後為自己及親友訂購共132張門票，惟演唱會臨近，對方卻遲遲未能交出票券，最終更失去聯絡。目前，廣州警方已正式立案偵查。\n\n據廣東廣播電視台《DV現場》12月14日報道，廣州市民彭小姐表示，今年8月，丈夫收到好友陳某的消息，對方自稱是演唱會主辦方，可以市價約一半的價格取得周杰倫廣州演唱會門票。\n\n陳某解釋，有關門票是由主辦方直接提供的「內部票」，未經中間商加價，因此票價便宜。又因為出於對好友的信任，夫婦二人隨即轉帳購票。熱心的夫婦二人還開始幫同事、家人、親戚及朋友代購。訂單愈接愈多，最終累計購買132張門票，涉及金額高達46.77萬元，平均每張門票約3543元。所有款項均透過微信或支付寶直接轉帳，未經任何第三方購票平台。 [...] \n\n## 演唱會臨近仍未出票 好友「人間蒸發」\n然而，隨着演唱會日期愈來愈近，陳某卻始終未能交出門票。面對彭小姐多次催促，對方一再拖延，最終更「人間蒸發」。原本好心幫親友代購門票的夫婦，如今不僅未能取得門票，還要自行墊付親友的票款。\n\n12月5日，彭小姐到當地派出所報案。12月9日，公安機關發出立案通知書，正式立案偵查。\n\n有律師接受內媒採訪時指出，陳某收取大筆門票款項後，既未能安排出票，亦未退還款項，若經調查證實其行為以非法佔有為目的，則可能構成詐騙罪。根據內地《刑法》，詐騙公私財物，數額較大的，可判處3年以下有期徒刑；數額巨大或有其他嚴重情節的，可判處3年以上、10年以下有期徒刑；數額特別巨大或有其他特別嚴重情節的，最高可判處無期徒刑。",
+      "published_at": "Tue, 15 Dec 2026 11:30:23 GMT",
+      "collected_at": "2026-12-18 05:49:34",
+      "sentiment": "負面",
+      "sentiment_score": 0.1,
+      "summary": "廣州一對夫婦因代購周杰倫演唱會「內部票」遭熟人詐騙，損失逾46萬元人民幣，目前警方已立案偵查。",
+      "category": "演唱會",
+      "analyzed": 1
+    },
+    {
+      "id": 3718,
+      "title": "洗錢百億集團栽了...內部教戰守則曝 扮被害人：周杰倫演唱會害的",
+      "link": "https://www.ettoday.net/news/20261217/3290202.htm",
+      "source": "Tavily (www.ettoday.net)",
+      "snippet": "▲▼洗錢博弈集團。（圖／台中地檢署提供）\n\n▲台中一組洗錢博弈集團近日落網，內部教戰守則還要成員面對警察時，推卸給周杰倫演唱會。（圖／台中地檢署提供）\n\n台中地檢署偵破一組以粟男為首的詐欺博弈洗錢水房集團，該集團成立45間人頭公司掩護非法金流，又與詐團合作收取款項，經手金流詐款高達105億。檢警查扣內部教戰守則，教成員如何面對警察，竟要他們回答「可以裝傻說，怎麼會這樣，會不會因為周杰倫演唱會的問題，被拿去當詐騙戶頭」。檢方調查後近日將全案偵結，將14名被告提起公訴。\n\n檢方追查，為首的粟男與黃男2022年起組成水房集團，為通博娛樂城等線上賭博網站代收賭金，並指示旗下成員招募人頭公司負責人，陸續成立45間人頭公司，對外虛構經營網路商城或遊戲點數交易名義，申辦金融帳戶，並且向第三方支付業者申辦代收服務，實際是提供賭客儲值下注。\n\n此外，該集團與詐團合作，收取高達101名被害民眾款項，再透過人頭公司帳戶層層轉交款項，由車手臨櫃或至ATM領取現金，交付至水房據點，截至2026年10月27日遭警查獲為止，共計經手金流高達105億3901萬餘元。 [...] 專案小組清查後發動行動，除了主嫌粟男另案羈押中，拘提13人到案，其中11人遭收押禁見，其餘2人100萬與200萬交保。\n\n▲▼洗錢博弈集團。（圖／台中地檢署提供）\n\n▲▼專案小組在該集團成員住居所查扣大量名牌包與現金。（圖／台中地檢署提供）\n\n▲▼洗錢博弈集團。（圖／台中地檢署提供）\n\n檢方為了徹底剝奪犯罪所得，查扣現場有大量名牌包、名錶以及現金240萬，另外有被告名下房屋6處、車子6輛，加上264個帳戶內的款項，合計查扣1億2000萬元。\n\n特別的是，根據檢警查扣該集團手機畫面顯示，該集團透過「內部教戰守則」指示成員，面對警察時要假裝被害者，要讓員警覺得是麻煩、複雜的詐騙案，再把買賣假金流資料提供給警察，規避人頭帳戶嫌疑，指示成員要按照守則內容依序回答，企圖推卸責任。\n\n不法集團首腦更要成員裝傻「可以說怎麼會這樣，我第一次遇到這種事情，會不會是因為周杰倫演唱會的問題，我們被拿去當詐騙帳戶」等等，讓檢警傻眼。\n\n▲▼洗錢博弈集團。（圖／台中地檢署提供）\n\n▲該集團14人遭起訴。（圖／台中地檢署提供）",
+      "published_at": "Thu, 17 Dec 2026 02:45:00 GMT",
+      "collected_at": "2026-12-18 05:49:34",
+      "sentiment": "中性",
+      "sentiment_score": 0.5,
+      "summary": "洗錢博弈集團遭檢警破獲，內部教戰守則竟叫成員被查獲時推託是因周杰倫演唱會問題被當人頭戶。",
+      "category": "爭議",
+      "analyzed": 1
+    },
+    {
+      "id": 3719,
+      "title": "網笑周董不會寫歌詞！惡搞新歌推出「方文山」版 | 娛樂 | 三立新聞網 SETN.COM",
+      "link": "https://www.setn.com/news/389012",
+      "source": "Tavily (www.setn.com)",
+      "snippet": "# 網笑周董不會寫歌詞！惡搞新歌推出「方文山」版\n2018/06/06 22:06:00\n\n2018/06/06 22:06:23 更新\n\n加入Google首選\n\n請點選打勾將「三立新聞網」為首選來源，在 Google 上查看更多我們的精彩報導\n\n記者許少榛／綜合報導\n\n周杰倫新歌《不愛我就拉倒》一曝光，就引發網友熱烈討論。不少人覺得沒了方文山寫的詞，周董的歌好像少了點味道，甚至有人去拜託方文山趕快來救救杰倫。現在更有網友KUSO出《方文山來不了》的版本，用詞還真的很像方文山本人的作品！\n\nKUSO版《方文山來不了》：「書卷鋪開尋找，伯牙子琪，絕弦千古音繞。」充滿中國風韻味的歌詞，曲子則是周杰倫在上個月推出的新歌《不愛我就拉倒》，但你聽得出哪裡怪怪的嗎？其實這段才是周杰倫寫的正版歌詞。周杰倫新歌《不愛我就拉倒》：「哥練的胸肌，如果你還想靠，好膽你就麥造。」\n\n▼▲網嫌周董新歌歌詞太直白，惡搞推新版本。（圖／翻攝自杰威爾音樂JVR Music） [...] 周杰倫新歌一出，直白的用詞馬上被眾多網友笑翻。網友擔心是不是沒有方文山，周杰倫的歌詞就少了那麼一點內涵，甚至有網友彷彿方文山上身，KUSO出新版叫《方文山來不了》。\n\nKUSO版《方文山來不了》：「方文山來不了，我自己寫。哪怕艱苦難料，你聽，旋律還是那個味道。」對比正版歌詞跟網友KUSO版本，正版《不愛我就拉倒》：「把安全帽戴好，不讓你在愛情路上跌倒。」網友KUSO版本：「天青色煙雨裊，珈藍寺再，聽雨聲等不到。」\n\n▼▲加入中國風韻味的歌詞。（圖／翻攝自杰威爾音樂JVR Music）\n\n怎麼覺得惡搞版的更有周董過去歌曲的味道呢！而方文山今天在北京出席活動，也親自回應要大家別這麼嚴肅。方文山：「我們兩個有針對這個交流，其實沒那麼嚴肅，尤其音樂是通俗文化，通俗文化就是貼近一般人的生活跟休閒。」\n\n▲方文山表示不用太嚴肅，這就是通俗音樂。\n\n即使少了方文山的韻味，但粉絲還是大讚這樣的歌詞反而簡單直接，貼近人心。（整理：實習編輯王世盈）\n\n延伸閱讀\n\n## 7月大愛女驟逝！女星淚：極小棺木難置信\n\n7月大愛女驟逝！女星淚：極小棺木難置信 [...] \n## 穿藏服挨轟配合陸外宣 台網紅刪照再道歉\n1小時前\n\n穿藏服挨轟配合陸外宣　台網紅刪照再道歉\n\n## 田馥甄新專輯遭中國節目抄襲？網全怒了\n\n1小時前\n\n田馥甄新專輯遭中國節目抄襲？網全怒了\n\n## 打臉李博翔 友爆：曾威脅王欣晨父母\n\n2小時前\n\n打臉李博翔　友爆：曾威脅王欣晨父母\n\n## 20歲男星玩多P拍片散播被捕 公司認解約\n\n2小時前\n\n20歲男星玩多P拍片散播被捕　公司認解約\n\n## 爆演藝圈黑幕 王俐人跟王少偉曖昧被換角\n\n2小時前\n\n爆演藝圈黑幕　王俐人跟王少偉曖昧被換角\n\n其他人也在看",
+      "published_at": "Wed, 06 Jun 2018 22:06:00 GMT",
+      "collected_at": "2026-12-18 05:49:34",
+      "sentiment": "中性",
+      "sentiment_score": 0.5,
+      "summary": "周杰倫新歌《不愛我就拉倒》歌詞因太直白遭網友惡搞KUSO填詞，方文山則回應表示音樂屬於通俗文化不用太嚴肅。",
+      "category": "新歌",
+      "analyzed": 1
     }
   ],
   "analysis_reports": [
@@ -55561,6 +55673,17 @@
         "關切華裔廚師命案"
       ],
       "created_at": "2026-12-17 06:28:49"
+    },
+    {
+      "id": 269,
+      "report_date": "2026-12-18",
+      "total_articles": 8,
+      "positive_count": 4,
+      "negative_count": 2,
+      "neutral_count": 2,
+      "daily_summary": "今日共搜集 50 篇周杰倫相關新聞。",
+      "key_events": "王子邱勝翊搬離昆凌豪宅 傳周杰倫態度成關鍵 - 星島日報、巨星入京 周杰倫IP旗艦店落戶北京 - 財經 - 香港文匯報、Mandarin pop idol Jay Chou considers return to One Point Slam at Australian Open | South China Morning Post",
+      "created_at": "2026-12-18 05:50:14"
     }
   ],
   "notification_logs": [
@@ -59399,11 +59522,25 @@
       "message": "每日報告",
       "status": "成功",
       "sent_at": "2026-12-17 06:28:52"
+    },
+    {
+      "id": 549,
+      "channel": "Line",
+      "message": "每日報告",
+      "status": "成功",
+      "sent_at": "2026-12-18 05:50:14"
+    },
+    {
+      "id": 550,
+      "channel": "Telegram",
+      "message": "每日報告",
+      "status": "成功",
+      "sent_at": "2026-12-18 05:50:16"
     }
   ],
   "_meta": {
-    "nextArticleId": 3712,
-    "nextReportId": 269,
-    "nextLogId": 549
+    "nextArticleId": 3720,
+    "nextReportId": 270,
+    "nextLogId": 551
   }
 }

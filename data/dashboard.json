@@ -1,15 +1,15 @@
 {
   "todayStats": {
-    "total": 4,
-    "positive": 2,
-    "negative": 1,
-    "neutral": 1
+    "total": 8,
+    "positive": 4,
+    "negative": 2,
+    "neutral": 2
   },
   "allTimeStats": {
-    "total": 3621,
-    "positive": 1390,
-    "negative": 149,
-    "neutral": 2082,
+    "total": 3651,
+    "positive": 1406,
+    "negative": 151,
+    "neutral": 2094,
     "avg_score": 0.64
   },
   "trend": [
@@ -124,9 +124,129 @@
       "negative": 1,
       "neutral": 1,
       "avg_score": 0.61
+    },
+    {
+      "date": "2026-12-18",
+      "total": 8,
+      "positive": 4,
+      "negative": 2,
+      "neutral": 2,
+      "avg_score": 0.59
     }
   ],
   "recentArticles": [
+    {
+      "id": 3712,
+      "title": "王子邱勝翊搬離昆凌豪宅 傳周杰倫態度成關鍵 - 星島日報",
+      "link": "https://www.singtaousa.com/2026/12/13/entertainment/prince-chou-sell-house-eviction",
+      "source": "Tavily (www.singtaousa.com)",
+      "snippet": "# 四年免租情誼 因醜聞風波生變\n王子與毛弟多年來為父還債，經濟負擔不輕。好友昆凌自2021年起，將名下內湖豪宅無償借給兩兄弟居住，估計為他們省下近千萬新台幣租金。這份雪中送炭的情誼，卻因王子去年被爆與人妻粿粿發展超友誼關係，今年4月再捲入「閃兵案」而蒙上陰影。連串負面新聞令外界關注作為業主的昆凌，甚至波及其丈夫周杰倫的形象。\n\n## 周杰倫罕有表態 昆凌成「夾心人」\n\n據悉，隨著王子醜聞風波愈演愈烈，批判聲浪也指向借出豪宅的昆凌。報道指，一向注重公眾形象的周杰倫，私下道德標準極高，對於王子鬧出的風波，罕有地向太太詢問處理想法。昆凌因而驚覺老公承受外界壓力，事態嚴重。為了在丈夫與多年好友之間取得平衡，昆凌最終選擇以準備「賣樓」這個較為婉轉的理由，向王子兄弟提出收回物業的要求。 [...] \n# 王子兄弟火速搬遷 新居曝光\n（TVBS新聞網圖片）「王子」邱勝翊露面時神情憔悴。（TVBS新聞網圖片）「王子」邱勝翊面對鏡頭不發一言。（TVBS新聞網圖片）「王子」邱勝翊被檢方依妨害兵役條例及偽造文書罪移送新北地檢署。（TVBS新聞網圖片）「王子」邱勝翊雙手合十向在場人士道謝。（TVBS新聞網圖片）「王子」邱勝翊鞠躬後快步離開。（TVBS新聞網圖片）周杰倫作為台灣天王巨星，據指在2017至2020年間收入高達21億人民幣。周杰倫與昆凌結婚後，形象一直是好丈夫、好爸爸。周杰倫與昆凌於2015年1月舉行婚禮。周杰倫與愛妻昆凌在2025年1月慶祝結婚10周年時曾分享照片。昆凌為周杰倫誕下兩女一子。周杰倫與昆凌多年來相當保護三名子女，甚少公開孩子正面。周杰倫與兒子長得十分相似。周杰倫曾公開兒子照片，當時樣貌未算非常相似。周杰倫夫婦近日現身澳洲網球公開賽，意外讓8歲兒子正面曝光。周杰倫與兒子Romeo的動作「神同步」。周杰倫的兒子被形容如「迷你版周杰倫」。周杰倫的兒子早在3歲時已開始接觸網球。周杰倫為兒子的表現感到自豪。早前有傳二人打算為大女兒Hathaway報讀澳洲名校。據指該校學費高達14萬元。 [...] 周杰倫希望子女能在被大自然環抱的校園中愉快學習。周杰倫與昆凌非常重視子女教育。周杰倫為女兒選校時挑選昆凌的家鄉澳洲，估計是方便太太往返探親。周杰倫與昆凌的女兒Hathaway與兒子Romeo，遺傳了爸爸的音樂細胞。周杰倫與昆凌結婚多年。周杰倫與昆凌感情非常恩愛。二人曾在歐洲拍攝新一輯浪漫唯美的婚紗照。昆凌當時所戴的頭紗來頭不小，由CHANEL旗下帽飾工坊Maison Michel特別訂製。周杰倫將以球員身份參與澳網活動。周杰倫在IG宣佈將以業餘選手身分參加澳網全新賽制「1分大滿貫」。周杰倫參加澳網「一分大滿貫」賽事時迅速落敗。（澳網社交平台）周杰倫笑言「如果可以，我選擇我發球，至少可以碰到球」。周杰倫與太太昆凌曾現身上海觀看網球賽。",
+      "published_at": "Mon, 14 Dec 2026 04:31:59 GMT",
+      "collected_at": "2026-12-18 05:49:34",
+      "sentiment": "負面",
+      "sentiment_score": 0.3,
+      "summary": "王子邱勝翊因負面新聞纏身，傳出周杰倫與昆凌為維護形象而要求其搬離名下豪宅。",
+      "category": "爭議",
+      "analyzed": 1
+    },
+    {
+      "id": 3713,
+      "title": "巨星入京 周杰倫IP旗艦店落戶北京 - 財經 - 香港文匯報",
+      "link": "https://www.wenweipo.com/a/202612/17/AP6b22f087e4b028ec01986207.html",
+      "source": "Tavily (www.wenweipo.com)",
+      "snippet": "香港文匯報訊（記者 任芳頡 北京報道）近年來，內地IP衍生品、線下體驗、演唱會等文娛消費持續擴張，粉絲群體成為年輕消費市場重要的支撐力量，品牌亦在加快布局線下實體空間承接情感消費需求。被市場視為「周杰倫概念股」的巨星傳奇（6683），亦正加速推進線上流量向線下商業變現的閉環布局。巨星傳奇旗下CHOUCHOU&FRIENDS北京旗艦店昨在北京朝陽合生匯開業，該店以「巨星入京」為主題，融合周杰倫經典音樂意象與北京文化特色，打造集潮玩零售、打卡、粉絲互動於一體的體驗空間。\n\n巨星傳奇稱，CHOUCHOU&FRIENDS品牌定位不止是潮玩零售店，而是粉絲線下情感空間，希望把線上粉絲的情感聯結落到線下，依託國風內容，持續打造面向全球的潮流明星IP平台。 [...] 門店12月11日起試業，期間上線137款、共290個SKU單品，涵蓋收藏級手辦盲盒、主題毛絨、潮流配飾、生活家居、數碼周邊、城市限定、跨界聯名七大品類，後續SKU將擴充至600個。本次首發陣容中，耳機周周、12月的星願、舊時光織夢、奶茶周周、范特西紅帽等多款毛絨與手辦集中上新。同時，巨星傳奇旗下原創IP MAJI DOGGIE、WAKAEMO等產品同步入駐。\n\n「一城一定製」 推京城地標產品\n\n「我們是北京首家旗艦店，試營業這一周，全國各地的杰迷、歌迷都過來購物、打卡。」店內工作人員接受香港文匯報採訪表示，每個城市都有每個城市的特色，北京門店限定款結合了祈年殿、頤和園，把周同學形象和京城地標放在一起，深受消費者喜愛。她補充，臨近聖誕上新的聖誕限定娃娃也很受歡迎，不少粉絲帶着它到處打卡。另外，耳機周周、專輯周邊同樣是店裏賣得很好的單品。 [...] 品牌透露，爆款「耳機周周」系列自6月推出，全品類累計銷量突破6萬個，其中毛絨盲盒超4萬個，新上線的周周熒光棒盲盒開售3天即售罄1.2萬個。紅帽、聖誕限定系列上線即售罄。北京店特別推出「周同學漫遊北京」城市限定周邊，以天壇、長城等元素設計，還有結合《千山萬水》《龍拳》打造的獨家國風限定款也將在該店獨家發售。\n\n後續將舉辦一系列活動\n\n這家店是品牌「一城一店、一城一定製」模式落地華北的起點。此前上海、長沙旗艦店已開業，下一步計劃拓展成都、廣州等核心城市。門店後續將持續舉辦新品分享會、主題打卡、粉絲活動，靈活更新場景內容。後續計劃引入更多海內外藝人IP，同時聯動宇樹科技探索「潮流IP+智能硬件」的創新賽道。\n\n巨星傳奇商業模式深度綁定知名歌手周杰倫及劉畊宏，已打造「周同學」、「劉教練」等IP，累計粉絲量達2.8億。同時布局全球IP，戰略入股韓國經紀公司Galaxy，手握權志龍等國際藝人資源，亦參股鳥巢（國家體育場）運營主體，成為鳥巢目前唯一的民營企業股東。",
+      "published_at": "Wed, 16 Dec 2026 19:00:00 GMT",
+      "collected_at": "2026-12-18 05:49:34",
+      "sentiment": "正面",
+      "sentiment_score": 0.9,
+      "summary": "周杰倫IP旗艦店正式落戶北京朝陽合生匯，結合在地文化推出限定周邊，吸引大批粉絲朝聖並創下銷售佳績。",
+      "category": "其他",
+      "analyzed": 1
+    },
+    {
+      "id": 3714,
+      "title": "Mandarin pop idol Jay Chou considers return to One Point Slam at Australian Open | South China Morning Post",
+      "link": "https://www.scmp.com/sport/tennis/article/3378352/mandarin-pop-idol-jay-chou-considers-return-one-point-slam-australian-open",
+      "source": "Tavily (www.scmp.com)",
+      "snippet": "Advertisement\n\n# Mandarin pop idol Jay Chou considers return to One Point Slam at Australian Open\n\n### Taiwanese star lost without hitting the ball at this year’s event and is asking his online followers whether he should play again in January\n\n2-MIN READ2-MIN\n\nListen\n\nSinger Jay Chou has asked his online followers whether he should play at the One Point Slam again next month. Photo: Getty Images [...] Mandarin pop idol Jay Chou has been asked to return to the One Point Slam at the Australian Open, even though he admitted his performance losing in the first round was “embarrassing” earlier this year.\n\nThe Taiwanese star, who lost without hitting the ball, has asked his online followers whether he should play again next month. [...] The innovative sudden-death contest at a sold-out Rod Laver Arena in January pitted 24 professionals led by Carlos Alcaraz, Jannik Sinner, Iga Swiatek and Coco Gauff alongside 24 amateurs and celebrity wild cards.",
+      "published_at": "Wed, 16 Dec 2026 13:00:11 GMT",
+      "collected_at": "2026-12-18 05:49:34",
+      "sentiment": "正面",
+      "sentiment_score": 0.75,
+      "summary": "周杰倫考慮是否受邀重返明年一月的澳洲網球公開賽「One Point Slam」趣味賽事，並向粉絲徵詢意見。",
+      "category": "生活",
+      "analyzed": 1
+    },
+    {
+      "id": 3715,
+      "title": "Jay Chou’s PHANTACi and Converse Celebrate Bubble Tea on New Two-Pack Collab",
+      "link": "https://www.soleretriever.com/news/articles/phantaci-x-converse-bubble-tea-pack-release-date-december-2026",
+      "source": "Tavily (www.soleretriever.com)",
+      "snippet": "# Jay Chou’s PHANTACi and Converse Celebrate Bubble Tea on New Two-Pack Collab\n## Quick Facts\n- The PHANTACi x Converse Bubble Tea Collection is a two-pack of sweet, milky style on the Chuck 70 X and Jack Purcell PDM\n- On both pairs, PHANTACi pours up a mix of brown and tan canvas like a boba base immediately after getting an infusion of oat milk\n- The PHANTACi x Converse Bubble Tea Collection will be released December 17, 2026, at a Shanghai pop-up with PHANTACi, followed by a wider China release on December 19 and a global drop on December 21, 2026 [...] \nSometimes, you blink, and a product is a global cultural phenomenon. Like so many other Asian sweets, bubble tea has evolved over the past couple of decades from a niche beverage in the US to a staple in cities and towns from sea to shining sea. Like bubble tea, Taiwanese singer, actor, and all-around cultural force Jay Chou is a global sensation, and for his clothing label PHANTACi’s latest footwear collab, Chou and team are bringing bubble tea to the sneaker world. [...] \n## PHANTACi x Converse Bubble Tea Collection Release Details\nThe PHANTACi x Converse Bubble Tea Collection will be released December 17, 2026, at a Shanghai pop-up with PHANTACi, followed by a wider China release on December 19 and a global drop on December 21, 2026, through Converse and select retailers in-store and online. Available in unisex sizing, the retail prices are still TBD. To keep up with all the latest Converse collab news and drop info, download the Sole Retriever App.",
+      "published_at": "Sat, 12 Dec 2026 05:00:00 GMT",
+      "collected_at": "2026-12-18 05:49:34",
+      "sentiment": "正面",
+      "sentiment_score": 0.9,
+      "summary": "周杰倫旗下品牌 PHANTACi 與 Converse 合作推出珍珠奶茶主題的全新聯名鞋款，預計於2026年12月全球發售。",
+      "category": "代言",
+      "analyzed": 1
+    },
+    {
+      "id": 3716,
+      "title": "周杰倫太狂！254萬人搶看廣州演唱會 現場民眾強闖圍欄驚動警方、畫面曝光",
+      "link": "https://tw.news.yahoo.com/%E5%91%A8%E6%9D%B0%E5%80%AB%E5%A4%AA%E7%8B%82-254%E8%90%AC%E4%BA%BA%E6%90%B6%E7%9C%8B%E5%BB%A3%E5%B7%9E%E6%BC%94%E5%94%B1%E6%9C%83-%E7%8F%BE%E5%A0%B4%E6%B0%91%E7%9C%BE%E5%BC%B7%E9%97%96%E5%9C%8D%E6%AC%84%E9%A9%9A%E5%8B%95%E8%AD%A6%E6%96%B9-%E7%95%AB%E9%9D%A2%E6%9B%9D%E5%85%89-064800328.html",
+      "source": "Tavily (tw.news.yahoo.com)",
+      "snippet": "# 周杰倫太狂！254萬人搶看廣州演唱會 現場民眾強闖圍欄驚動警方、畫面曝光\n周杰倫暌違10年重返廣州舉辦個人演唱會，首場演出發生多人強行闖入場地的事件，警方已介入處理。圖／右翻攝微博、左翻攝jaychou IG\n\n天王周杰倫（周董）出道26年，魅力絲毫不減！暌違10年重返廣州舉辦個人演唱會的他，昨（4日）晚間在廣州天河體育中心登場，沒想到首場演出就發生多人強行闖入場地的事件，即使現場保全極力阻攔，仍有人成功闖入，驚動當地警方介入處理，相關話題今天持續在微博引發熱議。事實上，周杰倫這次廣州演唱會早在門票開賣前，就吸引超過254萬人登記「想看」，足見他在華語樂壇的驚人號召力。\n\n## 周杰倫演唱會遭多人強闖 目擊者還原現場情況\n\n據中國媒體報導，昨晚有多名網友上傳演唱會現場影片，只見有人強行闖過場地圍欄，現場保全人員見狀立即上前阻攔，仍未能阻止所有闖入者。一名目擊者受訪透露，當時保全人員已全力阻擋，否則恐怕會有更多人闖入。廣州市天河南派出所證實，警方已介入處理，至於實際闖入人數及後續處置情況，目前尚未公布。 [...] 周杰倫此次「嘉年華」世界巡迴演唱會廣州站，於12月4日至6日一連舉辦3場，也是他繼2016年「地表最強」演唱會後，時隔10年再度於廣州舉辦個人演唱會。早在今年9月演唱會官宣時，兩大售票平台累計已有超過254萬人表達觀賞意願。昨晚演唱會散場後，由於周邊人潮眾多，廣州地鐵也針對鄰近場館的部分車站實施人流管制。\n\n周杰倫暌違10年重返廣州舉辦個人演唱會，首場演出發生多人強行闖入場地的事件，警方已介入處理。圖／翻攝微博周杰倫出道26年人氣依舊驚人，日前第8度奪下Spotify最受歡迎台灣歌手及組合冠軍。圖／翻攝jaychou IG\n\n## 出道26年天王地位難撼動 音樂串流平台再奪冠\n\n不只演唱會票房號召力驚人，周杰倫在數位音樂市場的表現同樣亮眼。日前Spotify公布2026年台灣年度音樂榜單，周杰倫第8度拿下最受歡迎台灣歌手及組合冠軍，人氣超狂。此外，Apple Music日前公布2026年中國大陸年度百大熱門歌曲，周杰倫更憑藉〈晴天〉、〈擱淺〉及〈七里香〉一舉包辦榜單前3名，3首歌曲發行至今皆已超過20年。 [...] 自2000年推出首張個人專輯《Jay》正式出道以來，周杰倫縱橫華語樂壇26年，歷經不同世代歌手崛起及音樂市場更迭，依舊能以經典作品及全新創作稱霸排行榜，天王地位至今難以撼動。\n\n周杰倫出道26年人氣依舊驚人，日前第8度奪下Spotify最受歡迎台灣歌手及組合冠軍。圖／翻攝jaychou IG周杰倫出道26年人氣依舊驚人，演唱會所到之處一票難求。圖／翻攝jaychou IG\n\n更多鏡報報導陳淑樺當年有多紅？8歲擊敗成人奪冠　締造台灣首張百萬銷量國語專輯言承旭驚吐錄音室內幕！曾怕阿信不再找他組團　吳建豪台上突哽咽獨家／停工8年宣布復出！張宇罹罕病「僵直性聲音痙攣」控制得宜　出道33年舉辦首場個人巡演　經紀人鬆口證實巴菲特「3人行婚姻」相處模式曝！分居妻託友照顧尪　她熬到60歲才扶正",
+      "published_at": "Sat, 05 Dec 2026 06:48:00 GMT",
+      "collected_at": "2026-12-18 05:49:34",
+      "sentiment": "正面",
+      "sentiment_score": 0.75,
+      "summary": "周杰倫睽違10年重返廣州開唱吸引254萬人搶票，雖發生民眾強闖圍欄插曲但同時也展現其驚人天王氣勢與數位音樂榜單奪冠的好成績。",
+      "category": "演唱會",
+      "analyzed": 1
+    },
+    {
+      "id": 3717,
+      "title": "周杰倫演唱會廣州夫婦代購132張｢內部票｣ 熟人不翼而飛遭騙46萬",
+      "link": "https://www.hk01.com/%E5%A4%A7%E5%9C%8B%E5%B0%8F%E4%BA%8B/60422212/%E5%91%A8%E6%9D%B0%E5%80%AB%E6%BC%94%E5%94%B1%E6%9C%83%E5%BB%A3%E5%B7%9E%E5%A4%AB%E5%A9%A6%E4%BB%A3%E8%B3%BC132%E5%BC%B5-%E5%85%A7%E9%83%A8%E7%A5%A8-%E7%86%9F%E4%BA%BA%E4%B8%8D%E7%BF%BC%E8%80%8C%E9%A3%9B%E9%81%AD%E9%A8%9946%E8%90%AC",
+      "source": "Tavily (www.hk01.com)",
+      "snippet": "# 周杰倫演唱會廣州夫婦代購132張｢內部票｣ 熟人不翼而飛遭騙46萬\n本想以半價購入周杰倫演唱會門票，順便幫親友、同事「搶飛」，沒想到最終連一張門票也未能拿到，更損失逾46萬元（人民幣，下同）。廣東廣州一對夫婦今年8月收到好友消息，聲稱可透過演唱會主辦方的內部渠道，以低於市價一半的價格購入周杰倫廣州演唱會門票。兩人先後為自己及親友訂購共132張門票，惟演唱會臨近，對方卻遲遲未能交出票券，最終更失去聯絡。目前，廣州警方已正式立案偵查。\n\n據廣東廣播電視台《DV現場》12月14日報道，廣州市民彭小姐表示，今年8月，丈夫收到好友陳某的消息，對方自稱是演唱會主辦方，可以市價約一半的價格取得周杰倫廣州演唱會門票。\n\n陳某解釋，有關門票是由主辦方直接提供的「內部票」，未經中間商加價，因此票價便宜。又因為出於對好友的信任，夫婦二人隨即轉帳購票。熱心的夫婦二人還開始幫同事、家人、親戚及朋友代購。訂單愈接愈多，最終累計購買132張門票，涉及金額高達46.77萬元，平均每張門票約3543元。所有款項均透過微信或支付寶直接轉帳，未經任何第三方購票平台。 [...] \n\n## 演唱會臨近仍未出票 好友「人間蒸發」\n然而，隨着演唱會日期愈來愈近，陳某卻始終未能交出門票。面對彭小姐多次催促，對方一再拖延，最終更「人間蒸發」。原本好心幫親友代購門票的夫婦，如今不僅未能取得門票，還要自行墊付親友的票款。\n\n12月5日，彭小姐到當地派出所報案。12月9日，公安機關發出立案通知書，正式立案偵查。\n\n有律師接受內媒採訪時指出，陳某收取大筆門票款項後，既未能安排出票，亦未退還款項，若經調查證實其行為以非法佔有為目的，則可能構成詐騙罪。根據內地《刑法》，詐騙公私財物，數額較大的，可判處3年以下有期徒刑；數額巨大或有其他嚴重情節的，可判處3年以上、10年以下有期徒刑；數額特別巨大或有其他特別嚴重情節的，最高可判處無期徒刑。",
+      "published_at": "Tue, 15 Dec 2026 11:30:23 GMT",
+      "collected_at": "2026-12-18 05:49:34",
+      "sentiment": "負面",
+      "sentiment_score": 0.1,
+      "summary": "廣州一對夫婦因代購周杰倫演唱會「內部票」遭熟人詐騙，損失逾46萬元人民幣，目前警方已立案偵查。",
+      "category": "演唱會",
+      "analyzed": 1
+    },
+    {
+      "id": 3718,
+      "title": "洗錢百億集團栽了...內部教戰守則曝 扮被害人：周杰倫演唱會害的",
+      "link": "https://www.ettoday.net/news/20261217/3290202.htm",
+      "source": "Tavily (www.ettoday.net)",
+      "snippet": "▲▼洗錢博弈集團。（圖／台中地檢署提供）\n\n▲台中一組洗錢博弈集團近日落網，內部教戰守則還要成員面對警察時，推卸給周杰倫演唱會。（圖／台中地檢署提供）\n\n台中地檢署偵破一組以粟男為首的詐欺博弈洗錢水房集團，該集團成立45間人頭公司掩護非法金流，又與詐團合作收取款項，經手金流詐款高達105億。檢警查扣內部教戰守則，教成員如何面對警察，竟要他們回答「可以裝傻說，怎麼會這樣，會不會因為周杰倫演唱會的問題，被拿去當詐騙戶頭」。檢方調查後近日將全案偵結，將14名被告提起公訴。\n\n檢方追查，為首的粟男與黃男2022年起組成水房集團，為通博娛樂城等線上賭博網站代收賭金，並指示旗下成員招募人頭公司負責人，陸續成立45間人頭公司，對外虛構經營網路商城或遊戲點數交易名義，申辦金融帳戶，並且向第三方支付業者申辦代收服務，實際是提供賭客儲值下注。\n\n此外，該集團與詐團合作，收取高達101名被害民眾款項，再透過人頭公司帳戶層層轉交款項，由車手臨櫃或至ATM領取現金，交付至水房據點，截至2026年10月27日遭警查獲為止，共計經手金流高達105億3901萬餘元。 [...] 專案小組清查後發動行動，除了主嫌粟男另案羈押中，拘提13人到案，其中11人遭收押禁見，其餘2人100萬與200萬交保。\n\n▲▼洗錢博弈集團。（圖／台中地檢署提供）\n\n▲▼專案小組在該集團成員住居所查扣大量名牌包與現金。（圖／台中地檢署提供）\n\n▲▼洗錢博弈集團。（圖／台中地檢署提供）\n\n檢方為了徹底剝奪犯罪所得，查扣現場有大量名牌包、名錶以及現金240萬，另外有被告名下房屋6處、車子6輛，加上264個帳戶內的款項，合計查扣1億2000萬元。\n\n特別的是，根據檢警查扣該集團手機畫面顯示，該集團透過「內部教戰守則」指示成員，面對警察時要假裝被害者，要讓員警覺得是麻煩、複雜的詐騙案，再把買賣假金流資料提供給警察，規避人頭帳戶嫌疑，指示成員要按照守則內容依序回答，企圖推卸責任。\n\n不法集團首腦更要成員裝傻「可以說怎麼會這樣，我第一次遇到這種事情，會不會是因為周杰倫演唱會的問題，我們被拿去當詐騙帳戶」等等，讓檢警傻眼。\n\n▲▼洗錢博弈集團。（圖／台中地檢署提供）\n\n▲該集團14人遭起訴。（圖／台中地檢署提供）",
+      "published_at": "Thu, 17 Dec 2026 02:45:00 GMT",
+      "collected_at": "2026-12-18 05:49:34",
+      "sentiment": "中性",
+      "sentiment_score": 0.5,
+      "summary": "洗錢博弈集團遭檢警破獲，內部教戰守則竟叫成員被查獲時推託是因周杰倫演唱會問題被當人頭戶。",
+      "category": "爭議",
+      "analyzed": 1
+    },
+    {
+      "id": 3719,
+      "title": "網笑周董不會寫歌詞！惡搞新歌推出「方文山」版 | 娛樂 | 三立新聞網 SETN.COM",
+      "link": "https://www.setn.com/news/389012",
+      "source": "Tavily (www.setn.com)",
+      "snippet": "# 網笑周董不會寫歌詞！惡搞新歌推出「方文山」版\n2018/06/06 22:06:00\n\n2018/06/06 22:06:23 更新\n\n加入Google首選\n\n請點選打勾將「三立新聞網」為首選來源，在 Google 上查看更多我們的精彩報導\n\n記者許少榛／綜合報導\n\n周杰倫新歌《不愛我就拉倒》一曝光，就引發網友熱烈討論。不少人覺得沒了方文山寫的詞，周董的歌好像少了點味道，甚至有人去拜託方文山趕快來救救杰倫。現在更有網友KUSO出《方文山來不了》的版本，用詞還真的很像方文山本人的作品！\n\nKUSO版《方文山來不了》：「書卷鋪開尋找，伯牙子琪，絕弦千古音繞。」充滿中國風韻味的歌詞，曲子則是周杰倫在上個月推出的新歌《不愛我就拉倒》，但你聽得出哪裡怪怪的嗎？其實這段才是周杰倫寫的正版歌詞。周杰倫新歌《不愛我就拉倒》：「哥練的胸肌，如果你還想靠，好膽你就麥造。」\n\n▼▲網嫌周董新歌歌詞太直白，惡搞推新版本。（圖／翻攝自杰威爾音樂JVR Music） [...] 周杰倫新歌一出，直白的用詞馬上被眾多網友笑翻。網友擔心是不是沒有方文山，周杰倫的歌詞就少了那麼一點內涵，甚至有網友彷彿方文山上身，KUSO出新版叫《方文山來不了》。\n\nKUSO版《方文山來不了》：「方文山來不了，我自己寫。哪怕艱苦難料，你聽，旋律還是那個味道。」對比正版歌詞跟網友KUSO版本，正版《不愛我就拉倒》：「把安全帽戴好，不讓你在愛情路上跌倒。」網友KUSO版本：「天青色煙雨裊，珈藍寺再，聽雨聲等不到。」\n\n▼▲加入中國風韻味的歌詞。（圖／翻攝自杰威爾音樂JVR Music）\n\n怎麼覺得惡搞版的更有周董過去歌曲的味道呢！而方文山今天在北京出席活動，也親自回應要大家別這麼嚴肅。方文山：「我們兩個有針對這個交流，其實沒那麼嚴肅，尤其音樂是通俗文化，通俗文化就是貼近一般人的生活跟休閒。」\n\n▲方文山表示不用太嚴肅，這就是通俗音樂。\n\n即使少了方文山的韻味，但粉絲還是大讚這樣的歌詞反而簡單直接，貼近人心。（整理：實習編輯王世盈）\n\n延伸閱讀\n\n## 7月大愛女驟逝！女星淚：極小棺木難置信\n\n7月大愛女驟逝！女星淚：極小棺木難置信 [...] \n## 穿藏服挨轟配合陸外宣 台網紅刪照再道歉\n1小時前\n\n穿藏服挨轟配合陸外宣　台網紅刪照再道歉\n\n## 田馥甄新專輯遭中國節目抄襲？網全怒了\n\n1小時前\n\n田馥甄新專輯遭中國節目抄襲？網全怒了\n\n## 打臉李博翔 友爆：曾威脅王欣晨父母\n\n2小時前\n\n打臉李博翔　友爆：曾威脅王欣晨父母\n\n## 20歲男星玩多P拍片散播被捕 公司認解約\n\n2小時前\n\n20歲男星玩多P拍片散播被捕　公司認解約\n\n## 爆演藝圈黑幕 王俐人跟王少偉曖昧被換角\n\n2小時前\n\n爆演藝圈黑幕　王俐人跟王少偉曖昧被換角\n\n其他人也在看",
+      "published_at": "Wed, 06 Jun 2018 22:06:00 GMT",
+      "collected_at": "2026-12-18 05:49:34",
+      "sentiment": "中性",
+      "sentiment_score": 0.5,
+      "summary": "周杰倫新歌《不愛我就拉倒》歌詞因太直白遭網友惡搞KUSO填詞，方文山則回應表示音樂屬於通俗文化不用太嚴肅。",
+      "category": "新歌",
+      "analyzed": 1
+    },
     {
       "id": 3708,
       "title": "太陽之子 - 나무위키",
@@ -434,136 +554,31 @@
       "summary": "文章探討周杰倫不再擔任《中國好聲音》導師的原因，主要指向節目組安排選手當面演唱涉嫌抄襲其作品的歌曲，引發爭議與不滿。",
       "category": "爭議",
       "analyzed": 1
-    },
-    {
-      "id": 3693,
-      "title": "Before you continue to YouTube",
-      "link": "https://m.youtube.com/playlist?list=PL-1QOGjrd-33S5ti_o4QJ3H4L_16MGexc",
-      "source": "Tavily (m.youtube.com)",
-      "snippet": "- EnglishUnited States\n- Čeština\n- Deutsch\n- English\n- Español\n- Français\n- Italiano\n- All languages\n- Afrikaans\n- azərbaycan\n- bosanski\n- català\n- Čeština\n- Cymraeg\n- Dansk\n- Deutsch\n- eesti\n- EnglishUnited Kingdom\n- EspañolEspaña\n- EspañolLatinoamérica\n- euskara\n- Filipino\n- FrançaisCanada\n- FrançaisFrance\n- Gaeilge\n- galego\n- Hrvatski\n- Indonesia\n- isiZulu\n- íslenska\n- Italiano\n- Kiswahili\n- latviešu\n- lietuvių\n- magyar\n- Melayu\n- Nederlands\n- norsk\n- o‘zbek\n- polski\n- PortuguêsBrasil [...] \n- PortuguêsPortugal\n- română\n- shqip\n- Slovenčina\n- slovenščina\n- srpski (latinica)\n- Suomi\n- Svenska\n- Tiếng Việt\n- Türkçe\n- Ελληνικά\n- беларуская\n- български\n- кыргызча\n- қазақ тілі\n- македонски\n- монгол\n- Русский\n- српски\n- Українська\n- ქართული\n- հայերեն\n- עברית\n- اردو\n- العربية\n- فارسی\n- አማርኛ\n- नेपाली\n- मराठी\n- हिन्दी\n- অসমীয়া\n- বাংলা\n- ਪੰਜਾਬੀ\n- ગુજરાતી\n- ଓଡ଼ିଆ\n- தமிழ்\n- తెలుగు\n- ಕನ್ನಡ\n- മലയാളം\n- සිංහල\n- ไทย\n- ລາວ\n- မြန်မာ\n- ខ្មែរ\n- 한국어\n- 日本語\n- 简体中文\n- 繁體中文\n- 繁體中文香港 [...] \n\n# Before you continue to YouTube\nWe use cookies and data, including IP addresses, to\n- Deliver and maintain Google services\n- Track outages and protect against spam, fraud, and abuse\n- Measure audience engagement and site statistics to understand how our services are used and enhance the quality of those services\nIf you choose to “Accept all,” we will also use cookies and data, including IP addresses, to",
-      "published_at": "Mon, 07 Dec 2026 18:00:00 GMT",
-      "collected_at": "2026-12-12 15:01:18",
-      "sentiment": "中性",
-      "sentiment_score": 0.5,
-      "summary": "此內容為YouTube的Cookie與隱私權同意頁面，與周杰倫無實質關聯。",
-      "category": "其他",
-      "analyzed": 1
-    },
-    {
-      "id": 3681,
-      "title": "周杰倫專輯介紹 太陽之子 | TikTok",
-      "link": "https://www.tiktok.com/discover/%E5%91%A8%E6%9D%B0%E5%80%AB%E5%B0%88%E8%BC%AF%E4%BB%8B%E7%B4%B9-%E5%A4%AA%E9%99%BD%E4%B9%8B%E5%AD%90?lang=uz",
-      "source": "Tavily (www.tiktok.com)",
-      "snippet": "# 周杰倫專輯介紹 太陽之子\n## TikTokda 周杰倫專輯介紹 太陽之子ga oid videolar bilan tanishing.\nJay Chou's Latest MV from his 'Children of the Sun' Album, 'Aegean Sea' is out now! Filmed in Santorini, the blend of blue and white architecture along with sunset waves is truly a breathtaking sight to see! 周杰伦全新专辑《太阳之子》第四支MV《爱琴海》正式上线！✨ 取景于希腊圣托里尼，蓝白建筑与落日海浪交织，每一帧都美到窒息🌊🌅 #JAYCHOU #周杰伦 #ChildrenOfTheSun #AegeanSea #爱琴海 周杰伦《爱琴海》MV发布，惊艳视觉盛宴. 周杰伦全新MV《爱琴海》已上线，带来西方建筑与美丽海景的震撼视觉体验。快来观看！#JAYCHOU.\n\nImage 8 Universal Music SG Regional 💙45.3K [...] Image 9: 60 Likes, 1 Comments. TikTok video from MelodyTV (@melodytv_fanmade): 周杰伦在墨尔本演唱会演绎《说不出来的我称之为感觉》片段与《太阳之子》元素，现场氛围、歌迷反应与曲目亮点。 60\n\n「说不出来的 我称之为感觉」 #周杰伦 #周杰伦墨尔本演唱会 #太阳之子 #musicmandarin #chinesesong 周杰伦《说不出来的我称之为感觉》墨尔本演唱会片段. 周杰伦在墨尔本演唱会演绎《说不出来的我称之为感觉》片段与《太阳之子》元素，现场氛围、歌迷反应与曲目亮点。\n\nImage 10 MelodyTV2460\n\nImage 11: 11 Likes, 0 Comments. TikTok video from ChingWen (@chingwen1995): 體驗周杰倫的新專輯《太陽之子》，充滿質感的設計和超多帥照，快來感受音樂的魅力！ 11 [...] Image 31: 130 Likes, 0 Comments. TikTok video from Feizhen新星 (@chinafeizhen): 现场回忆：张学友如何在香港雨中为周杰伦赐名“太阳之子”，并谈到演唱会与新专辑《太阳之下》的关系。 130\n\n周杰伦演唱会现场解读新专辑《太阳之下》「太阳之子」是歌神张学友对周杰伦的暗称与认证。这个称号来源于2023年5月，周杰伦在香港举行嘉年华演唱会期间遇到几天大雨 周杰伦演唱会解读新专辑《太阳之下》与“太阳之子”称号. 现场回忆：张学友如何在香港雨中为周杰伦赐名“太阳之子”，并谈到演唱会与新专辑《太阳之下》的关系。#周杰伦.\n\nImage 32 Feizhen新星9927",
-      "published_at": "Mon, 30 Nov 2026 00:00:00 GMT",
-      "collected_at": "2026-12-11 15:39:24",
-      "sentiment": "正面",
-      "sentiment_score": 0.9,
-      "summary": "周杰倫新專輯《太陽之子》的MV《愛琴海》正式上線並取景希臘聖托里尼，同時結合墨爾本演唱會精彩片段與張學友賜名故事，引發粉絲熱烈討論。",
-      "category": "新歌",
-      "analyzed": 1
-    },
-    {
-      "id": 3682,
-      "title": "太阳之子专辑平装版和精装版什么区别",
-      "link": "https://www.douyin.com/shipin/7621752393885206570",
-      "source": "Tavily (www.douyin.com)",
-      "snippet": "啊啊啊啊啊啊 啊 啊啊啊啊啊啊啊啊 啊 啊啊啊 啊 啊。 如果你不停向天纵时， 就不说话，就向天 许如果你不停向天纵， 就不说话，就向天 纵。你的娘子娘子却 又这样留在那里，在双窗外的西边 哭娘子啦啦啦啦啦啦 啦是相当 好比这一层浪漫的。 oh oh oh oh oh oh oh oh oh oh oh oh oh oh oh oh oh oh oh oh oh oh oh oh oh oh oh oh oh oh oh oh oh oh。\n\ncctv 开箱只为分享好音乐嗨，你好，我是张扬，在我手上拿到的是太阳之子周杰伦的精装版本，这个版本呢，是要据新外星的制作啊， 前两天的时候有收到新外星的周小生周总给我发来的这张卡片和张 cd， 所以 我们第一时间就和你来分享。在上面他有说到，新外星创立至今已经有二十九载，发行的唱片是我们始终坚持的事情，行业已经变迁，我们始终是认为唱片是我们真正拥有音乐的唯一方式。 今年是华语流行金曲天王周杰伦，在他出道二十六年之际，发行了第十六张个人专辑太阳之子，他的作品链接我们之间的时空与记忆，难得而珍贵。 [...] 今天开箱一下这个我们杰伦的新专辑，太阳之子的台版，唯一精装版只有一个版本，跟最伟大的作品一样，这是预购单。 然后嗯，来自于五大唱片周杰伦、太阳之子、 children of the sun， 嗯，这个专辑的概念和包装其实跟尾座的 台版为一版有点像啊，背面也是一个类似于信封的样子。然后嗯，前面是一个太阳的造型，中间是杰伦的这张专辑主画面， 然后通过他这个字体就能看出来是台板。我们一起来拆一下，这里面有声音啊，感觉是可能里面有一些小东西，此前肯定很多小伙伴已经拆过了， 我比较懒，这个视频拖到现在才拍。嗯，打开以后这个这一圈，这个里面的画面纹路有点像那种巴黎圣母院的那种玻璃， 是不是有点像？能感觉到吗？能看出来这个色彩吗？然后我们打开 背后是一些歌名，然后一些专辑的信息。嗯，怎么判断台版呢？一个是看他的字体是繁体字，还有一个就是啊，这边有台湾，打开专辑， 打开专辑，嗯，这边有一个 children of the sun 的 英文，其他的就没有了。 [...] 我手上这张呢，就是内地精装版的太阳之子，大家应该早就收到了，今天的重点呢，不是开箱，因为他和我前面开过台版几乎是相同的内容啊，没有什么新鲜的。我想说的是什么呢？这次的内地版大家都认为超越了台版，真的是破天荒的第一次啊。 其实这次的超越呢，不是说在规格上，前面的几张专辑已经做到了土味格，这次呢主要超越在了细节上， 首先呢就是它的包装，不是用气泡膜直接裹上，放箱子里定制了专用的泡沫。再说专辑里面啊，同样的规格，内地版这样摇晃是没有声音的，因为里面放了一个泡沫来填充这些细节呢，真的是完胜彩版啊，很多新入坑的朋友可能理解不了这种感觉， 在当年啊，别说这种细节，内地版可以做到同规格都很难。这个呢是内地的瓶装版，特别做，这个是台湾的瓶装版， 这个呢是内地的十年徽章，这个是台版的十年徽章。从那个年代过来的朋友呢，可能会懂我的心情啊，我相信呢，咱们不管是 cd 呢，还有是什么其他东西都会越来越好，甚至会超越我们现在认为别人更好的一些。\n\nhello， 大家好，周杰伦太阳之子的精装版今天终于收到了哦，是厚厚的这枚一本的，之前呢我也拆过了我们的瓶装版，那我们今天就看看精装版跟我们的瓶装版有什么区别。",
-      "published_at": "Wed, 18 Nov 2026 00:00:00 GMT",
-      "collected_at": "2026-12-11 15:39:24",
-      "sentiment": "正面",
-      "sentiment_score": 0.9,
-      "summary": "分析周杰伦第16张个人专辑《太阳之子》平装版与精装版及台版与内地版的差异，赞赏内地版在细节和包装上的用心超越。",
-      "category": "新歌",
-      "analyzed": 1
-    },
-    {
-      "id": 3683,
-      "title": "Jay Chou 周杰倫 on Instagram: \"Day2 ☀️🤘🏻🎸 Wherever I go, the sun follows. #太陽之子\"",
-      "link": "https://www.instagram.com/p/DgmJL-hk9VK",
-      "source": "Tavily (www.instagram.com)",
-      "snippet": "# Jay Chou 周杰倫 on Instagram: \"Day2 ☀️🤘🏻🎸 Wherever I go, the sun follows. #太陽之子\"\nDay2 ☀️🤘🏻🎸 Wherever I go, the sun follows. \n#太陽之子\n\n[Image: Photo by Jay Chou 周杰倫 on December 05, 2026. May be an image of text.]\n\n[Image: Photo by Jay Chou 周杰倫 on December 05, 2026. May be an image of costume, concert and text.]\n\n[Image: Photo by Jay Chou 周杰倫 on December 05, 2026. May be an image of concert and text.] [...] [Image: Photo by Jay Chou 周杰倫 on December 05, 2026. May be an image of one or more people, bangs, concert and text.]\n\n[Image: Photo by Jay Chou 周杰倫 on December 05, 2026. May be an image of one or more people, bangs, top, bolo tie, concert and text.]\n\n[Image: Photo by Jay Chou 周杰倫 on December 05, 2026. May be an image of concert and text.] [...] \n- Author: @jaychou (Jay Chou 周杰倫) (verified)\n- Posted: 2026-12-06T05:50:44+00:00\n- Type: carousel_container\n- Hashtags: #太陽之子\n- Likes: 23740\n- Comments: 289\n- Slides: 5",
-      "published_at": "Sun, 06 Dec 2026 05:50:44 GMT",
-      "collected_at": "2026-12-11 15:39:24",
-      "sentiment": "正面",
-      "sentiment_score": 0.9,
-      "summary": "周杰倫在社群媒體分享演唱會第2天的陽光好心情，自封為「太陽之子」。",
-      "category": "演唱會",
-      "analyzed": 1
-    },
-    {
-      "id": 3684,
-      "title": "周杰倫-太陽之子 - YouTube",
-      "link": "https://m.youtube.com/playlist?list=PLsg9gOJRoTdKD-HokvY7wUcVL51iY_3WX",
-      "source": "Tavily (m.youtube.com)",
-      "snippet": "About Press Copyright Contact us Creators Advertise Developers Terms Privacy Policy & Safety How YouTube works Test new features © 2026 Google LLC 周杰倫-太陽之子 - YouTube",
-      "published_at": "2026-12-11T15:39:07.046Z",
-      "collected_at": "2026-12-11 15:39:24",
-      "sentiment": "中性",
-      "sentiment_score": 0.5,
-      "summary": "YouTube上關於周杰倫歌曲太陽之子的網頁資訊",
-      "category": "其他",
-      "analyzed": 1
-    },
-    {
-      "id": 3685,
-      "title": "Jay Chou Concept Stock and G-DRAGON's Agency Upgrade Partnership to Jointly Develop AI and Robotics Products",
-      "link": "https://finance.yahoo.com/technology/ai/articles/jay-chou-concept-stock-g-010700515.html",
-      "source": "Tavily (finance.yahoo.com)",
-      "snippet": "# Jay Chou Concept Stock and G-DRAGON's Agency Upgrade Partnership to Jointly Develop AI and Robotics Products\nBuilding on their existing collaboration in concerts, exhibitions, artist IP and derivative products, the two parties will expand into global robot entertainment and AI robotics, focusing on robot parks, robot tours, and the joint development of AI trendy toys and companion robots for the Chinese, Korean and global markets.\n\nThe signing ceremony featured a robot fashion show and dance performance jointly presented by the two parties and UNITREE, set to classic BIGBANG tracks. [...] Founded in 2017 and listed on the Main Board of the Hong Kong Stock Exchange in July 2023, Star Plus Legend focuses on IP creation and operation. Known as the \"Jay Chou concept stock\", it has developed the CHOUCHOU IP around Jay Chou and produced his first outdoor reality show, J-Style Trip, which has aired for three seasons. The Company has also partnered with UNITREE to develop consumer-grade robots with strong IP attributes.\n\nFrom \"IP Collaboration\" to \"IP × Technology\" [...] In November 2025, Star Plus Legend subscribed, through an industrial fund, for no more than 7% of Galaxy's issued share capital, becoming a strategic shareholder. The cooperation initially covered concerts featuring Galaxy artists, large-scale themed exhibitions, and artist IP and derivative products. The new MOU builds on this relationship, extending cooperation into AI- and embodied AI-driven product and scenario development.",
-      "published_at": "Tue, 17 Nov 2026 01:07:00 GMT",
-      "collected_at": "2026-12-11 15:39:24",
-      "sentiment": "正面",
-      "sentiment_score": 0.9,
-      "summary": "周杰倫概念股巨星傳奇與GD經紀公司升級戰略合作，將共同開發AI與機器人娛樂產品。",
-      "category": "代言",
-      "analyzed": 1
-    },
-    {
-      "id": 3686,
-      "title": "周杰倫嘉年華2026世界巡迴演唱會 中國全場次 | EventGo - 台灣活動探索平台",
-      "link": "https://eventgo.tw/event/0d1382f8-43ce-4d99-a398-a075551b391b",
-      "source": "Tavily (eventgo.tw)",
-      "snippet": "🎵音樂免費\n\n# 周杰倫嘉年華2026世界巡迴演唱會 中國全場次\n\n標題有誤？\n\n## 活動介紹\n\n周杰倫嘉年華2026世界巡迴演唱會 中國全場次\n\n#### 活動簡介\n\n藝人：周杰倫將於青島舉辦演唱會，演出日期涵蓋 2026 年 9 月至 12 月。\n\n#### 時間與地點\n\n時間：2026-09-24, 2026-09-25, 2026-09-26, 2026-10-03, 2026-10-04, 2026-10-05, 2026-12-04, 2026-12-05, 2026-12-06, 2026-12-18, 2026-12-19, 2026-12-20\n\n場地：青島\n\n#### 費用與報名\n\n票價：0\n\n取票公告：開演前五天開放取票 ( 電子票券 )\n\n售票系統：大麥網，貓眼   XX : COSMOS   IN 高雄\n\nBIGBANG 2026~2027  WORLD TOUR  IN 高雄\n\n音樂",
-      "published_at": "Mon, 16 Nov 2026 00:00:00 GMT",
-      "collected_at": "2026-12-11 15:39:24",
-      "sentiment": "正面",
-      "sentiment_score": 0.8,
-      "summary": "周杰倫將於2026年9月至12月在青島舉辦多場嘉年華世界巡迴演唱會。",
-      "category": "演唱會",
-      "analyzed": 1
-    },
-    {
-      "id": 3687,
-      "title": "Danny Koo 許佳麟 on Facebook: \"新歌來了～～周杰倫【前世情人】…这首歌超级喜欢…由於太新，所以沒伴奏⋯自己重編cover⋯雖然不比周杰倫好聽，不過還是希望你們會喜歡⋯ 哈哈 YOUTUBE：https://youtu.be/ufve…\"",
-      "link": "https://www.facebook.com/DannyAhboy/videos/%E6%96%B0%E6%AD%8C%E4%BE%86%E4%BA%86-%E5%91%A8%E6%9D%B0%E5%80%AB%E5%89%8D%E4%B8%96%E6%83%85%E4%BA%BA%E8%BF%99%E9%A6%96%E6%AD%8C%E8%B6%85%E7%BA%A7%E5%96%9C%E6%AC%A2%E7%94%B1%E6%96%BC%E5%A4%AA%E6%96%B0%E6%89%80%E4%BB%A5%E6%B2%92%E4%BC%B4%E5%A5%8F-%E8%87%AA%E5%B7%B1%E9%87%8D%E7%B7%A8cover-%E9%9B%96%E7%84%B6%E4%B8%8D%E6%AF%94%E5%91%A8%E6%9D%B0%E5%80%AB%E5%A5%BD%E8%81%BD%E4%B8%8D%E9%81%8E%E9%82%84%E6%98%AF%E5%B8%8C%E6%9C%9B%E4%BD%A0%E5%80%91%E6%9C%83%E5%96%9C%E6%AD%A1-%E5%93%88%E5%93%88-youtube/10154220699239889",
-      "source": "Tavily (www.facebook.com)",
-      "snippet": "# Danny Koo 許佳麟 on Facebook: \"新歌來了～～周杰倫【前世情人】…这首歌超级喜欢…由於太新，所以沒伴奏⋯自己重編cover⋯雖然不比周杰倫好聽，不過還是希望你們會喜歡⋯ 哈哈 YOUTUBE：\n新歌來了～～周杰倫【前世情人】…这首歌超级喜欢…由於太新，所以沒伴奏⋯自己重編cover⋯雖然不比周杰倫好聽，不過還是希望你們會喜歡⋯ 哈哈\nYOUTUBE：\n- Author: Danny Koo 許佳麟\n- Posted: 2016-06-06T10:10:55+00:00\n- Links: \n- Reactions: 8931\n- Comment count: 83\n- Privacy: Public\n## Comments\n- 晨羽: 呂維謙 好聽💕💕💕\n- Zong Wei: 杰迷在此✌\n- 王薏涵: 很喜歡這首,對Jay自己來說意義也很大,good!\n- Karlok Low: 把你和周杰伦的勇气播超好听 [...] \n- 劉心: 真的真的好喜歡❤️\n- Yu Ting Hsueh: Good ~like󾌲\n- 王鹏煌: 谁要mp3 跟我说\n- Sally Daisy Chong: 唱的非常的好，杰倫聽到一定也說好聽的󾮞󾮞󾮞󾮗󾮗󾮗\n- Lee Pui Yee: Danny, 6/8/16 会去杰伦演唱会吗？ 真希望巧遇你 󾌪 加油加油，你的cover 很棒！！\n- Lau Yuet Yu: 󾬓󾬓󾬓\n- Stephnie Ng: 我也很喜欢周杰伦！\n- Shan Chow: 好❤️聽\n- Cristine Cai: 好赞！好好听\n- 張綠綠: 超強󾮗🏻󾌲󾮞🏻\n- 劉伊珊: 好好聽喔~Thomaz Yang Liu Lucas Liu Liu\n- JanLin Yeh: 󾮗🏻󾮗🏻\n- 陳國榮: 为什么哥你不唱假音的!\n- Yiyi Purple: 你真的好強！這首歌超新！很棒~ [...] \n- 鄭曉君: 謝宏偉如何\n- 楊春春: 真快。。厲害了\n- 周庭: 陳小以 ❤️\n- Aurora Jiaqi Guo: Hao ting ei!\n- Pinky Lee: 好听 加油\n- Khua Ching Wee: 超級棒\n- John Tea: 唱得不錯啊！給你讚！󾮗󾮗󾮗󾮗\n- Alycia Yenci: 好好听\n- 鄭佩玲: 終於有人\n- 賴暄蓉: <3 ~~哇~好棒\n- 張慈恩: 殷如萱 不錯聽󾮗\n- 陳珺哥: 好好聽，有你的味道󾬐\n- 王婕蓁: 啊啊啊超喜歡\n- 哈小潔: 游晴子 他唱的好好聽󾌧\n- Iris Lim: 好听󾮞\n- Wei Choon: 那個字應該是讀晝夜(Zhou Ye)吧，書和晝是有一些差別的喔，蠻好聽的，Rap強！\n- Yuting Wei: 好好聽󾌧\n- 越香: 超好聽\n- 林佳縈: 劉豪󾆝‍󾆞‍󾆜‍󾆛\n- YiFong Goh: 好听",
-      "published_at": "Mon, 06 Jun 2016 10:10:55 GMT",
-      "collected_at": "2026-12-11 15:39:24",
-      "sentiment": "正面",
-      "sentiment_score": 0.95,
-      "summary": "歌手許佳麟翻唱周杰倫新歌《前世情人》獲得粉絲與網友的一致好評與喜愛。",
-      "category": "新歌",
-      "analyzed": 1
     }
   ],
   "latestReport": {
-    "id": 268,
-    "report_date": "2026-12-17",
-    "total_articles": 4,
-    "positive_count": 2,
-    "negative_count": 1,
-    "neutral_count": 1,
-    "daily_summary": "今日周杰倫焦點包括新專輯《太陽之子》推出與高額周邊引發討論，並公布2027年馬來西亞與武漢等地「嘉年華II」世界巡迴演唱會。此外，廣州演唱會發生粉絲強闖場地事件，警方緊急介入；而他針對紐約華裔廚師遇害案罕見發聲，心碎呼應21年前舊作《紐約地鐵》，引發外界高度關注。",
-    "key_events": [
-      "新專輯太陽之子發行",
-      "官宣2027巡迴演唱會",
-      "關切華裔廚師命案"
-    ],
-    "created_at": "2026-12-17 06:28:49"
+    "id": 269,
+    "report_date": "2026-12-18",
+    "total_articles": 8,
+    "positive_count": 4,
+    "negative_count": 2,
+    "neutral_count": 2,
+    "daily_summary": "今日共搜集 50 篇周杰倫相關新聞。",
+    "key_events": "王子邱勝翊搬離昆凌豪宅 傳周杰倫態度成關鍵 - 星島日報、巨星入京 周杰倫IP旗艦店落戶北京 - 財經 - 香港文匯報、Mandarin pop idol Jay Chou considers return to One Point Slam at Australian Open | South China Morning Post",
+    "created_at": "2026-12-18 05:50:14"
   },
   "recentReports": [
+    {
+      "id": 269,
+      "report_date": "2026-12-18",
+      "total_articles": 8,
+      "positive_count": 4,
+      "negative_count": 2,
+      "neutral_count": 2,
+      "daily_summary": "今日共搜集 50 篇周杰倫相關新聞。",
+      "key_events": "王子邱勝翊搬離昆凌豪宅 傳周杰倫態度成關鍵 - 星島日報、巨星入京 周杰倫IP旗艦店落戶北京 - 財經 - 香港文匯報、Mandarin pop idol Jay Chou considers return to One Point Slam at Australian Open | South China Morning Post",
+      "created_at": "2026-12-18 05:50:14"
+    },
     {
       "id": 268,
       "report_date": "2026-12-17",
@@ -641,17 +656,6 @@
       "daily_summary": "今日共搜集 50 篇周杰倫相關新聞。",
       "key_events": "#周杰伦 《#太阳之子 》MV公开，拍摄过程像一部大片，创下单支MV最高成本#周杰伦新歌 #周杰伦太阳之子MV、鄭嘉嘉 on Facebook: \"周杰倫最新專輯首刷預購版降價求有緣人 和特製畫 因舊疾又復發 右膝ACL PCL recon少MCL半月板鈣化 骨刺 脊椎側彎 左膝ACL torn 半月板損傷 專輯只要700含運 畫因被惡意拒收只要…\"、售 二手(有使用痕跡) 周杰倫專輯 2010年版 跨時代 3D鐵盒版(CD+DVD) $500 可開賣便貨+38",
       "created_at": "2026-12-12 15:01:47"
-    },
-    {
-      "id": 262,
-      "report_date": "2026-12-11",
-      "total_articles": 8,
-      "positive_count": 6,
-      "negative_count": 0,
-      "neutral_count": 2,
-      "daily_summary": "今日共搜集 50 篇周杰倫相關新聞。",
-      "key_events": "周杰倫專輯介紹 太陽之子 | TikTok、太阳之子专辑平装版和精装版什么区别、Jay Chou 周杰倫 on Instagram: \"Day2 ☀️🤘🏻🎸 Wherever I go, the sun follows. #太陽之子\"",
-      "created_at": "2026-12-11 15:40:23"
     }
   ]
 }
