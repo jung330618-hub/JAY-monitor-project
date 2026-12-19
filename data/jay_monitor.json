@@ -37794,11 +37794,11 @@
       "snippet": "OPPO官方正式宣布：地表最強小公舉【周杰倫Jay Chou】成R11最新代言人！ (125006)  Cool3c",
       "published_at": "2017-06-01T07:00:00.000Z",
       "collected_at": "2026-11-12 07:37:14",
-      "sentiment": null,
-      "sentiment_score": null,
-      "summary": null,
-      "category": null,
-      "analyzed": 0
+      "sentiment": "正面",
+      "sentiment_score": 0.9,
+      "summary": "OPPO官方正式宣布周杰倫成為R11手機的最新代言人。",
+      "category": "代言",
+      "analyzed": 1
     },
     {
       "id": 2701,
@@ -37808,11 +37808,11 @@
       "snippet": "周杰倫 (Jay Chou)新歌《聖誕星》｜歌詞＋新歌試聽＋MV  新假期",
       "published_at": "2024-01-20T08:00:00.000Z",
       "collected_at": "2026-11-12 07:37:14",
-      "sentiment": null,
-      "sentiment_score": null,
-      "summary": null,
-      "category": null,
-      "analyzed": 0
+      "sentiment": "正面",
+      "sentiment_score": 0.8,
+      "summary": "周杰倫推出新歌《聖誕星》，引發媒體報導與歌迷關注。",
+      "category": "新歌",
+      "analyzed": 1
     },
     {
       "id": 2702,
@@ -37822,11 +37822,11 @@
       "snippet": "周杰倫成為 Kaspersky 亞太區代言人 #jay chou (57506)  Cool3c",
       "published_at": "2012-04-05T07:00:00.000Z",
       "collected_at": "2026-11-12 07:37:14",
-      "sentiment": null,
-      "sentiment_score": null,
-      "summary": null,
-      "category": null,
-      "analyzed": 0
+      "sentiment": "正面",
+      "sentiment_score": 0.8,
+      "summary": "周杰倫正式成為資訊安全品牌 Kaspersky 亞太區代言人。",
+      "category": "代言",
+      "analyzed": 1
     },
     {
       "id": 2703,
@@ -37836,11 +37836,11 @@
       "snippet": "Jay Chou just released a new ‘Christmas Star’ track for the holidays  Lifestyle Asia Hong Kong",
       "published_at": "2023-12-27T08:00:00.000Z",
       "collected_at": "2026-11-12 07:37:14",
-      "sentiment": null,
-      "sentiment_score": null,
-      "summary": null,
-      "category": null,
-      "analyzed": 0
+      "sentiment": "正面",
+      "sentiment_score": 0.9,
+      "summary": "周杰倫為歡慶假期推出了全新單曲《Christmas Star》。",
+      "category": "新歌",
+      "analyzed": 1
     },
     {
       "id": 2704,
@@ -37850,11 +37850,11 @@
       "snippet": "Jay Chou Enters Japanese Café, Gets Mistaken For A Yakuza Boss  Gempak",
       "published_at": "2019-09-04T07:00:00.000Z",
       "collected_at": "2026-11-12 07:37:14",
-      "sentiment": null,
-      "sentiment_score": null,
-      "summary": null,
-      "category": null,
-      "analyzed": 0
+      "sentiment": "正面",
+      "sentiment_score": 0.7,
+      "summary": "周杰倫在日本咖啡廳時，其造型與氣場意外被誤認為是日本黑道老大，引發趣聞。",
+      "category": "生活",
+      "analyzed": 1
     },
     {
       "id": 2705,
@@ -37864,11 +37864,11 @@
       "snippet": "周杰倫演唱會2026廣州｜門票攻略＋購票連結＋座位表  HK01",
       "published_at": "2026-10-21T07:00:00.000Z",
       "collected_at": "2026-11-12 07:37:14",
-      "sentiment": null,
-      "sentiment_score": null,
-      "summary": null,
-      "category": null,
-      "analyzed": 0
+      "sentiment": "正面",
+      "sentiment_score": 0.8,
+      "summary": "HK01報導周杰倫2026年廣州演唱會的門票攻略、購票連結與座位表資訊。",
+      "category": "演唱會",
+      "analyzed": 1
     },
     {
       "id": 2706,
@@ -37878,11 +37878,11 @@
       "snippet": "影／周杰倫演唱會唱《女兒殿下》！「我美嗎女士」化身超萌小監工  FTNN 新聞網",
       "published_at": "2026-10-21T07:00:00.000Z",
       "collected_at": "2026-11-12 07:37:14",
-      "sentiment": null,
-      "sentiment_score": null,
-      "summary": null,
-      "category": null,
-      "analyzed": 0
+      "sentiment": "正面",
+      "sentiment_score": 0.9,
+      "summary": "周杰倫演唱會上演唱《女兒殿下》，可愛互動與溫馨氛圍展現超萌父愛。",
+      "category": "演唱會",
+      "analyzed": 1
     },
     {
       "id": 2707,
@@ -37892,11 +37892,11 @@
       "snippet": "影／周杰倫演唱會遇74歲歌迷阿嬤！她調皮喊「聽你的歌長大的」全場笑翻ＸＤ  FTNN 新聞網",
       "published_at": "2026-09-30T07:00:00.000Z",
       "collected_at": "2026-11-12 07:37:14",
-      "sentiment": null,
-      "sentiment_score": null,
-      "summary": null,
-      "category": null,
-      "analyzed": 0
+      "sentiment": "正面",
+      "sentiment_score": 0.9,
+      "summary": "周杰倫演唱會上遇到74歲阿嬤歌迷調皮喊「聽你的歌長大的」，引全場笑翻，互動溫馨歡樂。",
+      "category": "演唱會",
+      "analyzed": 1
     },
     {
       "id": 2708,
@@ -37906,11 +37906,11 @@
       "snippet": "等了半年...周杰倫演唱會真的來了！　4月正式起跑「首站地點曝光」  ETtoday星光雲| ETtoday新聞雲",
       "published_at": "2026-02-13T08:00:00.000Z",
       "collected_at": "2026-11-12 07:37:14",
-      "sentiment": null,
-      "sentiment_score": null,
-      "summary": null,
-      "category": null,
-      "analyzed": 0
+      "sentiment": "正面",
+      "sentiment_score": 0.9,
+      "summary": "周杰倫演唱會確定於4月正式起跑並曝光首站地點，讓粉絲相當期待。",
+      "category": "演唱會",
+      "analyzed": 1
     },
     {
       "id": 2709,
@@ -37920,11 +37920,11 @@
       "snippet": "周杰倫演唱會清票時間曝光！ 拓元售票公布最後搶票機會  風傳媒",
       "published_at": "2024-10-23T07:00:00.000Z",
       "collected_at": "2026-11-12 07:37:14",
-      "sentiment": null,
-      "sentiment_score": null,
-      "summary": null,
-      "category": null,
-      "analyzed": 0
+      "sentiment": "正面",
+      "sentiment_score": 0.8,
+      "summary": "周杰倫演唱會釋出清票時間，提供歌迷最後的搶票機會。",
+      "category": "演唱會",
+      "analyzed": 1
     },
     {
       "id": 2710,
@@ -37934,11 +37934,11 @@
       "snippet": "準備搶票！周杰倫2024大巨蛋演唱會「搶票時間、門票價錢、座位圖」一次看  Harper's BAZAAR",
       "published_at": "2024-12-05T08:00:00.000Z",
       "collected_at": "2026-11-12 07:37:14",
-      "sentiment": null,
-      "sentiment_score": null,
-      "summary": null,
-      "category": null,
-      "analyzed": 0
+      "sentiment": "中性",
+      "sentiment_score": 0.6,
+      "summary": "準備搶票！周杰倫2024大巨蛋演唱會「搶票時間、門票價錢、座位圖」一次看 - Harper's BAZAAR",
+      "category": "演唱會",
+      "analyzed": 1
     },
     {
       "id": 2711,
@@ -37948,11 +37948,11 @@
       "snippet": "周杰倫演唱會不強制實名制…她曝「3大原因」讓黃牛猖獗！怒籲文化部提解法： 歌迷不是韭菜  風傳媒",
       "published_at": "2024-10-24T07:00:00.000Z",
       "collected_at": "2026-11-12 07:37:14",
-      "sentiment": null,
-      "sentiment_score": null,
-      "summary": null,
-      "category": null,
-      "analyzed": 0
+      "sentiment": "中性",
+      "sentiment_score": 0.6,
+      "summary": "周杰倫演唱會不強制實名制…她曝「3大原因」讓黃牛猖獗！怒籲文化部提解法： 歌迷不是韭菜 - 風傳媒",
+      "category": "演唱會",
+      "analyzed": 1
     },
     {
       "id": 2712,
@@ -37962,11 +37962,11 @@
       "snippet": "周杰倫演唱會「3小時全都錄」免費觀看 杰威爾出手了：切勿侵權  Yahoo新聞",
       "published_at": "2024-12-08T08:00:00.000Z",
       "collected_at": "2026-11-12 07:37:14",
-      "sentiment": null,
-      "sentiment_score": null,
-      "summary": null,
-      "category": null,
-      "analyzed": 0
+      "sentiment": "中性",
+      "sentiment_score": 0.6,
+      "summary": "周杰倫演唱會「3小時全都錄」免費觀看 杰威爾出手了：切勿侵權 - Yahoo新聞",
+      "category": "演唱會",
+      "analyzed": 1
     },
     {
       "id": 2713,
@@ -37976,11 +37976,11 @@
       "snippet": "周杰倫演唱會門票10/23開賣！票價+座位圖一次看，12月站上台北大巨蛋  Marie Claire 美麗佳人",
       "published_at": "2024-10-21T07:00:00.000Z",
       "collected_at": "2026-11-12 07:37:14",
-      "sentiment": null,
-      "sentiment_score": null,
-      "summary": null,
-      "category": null,
-      "analyzed": 0
+      "sentiment": "正面",
+      "sentiment_score": 0.9,
+      "summary": "周杰倫將於12月登上台北大巨蛋舉辦演唱會，門票訂於10月23日正式開賣。",
+      "category": "演唱會",
+      "analyzed": 1
     },
     {
       "id": 2714,
@@ -37990,11 +37990,11 @@
       "snippet": "周杰倫演唱會今晚燃爆大巨蛋 入場資訊、交通補助、優惠攻略一次看  觸mii",
       "published_at": "2024-12-05T08:00:00.000Z",
       "collected_at": "2026-11-12 07:37:14",
-      "sentiment": null,
-      "sentiment_score": null,
-      "summary": null,
-      "category": null,
-      "analyzed": 0
+      "sentiment": "中性",
+      "sentiment_score": 0.6,
+      "summary": "周杰倫演唱會今晚燃爆大巨蛋 入場資訊、交通補助、優惠攻略一次看 - 觸mii",
+      "category": "演唱會",
+      "analyzed": 1
     },
     {
       "id": 2715,
@@ -38004,11 +38004,11 @@
       "snippet": "大巨蛋演唱會經濟發威 周杰倫演唱會創17億經濟效益 北市迎觀光旅宿商機新榮景  臺北旅遊網",
       "published_at": "2024-12-20T08:00:00.000Z",
       "collected_at": "2026-11-12 07:37:14",
-      "sentiment": null,
-      "sentiment_score": null,
-      "summary": null,
-      "category": null,
-      "analyzed": 0
+      "sentiment": "正面",
+      "sentiment_score": 0.95,
+      "summary": "周杰倫大巨蛋演唱會成功創造了17億元的經濟效益，為臺北市帶來龐大的觀光旅宿商機。",
+      "category": "演唱會",
+      "analyzed": 1
     },
     {
       "id": 2716,
@@ -38018,11 +38018,11 @@
       "snippet": "周杰倫嘉年華演唱會商機爆拓元售票！巨星產業最缺人才月領6萬  城市學",
       "published_at": "2024-10-23T07:00:00.000Z",
       "collected_at": "2026-11-12 07:37:14",
-      "sentiment": null,
-      "sentiment_score": null,
-      "summary": null,
-      "category": null,
-      "analyzed": 0
+      "sentiment": "中性",
+      "sentiment_score": 0.6,
+      "summary": "周杰倫嘉年華演唱會商機爆拓元售票！巨星產業最缺人才月領6萬 - 城市學",
+      "category": "演唱會",
+      "analyzed": 1
     },
     {
       "id": 2717,
@@ -38032,11 +38032,11 @@
       "snippet": "士檢開先例販售周杰倫演唱會查扣黃牛票 拓元：已遵照指示辦理完畢  公視新聞",
       "published_at": "2024-12-02T08:00:00.000Z",
       "collected_at": "2026-11-12 07:37:14",
-      "sentiment": null,
-      "sentiment_score": null,
-      "summary": null,
-      "category": null,
-      "analyzed": 0
+      "sentiment": "中性",
+      "sentiment_score": 0.5,
+      "summary": "士檢首創先例販售周杰倫演唱會查扣之黃牛票，拓元售票系統表示已遵照指示辦理完畢。",
+      "category": "演唱會",
+      "analyzed": 1
     },
     {
       "id": 2718,
@@ -38046,11 +38046,11 @@
       "snippet": "周杰倫演唱會黃牛票 臺北接著超過3千件檢舉  公視新聞",
       "published_at": "2024-12-02T08:00:00.000Z",
       "collected_at": "2026-11-12 07:37:14",
-      "sentiment": null,
-      "sentiment_score": null,
-      "summary": null,
-      "category": null,
-      "analyzed": 0
+      "sentiment": "中性",
+      "sentiment_score": 0.6,
+      "summary": "周杰倫演唱會黃牛票 臺北接著超過3千件檢舉 - 公視新聞",
+      "category": "演唱會",
+      "analyzed": 1
     },
     {
       "id": 2719,
@@ -38060,11 +38060,11 @@
       "snippet": "周杰倫演唱會89萬人同時搶票創紀錄 今下午3時釋票  Rti 中央廣播電臺",
       "published_at": "2024-10-23T07:00:00.000Z",
       "collected_at": "2026-11-12 07:37:14",
-      "sentiment": null,
-      "sentiment_score": null,
-      "summary": null,
-      "category": null,
-      "analyzed": 0
+      "sentiment": "中性",
+      "sentiment_score": 0.6,
+      "summary": "周杰倫演唱會89萬人同時搶票創紀錄 今下午3時釋票 - Rti 中央廣播電臺",
+      "category": "演唱會",
+      "analyzed": 1
     },
     {
       "id": 2720,
@@ -38074,11 +38074,11 @@
       "snippet": "為什麼所有人都突然想看周杰倫演唱會？  天下學習Cheers快樂工作人",
       "published_at": "2024-12-09T08:00:00.000Z",
       "collected_at": "2026-11-12 07:37:14",
-      "sentiment": null,
-      "sentiment_score": null,
-      "summary": null,
-      "category": null,
-      "analyzed": 0
+      "sentiment": "中性",
+      "sentiment_score": 0.6,
+      "summary": "為什麼所有人都突然想看周杰倫演唱會？ - 天下學習Cheers快樂工作人",
+      "category": "演唱會",
+      "analyzed": 1
     },
     {
       "id": 2721,
@@ -38088,11 +38088,11 @@
       "snippet": "周杰倫演唱會有禁忌？歌迷警告這首歌「不能點」　一旦唱了就下班  NOWnews今日新聞",
       "published_at": "2024-10-23T07:00:00.000Z",
       "collected_at": "2026-11-12 07:37:14",
-      "sentiment": null,
-      "sentiment_score": null,
-      "summary": null,
-      "category": null,
-      "analyzed": 0
+      "sentiment": "中性",
+      "sentiment_score": 0.6,
+      "summary": "周杰倫演唱會有禁忌？歌迷警告這首歌「不能點」　一旦唱了就下班 - NOWnews今日新聞",
+      "category": "演唱會",
+      "analyzed": 1
     },
     {
       "id": 2722,
@@ -38102,11 +38102,11 @@
       "snippet": "周杰倫演唱會12月登場！6大經典MV電影台灣取景地點粉絲必朝聖  城市學",
       "published_at": "2024-10-17T07:00:00.000Z",
       "collected_at": "2026-11-12 07:37:14",
-      "sentiment": null,
-      "sentiment_score": null,
-      "summary": null,
-      "category": null,
-      "analyzed": 0
+      "sentiment": "正面",
+      "sentiment_score": 0.7,
+      "summary": "周杰倫演唱會12月登場！6大經典MV電影台灣取景地點粉絲必朝聖 - 城市學",
+      "category": "演唱會",
+      "analyzed": 1
     },
     {
       "id": 2723,
@@ -38116,11 +38116,11 @@
       "snippet": "周杰倫演唱會嗨翻大巨蛋！回顧天王周董傳奇成就， 從小行星命名到全球專輯銷量榜冠軍  風傳媒",
       "published_at": "2024-12-05T08:00:00.000Z",
       "collected_at": "2026-11-12 07:37:14",
-      "sentiment": null,
-      "sentiment_score": null,
-      "summary": null,
-      "category": null,
-      "analyzed": 0
+      "sentiment": "正面",
+      "sentiment_score": 0.7,
+      "summary": "周杰倫演唱會嗨翻大巨蛋！回顧天王周董傳奇成就， 從小行星命名到全球專輯銷量榜冠軍 - 風傳媒",
+      "category": "演唱會",
+      "analyzed": 1
     },
     {
       "id": 2724,
@@ -52065,6 +52065,90 @@
       "summary": "周杰倫新歌《不愛我就拉倒》歌詞因太直白遭網友惡搞KUSO填詞，方文山則回應表示音樂屬於通俗文化不用太嚴肅。",
       "category": "新歌",
       "analyzed": 1
+    },
+    {
+      "id": 3720,
+      "title": "周杰倫天王地位無人撼動！年度50大熱門歌曲一人獨占20首 23年前神曲播放量破億",
+      "link": "https://www.mirrordaily.news/story/104868",
+      "source": "Tavily (www.mirrordaily.news)",
+      "snippet": "樂壇天王周杰倫（周董）的音樂魅力究竟有多驚人？近日，中國網路傳出一份「QQ音樂2026年度單曲播放量TOP50」榜單，周杰倫竟以一人之力拿下20個席次，",
+      "published_at": "Sat, 19 Dec 2026 01:00:00 GMT",
+      "collected_at": "2026-12-19 05:39:49",
+      "sentiment": "正面",
+      "sentiment_score": 0.95,
+      "summary": "周杰倫展現無人撼動的天王實力，在年度50大熱門歌曲榜單中一人獨佔20首，經典神曲播放量破億。",
+      "category": "其他",
+      "analyzed": 1
+    },
+    {
+      "id": 3721,
+      "title": "周杰倫官方IP「周同學」現身花蓮？重慶路原夢館驚見大型字樣 網友熱議期待",
+      "link": "https://www.hsnews.com.tw/tourism-and-cuisine/zhou-jie-lun-guan-fangip-zhou-tong-xue-xian-shen-hua-lian-zhong-qing-lu-yuan-meng-guan-jing-jian-da-xing-zi-yang-wang-you-re-yi-qi-dai.html",
+      "source": "Tavily (www.hsnews.com.tw)",
+      "snippet": "周杰倫官方二次元IP「周同學（CHOUCHOU）」疑似現身花蓮！近日有民眾發現，位於花蓮市重慶路572號、鄰近東大門夜市的「汎札萊・原夢館」外牆，突然出現斗大的「CHOU CHOU」字樣，醒目的視覺設計讓路過民眾一眼就能看見，也迅速引起地方民眾及粉絲關注，相關消息更在社群平台掀起討論。\n\nDSC00390_12588515c8425064.jpg\n\n「周同學」是以周杰倫為原型打造的官方二次元IP，憑藉周杰倫在華語樂壇的高人氣，以及角色本身鮮明的視覺形象，長期受到粉絲關注。如今相關字樣出現在花蓮市區，讓不少民眾好奇，是否代表周同學即將進駐花蓮，或將有巡迴展覽、快閃活動等相關企劃。\n\nDSC00392_d324d6b4ca3f005e.jpg\n\n目前現場雖已出現「CHOUCHOU」相關字樣，但截至目前尚未見主辦單位或官方公布正式活動資訊，包括進駐時間、展出內容及是否開放民眾參觀等細節，仍有待進一步確認。 [...] 消息曝光後，已吸引不少民眾在社群平台分享與討論，也讓花蓮粉絲對後續活動充滿期待。究竟這次是周同學IP正式進駐花蓮，還是另有活動規劃，後續是否會帶來更多周杰倫相關主題體驗，仍有待官方進一步揭曉。\n\nDSC00385_87ef4907f29df9d0.jpg\n\n每日提供花蓮最新即時新聞，滿足大眾知的權利。  \n另外服務項目有電視牆廣告 網路行銷規畫 工商簡介 動態攝影等歡迎大家前來詢問。  \n由成真整合有限公司營運",
+      "published_at": "Fri, 18 Dec 2026 05:00:00 GMT",
+      "collected_at": "2026-12-19 05:39:49",
+      "sentiment": "正面",
+      "sentiment_score": 0.85,
+      "summary": "周杰倫官方IP「周同學」疑似現身花蓮原夢館，引發網友熱烈討論與期待後續活動。",
+      "category": "其他",
+      "analyzed": 1
+    },
+    {
+      "id": 3722,
+      "title": "Spotify – Jay Chou - Discography",
+      "link": "https://open.spotify.com/intl-pl/artist/2elBjNSdBE2Y3f0j1mjrql/discography",
+      "source": "Tavily (open.spotify.com)",
+      "snippet": "# Your Library\nCookies\n\nEnglish\n\nResize main navigation \n\nPreview of Spotify\n\nSign up to get unlimited songs and podcasts with occasional ads. No credit card needed.\n\nSign up free\n\n-:--\n\nChange progress \n\n-:--\n\nChange volume \n\nJay Chou\n\nAll Release date\n\nImage 1\n\n太陽之子\n\nAlbum•2026•13 songs\n\n#\n\nTitle\n\n1\n\n太陽之子Jay Chou\n\n4:57\n\n2\n\n西西里Jay Chou\n\n3:49\n\n3\n\n那天下雨了Jay Chou\n\n3:43\n\n4\n\n湘女多情Jay Chou\n\n3:58\n\n5\n\n誰稀罕Jay Chou\n\n4:22\n\n6\n\n七月的極光Jay Chou\n\n3:13\n\n7\n\n愛琴海Jay Chou\n\n3:34\n\n8\n\nI DoJay Chou\n\n3:36\n\n9\n\n聖徒Jay Chou\n\n2:55\n\n10 [...] \n\n女兒殿下Jay Chou\n\n3:44\n\n11\n\n淘金小鎮Jay Chou\n\n4:10\n\n12\n\n鄉間的路Jay Chou\n\n3:22\n\n13\n\n聖誕星Jay Chou, Gary Yang\n\n3:01\n\nImage 2\n\n即興曲\n\nSingle•2025•1 song\n\n#\n\nTitle\n\n1\n\n即興曲Jay Chou\n\n1:39\n\nImage 3\n\nSix Degrees\n\nSingle•2025•1 song\n\n#\n\nTitle\n\n1\n\nSix DegreesPatrick Brasca, Jay Chou\n\n3:14\n\nImage 4\n\n稻香\n\nSingle•2024•1 song\n\n#\n\nTitle\n\n1\n\n稻香Jay Chou\n\n2:23\n* [...] \n## Choose a language\n### Location\n*   Chile\n*   Colombia\n*   Comoros\n*   Costa Rica\n*   Cote d'Ivoire\n*   Croatia\n*   Curacao\n*   Cyprus\n*   Czech Republic\n*   Democratic Republic of Congo\n*   Denmark\n*   Djibouti\n*   Dominica\n*   Dominican Republic\n*   Ecuador\n*   Egypt\n*   El Salvador\n*   Equatorial Guinea\n*   Estonia\n*   Eswatini\n*   Ethiopia\n*   Fiji\n*   Finland\n*   France\n*   Gabon\n*   Georgia\n*   Germany\n*   Ghana\n*   Greece\n*   Grenada\n*   Guatemala",
+      "published_at": "Wed, 16 Dec 2026 05:00:00 GMT",
+      "collected_at": "2026-12-19 05:39:49",
+      "sentiment": "正面",
+      "sentiment_score": 0.8,
+      "summary": "Spotify平台展示了周杰倫包含新專輯及單曲的音樂作品清單。",
+      "category": "新歌",
+      "analyzed": 1
+    },
+    {
+      "id": 3723,
+      "title": "BookMyShow on Facebook: \"Jay Chou “Carnival Ⅱ” World Tour 2027 in Malaysia 「稻香 马来西亚 嘉年华Ⅱ」2027 周杰伦世界巡回演唱会 🎟️ 购票官网 : https://my…\"",
+      "link": "https://www.facebook.com/BookMyShowMalaysia/posts/jay-chou-carnival-ii-world-tour-2027-in-malaysia-%E7%A8%BB%E9%A6%99-%E9%A9%AC%E6%9D%A5%E8%A5%BF%E4%BA%9A-%E5%98%89%E5%B9%B4%E5%8D%8Eii2027-%E5%91%A8%E6%9D%B0%E4%BC%A6%E4%B8%96%E7%95%8C%E5%B7%A1%E5%9B%9E%E6%BC%94%E5%94%B1%E4%BC%9A-%E8%B4%AD%E7%A5%A8/2387653955307313",
+      "source": "Tavily (www.facebook.com)",
+      "snippet": "# BookMyShow on Facebook: \"Jay Chou “Carnival Ⅱ” World Tour 2027 in Malaysia 「稻香 马来西亚 嘉年华Ⅱ」2027 周杰伦世界巡回演唱会 🎟️ 购票官网 :\nJay Chou “Carnival Ⅱ” World Tour 2027 in Malaysia \n「稻香 马来西亚 嘉年华Ⅱ」2027 周杰伦世界巡回演唱会\n🎟️ 购票官网 : \n\n🎫 限量门票发售！ADDITIONAL TICKETS RELEASE!\n\n还没抢到票的歌迷朋友们，机会来了！\nHere’s your chance to secure your tickets!\n\n本次将限量加售侧视及视线受限座位门票。\nA limited number of side-view and restricted-view seats will be released. [...] 亲临现场，感受万人合唱的震撼.\nDon’t miss your chance to experience the incredible energy of the live concert.\n\nJay Chou “Carnival Ⅱ” World Tour 2027 in Malaysia \n「稻香 马来西亚 嘉年华Ⅱ」2027 周杰伦世界巡回演唱会\n📅 日期: 2027 年 1 月 23 日 \n⏰ 时间: 7:30 PM\n📍 地点: TM National Stadium Bukit Jalil\n\n#BookMyShowMY #JayChou #周杰伦 #JayChouConcert2027 #周杰伦演唱会2027\n#周杰伦演唱会 #稻香马来西亚 #嘉年华II #Carnival2\n#周杰伦马来西亚演唱会2027 #周杰伦嘉年华II #JayChouCarnival2\n\n[Image: May be an image of text] [...] \n- Author: BookMyShow\n- Posted: 2026-11-26T04:38:17+00:00\n- Shared link: \n- Links: , \n- Reactions: 215\n- Comment count: 70\n- Shares: 173\n- Privacy: Public",
+      "published_at": "Thu, 26 Nov 2026 04:38:17 GMT",
+      "collected_at": "2026-12-19 05:39:49",
+      "sentiment": "正面",
+      "sentiment_score": 0.85,
+      "summary": "BookMyShow宣布周杰倫2027年馬來西亞「嘉年華II」演唱會將限量加售門票，提供歌迷最後搶票機會。",
+      "category": "演唱會",
+      "analyzed": 1
+    },
+    {
+      "id": 3724,
+      "title": "Jay Chou - 周杰倫地表最強世界巡迴演唱會",
+      "link": "https://tidal.com/album/%E5%91%A8%E6%9D%B0%E5%80%AB%E5%9C%B0%E8%A1%A8%E6%9C%80%E5%BC%B7%E4%B8%96%E7%95%8C%E5%B7%A1%E8%BF%B4%E6%BC%94%E5%94%B1%E6%9C%83/337500742",
+      "source": "Tavily (tidal.com)",
+      "snippet": "# Jay Chou - 周杰倫地表最強世界巡迴演唱會\n## 周杰倫地表最強世界巡迴演唱會\nJay Chou\n\nPlay\n\nShuffle\n\nAdd\n\nCredits\n\nShare\n\nMore\n\n#Title Artist Time\n\n1\n\n英雄 (Live)\n\nJay Chou\n\nJay Chou\n\n3:02\n\n2\n\n雙截棍 (Live)\n\nJay Chou\n\nJay Chou\n\n2:25\n\n3\n\n開不了口 (Live)\n\nJay Chou\n\nJay Chou\n\n4:33\n\n4\n\n床邊故事 (Live)\n\nJay Chou\n\nJay Chou\n\n3:40\n\n5\n\n夜曲+竊愛 (Live)\n\nJay Chou\n\nJay Chou\n\n3:42\n\n6\n\n以父之名 (Live)\n\nJay Chou\n\nJay Chou\n\n3:45\n\n7\n\n美人魚 (Live)\n\nJay Chou\n\nJay Chou\n\n3:31\n\n8\n\n我要夏天 (Live)\n\nJay Chou派偉俊\n\nJay Chou派偉俊\n\n3:31\n\n9\n\n我的時代 (Live)\n\n派偉俊\n\n派偉俊\n\n3:37\n\n10\n\n晴天 (Live)\n\nJay Chou\n\nJay Chou\n\n4:10\n\n11\n\n稻香 (Live) [...] \n\nJay Chou\n\nJay Chou\n\n3:33\n\n12\n\n青花瓷 (Live)\n\nJay Chou\n\nJay Chou\n\n4:00\n\n13\n\n愛的飛行日記 (Live)\n\n楊瑞代\n\n楊瑞代\n\n2:13\n\n14\n\n楓+退後+擱淺 (Live)\n\n宋健彰(彈頭)\n\n宋健彰(彈頭)\n\n1:59\n\n15\n\n爸 我回來了 (Live)\n\nJay Chou\n\nJay Chou\n\n1:57\n\n16\n\n鞋子特大號 (Live)\n\nJay Chou\n\nJay Chou\n\n3:25\n\n17\n\n半島鐵盒 (Live)\n\nJay Chou\n\nJay Chou\n\n4:27\n\n18\n\n印地安老斑鳩 (Live)\n\nJay Chou\n\nJay Chou\n\n3:28\n\n19\n\n大笨鐘+暗號+彩虹+龍捲風 (Live)\n\nJay Chou\n\nJay Chou\n\n3:48\n\n20\n\n土耳其冰淇淋 \n\nJay Chou\n\nJay Chou\n\n3:15\n\n21\n\nNow You See Me \n\nJay Chou\n\nJay Chou\n\n2:48\n\n22\n\n告白汽球 (Live) [...] \n\nJay Chou\n\nJay Chou\n\n4:24\n\n23\n\n爺爺泡的茶 (Live)\n\nJay Chou\n\nJay Chou\n\n4:25\n\n24\n\n七里香 (Live)\n\nJay Chou\n\nJay Chou\n\n5:13\n\n25\n\n說走就走 \n\nJay Chou\n\nJay Chou\n\n5:09\n\nNovember 11, 2019•25 TRACKS(1:30:00)\n\n© 2019 JVR Music International Ltd.\n\n## Other versions\n\nView all\n\n## More Albums by Jay Chou\n\nView all\n\n## Related Albums\n\nView all\n\n## Related Artists\n\nView all\n\nGet Started\n*   Download TIDAL\n*   Pricing & Plans\n*   Transfer Music\n*   Supported Devices\n*   Get Support\nDiscover TIDAL",
+      "published_at": "Thu, 19 Nov 2026 05:00:00 GMT",
+      "collected_at": "2026-12-19 05:39:49",
+      "sentiment": "正面",
+      "sentiment_score": 0.8,
+      "summary": "介紹周杰倫地表最強世界巡迴演唱會的現場演出專輯曲目資訊。",
+      "category": "演唱會",
+      "analyzed": 1
+    },
+    {
+      "id": 3725,
+      "title": "ETtoday新聞雲 on Facebook: \"周杰倫新歌〈那天下雨了〉 歌詞藏彩蛋..呼應23年前的〈晴天〉\"",
+      "link": "https://www.facebook.com/ETtoday/videos/%E5%91%A8%E6%9D%B0%E5%80%AB%E6%96%B0%E6%AD%8C%E9%82%A3%E5%A4%A9%E4%B8%8B%E9%9B%A8%E4%BA%86-%E6%AD%8C%E8%A9%9E%E8%97%8F%E5%BD%A9%E8%9B%8B%E5%91%BC%E6%87%8923%E5%B9%B4%E5%89%8D%E7%9A%84%E6%99%B4%E5%A4%A9/1523585815791286",
+      "source": "Tavily (www.facebook.com)",
+      "snippet": "# ETtoday新聞雲 on Facebook: \"周杰倫新歌〈那天下雨了〉 歌詞藏彩蛋..呼應23年前的〈晴天〉\"\n## Comments\n- 陳孟和: 嗯 該轉行當導演了\n- 蔡松軒: 沒比沒傷害\n- Sen Xue: 真心覺得不用再出專輯了 以前經典留著回味\n- Kuo Jack: 抱歉，周真的做不出以前的感動了\n- 歐芷淳: 晴天好聽！！！\n- Johnny Chang: 黔驢技窮了\n- Chiang Yi Ching: 之前旋律🎶好聽很多\n- 林建宏: 本來是晴天，然後聽見下雨的聲音，後來終於下雨了\n- Yeh Han: 哎唷 沒梗了\n- Reeve Lai: 還是舊歌好聽 我到現在都還在聽 但新歌的歌詞有趣 是錯過什麼的意思？\n- 喜喜: 江郎才盡\n- Li Huei: 打開留言區 跟我心裡想的一樣😂\n- Jenny Chen: 沒靈感可以用ai寫詞，不用硬吹\n- 李可為: 出道即巔峰！現在的歌已沒辦法超越以前的創作了...\n- 張訓豪: 沒有比較就沒有傷害，現在聲音是修飾太多還是聲帶老化受損，沒那種慵懶自由的味道\n- Kelvin Chan: 還是當年的 《晴天》比較好聽 [...] \n- Eric SO: Shih Cheng-yuan 5分鐘聽完整張專輯 聽完整個問號\n- 許義誠: 聲音有變\n- Li Qin Chow: 果然是年齡問題。\n- Jordan Chu: 以前的歌聽了會印在腦海裡。\n- Chang Huang: 差太多了……\n- 李靜: 果然不能沒有方文山\n- Luke Lai: 晴天好聽慘\n- 車恩尚: 不要比較🫣🫣慘\n- 鄭閔懷: 這是歲月..正常 現在還會出專輯是給歌迷一個交代而已 其實可以不用唱了 賺那麽多了\n- 楊楊: 完了\n- Edison Hung: 只有周杰倫能超越周杰倫！ 不論是現在超越了以前的，還是以前的超越了現在的。\n- Cyrus Chan: 強烈懷疑現在的歌是用人工智能作\n- Kobe Ong: 聲音有很明顯的對比，現在真的差了很多，只剩下情懷￼￼￼\n- 邵巧: 晴天難以取代\n- Gaichou Hien: 陳士禹\n- Lyu Yue Cih: 還是愛以前的歌\n- 蔡偉均: 覺得沒有突破 [...] \n- James Chou: 新專輯 沒有那種一聽 就中的感覺！\n- Labrador Lin: 老了\n- 張智雅: 現在的周就是慈善家 也沒什麼好批評的 不喜歡聽就不聽就好 😆\n- 張楚庭: Alan Chen陳玟玟HL Lee\n- Jacky Hwang: Ellie Ou Yang\n- WaiShing Vincent Lau: Lucas Li\n- 蔡軒宇: 周繹睿\n- 范翔富: Shin YI Lin\n- Mimi Chen: 王彥傑\n- Steve Chen: Wan Chang\n- 范孟澤: 唉 GD完勝\n- 陳賽賽: 沒事你們繼續酸.. 反正我是預購了 等新專輯到手❤️❤️❤️❤️\n- 張瑛懌: 不是我熟悉的周杰倫，回不去的周氏靈魂\n- 李李: 現在沒辦法唱那麼高了 所以創作範圍就拉小了 ! 不然很多大歌主旋律都是在(G4~A4)那 現在叫周董唱他太累了演唱會一直遞麥克也難看",
+      "published_at": "Wed, 25 Mar 2026 08:57:00 GMT",
+      "collected_at": "2026-12-19 05:39:49",
+      "sentiment": "負面",
+      "sentiment_score": 0.15,
+      "summary": "周杰倫推出新歌與專輯，但網友留言一面倒認為新歌品質不如以往的經典作品如《晴天》，並質疑其創作能力與聲音狀態。",
+      "category": "新歌",
+      "analyzed": 1
     }
   ],
   "analysis_reports": [
@@ -55684,6 +55768,17 @@
       "daily_summary": "今日共搜集 50 篇周杰倫相關新聞。",
       "key_events": "王子邱勝翊搬離昆凌豪宅 傳周杰倫態度成關鍵 - 星島日報、巨星入京 周杰倫IP旗艦店落戶北京 - 財經 - 香港文匯報、Mandarin pop idol Jay Chou considers return to One Point Slam at Australian Open | South China Morning Post",
       "created_at": "2026-12-18 05:50:14"
+    },
+    {
+      "id": 270,
+      "report_date": "2026-12-19",
+      "total_articles": 6,
+      "positive_count": 5,
+      "negative_count": 1,
+      "neutral_count": 0,
+      "daily_summary": "今日共搜集 50 篇周杰倫相關新聞。",
+      "key_events": "周杰倫天王地位無人撼動！年度50大熱門歌曲一人獨占20首 23年前神曲播放量破億、周杰倫官方IP「周同學」現身花蓮？重慶路原夢館驚見大型字樣 網友熱議期待、Spotify – Jay Chou - Discography",
+      "created_at": "2026-12-19 05:40:17"
     }
   ],
   "notification_logs": [
@@ -59536,11 +59631,25 @@
       "message": "每日報告",
       "status": "成功",
       "sent_at": "2026-12-18 05:50:16"
+    },
+    {
+      "id": 551,
+      "channel": "Line",
+      "message": "每日報告",
+      "status": "成功",
+      "sent_at": "2026-12-19 05:40:18"
+    },
+    {
+      "id": 552,
+      "channel": "Telegram",
+      "message": "每日報告",
+      "status": "成功",
+      "sent_at": "2026-12-19 05:40:19"
     }
   ],
   "_meta": {
-    "nextArticleId": 3720,
-    "nextReportId": 270,
-    "nextLogId": 551
+    "nextArticleId": 3726,
+    "nextReportId": 271,
+    "nextLogId": 553
   }
 }
