@@ -38130,11 +38130,11 @@
       "snippet": "還有機會！周杰倫演唱會「大巨蛋門票加開」搶票時間、價錢、 區域一次看  風傳媒",
       "published_at": "2024-10-30T05:35:48.000Z",
       "collected_at": "2026-11-12 07:37:14",
-      "sentiment": null,
-      "sentiment_score": null,
-      "summary": null,
-      "category": null,
-      "analyzed": 0
+      "sentiment": "正面",
+      "sentiment_score": 0.9,
+      "summary": "周杰倫台北大巨蛋演唱會宣佈加開門票，提供歌迷最後搶票機會。",
+      "category": "演唱會",
+      "analyzed": 1
     },
     {
       "id": 2725,
@@ -38144,11 +38144,11 @@
       "snippet": "離譜！網友開價「1500萬房子」 換6張周杰倫演唱會票  噓！星聞",
       "published_at": "2024-10-29T07:00:00.000Z",
       "collected_at": "2026-11-12 07:37:14",
-      "sentiment": null,
-      "sentiment_score": null,
-      "summary": null,
-      "category": null,
-      "analyzed": 0
+      "sentiment": "正面",
+      "sentiment_score": 0.8,
+      "summary": "有網友誇張地開價價值1500萬的房子來交換6張周杰倫演唱會門票，突顯其演唱會門票搶手與高人氣。",
+      "category": "演唱會",
+      "analyzed": 1
     },
     {
       "id": 2726,
@@ -38158,11 +38158,11 @@
       "snippet": "想看周杰倫演唱會！他求問搶票秘訣，內行曝「2招技巧」必中：已成功6次  風傳媒",
       "published_at": "2024-09-25T07:00:00.000Z",
       "collected_at": "2026-11-12 07:37:14",
-      "sentiment": null,
-      "sentiment_score": null,
-      "summary": null,
-      "category": null,
-      "analyzed": 0
+      "sentiment": "正面",
+      "sentiment_score": 0.8,
+      "summary": "民眾熱切期盼周杰倫演唱會並求教內行人的搶票秘訣。",
+      "category": "演唱會",
+      "analyzed": 1
     },
     {
       "id": 2727,
@@ -38172,11 +38172,11 @@
       "snippet": "周杰倫演唱會台北大巨蛋登場！演唱會入場動線指南、捷運補貼一次看  Marie Claire 美麗佳人",
       "published_at": "2024-12-06T08:00:00.000Z",
       "collected_at": "2026-11-12 07:37:14",
-      "sentiment": null,
-      "sentiment_score": null,
-      "summary": null,
-      "category": null,
-      "analyzed": 0
+      "sentiment": "正面",
+      "sentiment_score": 0.85,
+      "summary": "周杰倫台北大巨蛋演唱會即將登場，媒體整理了詳細的入場動線指南與捷運補貼資訊。",
+      "category": "演唱會",
+      "analyzed": 1
     },
     {
       "id": 2728,
@@ -38186,11 +38186,11 @@
       "snippet": "爬下水道聽周杰倫演唱會成真？工程師設計「模擬器」搶嘸票也有福 粉絲：超用心周董快送他票  今周刊",
       "published_at": "2024-11-03T07:00:00.000Z",
       "collected_at": "2026-11-12 07:37:14",
-      "sentiment": null,
-      "sentiment_score": null,
-      "summary": null,
-      "category": null,
-      "analyzed": 0
+      "sentiment": "正面",
+      "sentiment_score": 0.9,
+      "summary": "工程師為搶不到周杰倫演唱會門票的粉絲設計了「下水道模擬器」，引發粉絲熱烈好評並敲碗求票。",
+      "category": "演唱會",
+      "analyzed": 1
     },
     {
       "id": 2729,
@@ -38200,11 +38200,11 @@
       "snippet": "周杰倫演唱會驚喜加開「這1區」！拓元售票「開賣時間」曝光…搶票技巧一次看 | 古靜兒 | 風生活  風傳媒",
       "published_at": "2024-10-22T07:00:00.000Z",
       "collected_at": "2026-11-12 07:37:14",
-      "sentiment": null,
-      "sentiment_score": null,
-      "summary": null,
-      "category": null,
-      "analyzed": 0
+      "sentiment": "正面",
+      "sentiment_score": 0.8,
+      "summary": "周杰倫演唱會驚喜加開座位區域並公布售票時間與搶票技巧。",
+      "category": "演唱會",
+      "analyzed": 1
     },
     {
       "id": 2730,
@@ -38214,11 +38214,11 @@
       "snippet": "周杰倫演唱會「搖滾區6880元黃牛喊變30萬」 葉元之轟文化部不能等檢舉才查  上報Up Media",
       "published_at": "2024-10-23T07:00:00.000Z",
       "collected_at": "2026-11-12 07:37:14",
-      "sentiment": null,
-      "sentiment_score": null,
-      "summary": null,
-      "category": null,
-      "analyzed": 0
+      "sentiment": "負面",
+      "sentiment_score": 0.2,
+      "summary": "周杰倫演唱會門票遭黃牛誇張炒作至30萬元，引發立委批評主管機關查緝不力。",
+      "category": "演唱會",
+      "analyzed": 1
     },
     {
       "id": 2731,
@@ -38228,11 +38228,11 @@
       "snippet": "別放棄！周杰倫演唱會門票今午3點清票 把握機會繼續搶  上報Up Media",
       "published_at": "2024-10-23T07:00:00.000Z",
       "collected_at": "2026-11-12 07:37:14",
-      "sentiment": null,
-      "sentiment_score": null,
-      "summary": null,
-      "category": null,
-      "analyzed": 0
+      "sentiment": "正面",
+      "sentiment_score": 0.8,
+      "summary": "周杰倫演唱會門票將於今日下午進行清票，提醒歌迷把握最後機會搶票。",
+      "category": "演唱會",
+      "analyzed": 1
     },
     {
       "id": 2732,
@@ -38242,11 +38242,11 @@
       "snippet": "周杰倫演唱會壓軸嘉賓是誰？張惠妹、蔡依林都回台了，傳是她要「世紀合體」...天后大巨蛋加開時間出爐  今周刊",
       "published_at": "2024-12-08T08:00:00.000Z",
       "collected_at": "2026-11-12 07:37:14",
-      "sentiment": null,
-      "sentiment_score": null,
-      "summary": null,
-      "category": null,
-      "analyzed": 0
+      "sentiment": "正面",
+      "sentiment_score": 0.8,
+      "summary": "周杰倫台北大巨蛋演唱會壓軸嘉賓引發熱烈猜測與期待。",
+      "category": "演唱會",
+      "analyzed": 1
     },
     {
       "id": 2733,
@@ -38256,11 +38256,11 @@
       "snippet": "周杰倫演唱會 10/23 門票正式啟售！票價、座位圖、搶票時間一次看  蘋果仁",
       "published_at": "2024-10-22T03:15:06.000Z",
       "collected_at": "2026-11-12 07:37:14",
-      "sentiment": null,
-      "sentiment_score": null,
-      "summary": null,
-      "category": null,
-      "analyzed": 0
+      "sentiment": "正面",
+      "sentiment_score": 0.8,
+      "summary": "周杰倫演唱會門票將於10月23日正式啟售，公開票價、座位圖與搶票時間資訊。",
+      "category": "演唱會",
+      "analyzed": 1
     },
     {
       "id": 2734,
@@ -38270,11 +38270,11 @@
       "snippet": "周杰倫演唱會「加開票」搶票時間出爐！位置哪個好？選ATM還信用卡？10大攻略出爐  今周刊",
       "published_at": "2024-10-30T07:00:00.000Z",
       "collected_at": "2026-11-12 07:37:14",
-      "sentiment": null,
-      "sentiment_score": null,
-      "summary": null,
-      "category": null,
-      "analyzed": 0
+      "sentiment": "正面",
+      "sentiment_score": 0.8,
+      "summary": "周杰倫演唱會釋出加開票資訊，媒體整理出爐10大搶票攻略與座位選擇建議。",
+      "category": "演唱會",
+      "analyzed": 1
     },
     {
       "id": 2735,
@@ -38284,11 +38284,11 @@
       "snippet": "F✦FOREVER新專輯來了！去年才合作周杰倫 新歌再邀「超大咖男神」  Yahoo新聞",
       "published_at": "2026-10-23T07:00:00.000Z",
       "collected_at": "2026-11-12 07:37:14",
-      "sentiment": null,
-      "sentiment_score": null,
-      "summary": null,
-      "category": null,
-      "analyzed": 0
+      "sentiment": "正面",
+      "sentiment_score": 0.75,
+      "summary": "歌手F✦FOREVER推出新專輯，繼去年與周杰倫合作後，新歌再邀重量級男神助陣。",
+      "category": "新歌",
+      "analyzed": 1
     },
     {
       "id": 2736,
@@ -38298,11 +38298,11 @@
       "snippet": "國際級大咖團體把周杰倫新歌編成舞！　本人驚呆：看到直接清醒  ETtoday星光雲",
       "published_at": "2026-08-20T07:00:00.000Z",
       "collected_at": "2026-11-12 07:37:14",
-      "sentiment": null,
-      "sentiment_score": null,
-      "summary": null,
-      "category": null,
-      "analyzed": 0
+      "sentiment": "正面",
+      "sentiment_score": 0.9,
+      "summary": "國際知名團體將周杰倫的新歌編排成舞蹈，讓周杰倫本人感到十分驚喜。",
+      "category": "新歌",
+      "analyzed": 1
     },
     {
       "id": 2737,
@@ -38312,11 +38312,11 @@
       "snippet": "夢幻聯動！挪威人氣舞團Quick Style為周杰倫新歌〈聖徒〉 賦予新生命力  Yahoo新聞",
       "published_at": "2026-08-19T07:00:00.000Z",
       "collected_at": "2026-11-12 07:37:14",
-      "sentiment": null,
-      "sentiment_score": null,
-      "summary": null,
-      "category": null,
-      "analyzed": 0
+      "sentiment": "正面",
+      "sentiment_score": 0.9,
+      "summary": "挪威人氣舞團Quick Style為周杰倫新歌〈聖徒〉編舞，展開夢幻聯動。",
+      "category": "新歌",
+      "analyzed": 1
     },
     {
       "id": 2738,
@@ -38326,11 +38326,11 @@
       "snippet": "周杰倫新歌藝術玩出新高度！MV致敬30幅名畫笑虧方文山被上藝術課- 娛樂新聞  PChome Online 新聞",
       "published_at": "2026-03-24T07:00:00.000Z",
       "collected_at": "2026-11-12 07:37:14",
-      "sentiment": null,
-      "sentiment_score": null,
-      "summary": null,
-      "category": null,
-      "analyzed": 0
+      "sentiment": "正面",
+      "sentiment_score": 0.9,
+      "summary": "周杰倫新歌MV致敬多幅名畫展現高水準藝術感，並幽默笑虧方文山。",
+      "category": "新歌",
+      "analyzed": 1
     },
     {
       "id": 2739,
@@ -38340,11 +38340,11 @@
       "snippet": "周杰倫新歌找來「大咖男星」合作！睽違24年「寫的歌都會中」  TVBS新聞網",
       "published_at": "2026-04-06T07:00:00.000Z",
       "collected_at": "2026-11-12 07:37:14",
-      "sentiment": null,
-      "sentiment_score": null,
-      "summary": null,
-      "category": null,
-      "analyzed": 0
+      "sentiment": "正面",
+      "sentiment_score": 0.9,
+      "summary": "周杰倫新歌將與神祕大咖男星合作，延續其創作首首走紅的強勢紀錄。",
+      "category": "新歌",
+      "analyzed": 1
     },
     {
       "id": 2740,
@@ -38354,11 +38354,11 @@
       "snippet": "周杰倫新歌驚見台灣隊守護神？網瘋傳釣出本尊笑回：「這首」比較適合我  Yahoo運動",
       "published_at": "2026-03-26T07:00:00.000Z",
       "collected_at": "2026-11-12 07:37:14",
-      "sentiment": null,
-      "sentiment_score": null,
-      "summary": null,
-      "category": null,
-      "analyzed": 0
+      "sentiment": "正面",
+      "sentiment_score": 0.8,
+      "summary": "周杰倫新歌意外引發台灣棒球選手關注與趣味互動，在網路掀起熱烈討論。",
+      "category": "新歌",
+      "analyzed": 1
     },
     {
       "id": 2741,
@@ -38368,11 +38368,11 @@
       "snippet": "天王回歸！ 周杰倫新歌MV曝光 藏進「30幅名畫」  華視新聞網",
       "published_at": "2026-03-24T07:00:00.000Z",
       "collected_at": "2026-11-12 07:37:14",
-      "sentiment": null,
-      "sentiment_score": null,
-      "summary": null,
-      "category": null,
-      "analyzed": 0
+      "sentiment": "正面",
+      "sentiment_score": 0.9,
+      "summary": "周杰倫新歌MV曝光並巧妙融入30幅名畫，展現華語天王的高水準回歸之作。",
+      "category": "新歌",
+      "analyzed": 1
     },
     {
       "id": 2742,
@@ -38382,11 +38382,11 @@
       "snippet": "周杰倫新歌〈鄉間的路〉MV驚喜上線 昆凌叔叔也入鏡模樣曝光  Yahoo新聞",
       "published_at": "2026-04-12T07:00:00.000Z",
       "collected_at": "2026-11-12 07:37:14",
-      "sentiment": null,
-      "sentiment_score": null,
-      "summary": null,
-      "category": null,
-      "analyzed": 0
+      "sentiment": "正面",
+      "sentiment_score": 0.85,
+      "summary": "周杰倫新歌〈鄉間的路〉MV驚喜上線，昆凌叔叔也特別入鏡亮相。",
+      "category": "新歌",
+      "analyzed": 1
     },
     {
       "id": 2743,
@@ -38396,11 +38396,11 @@
       "snippet": "新歌片段流出！周杰倫撞哏泰勒絲 苦惱心聲全說了  噓！星聞",
       "published_at": "2025-10-19T07:00:00.000Z",
       "collected_at": "2026-11-12 07:37:14",
-      "sentiment": null,
-      "sentiment_score": null,
-      "summary": null,
-      "category": null,
-      "analyzed": 0
+      "sentiment": "中性",
+      "sentiment_score": 0.6,
+      "summary": "新歌片段流出！周杰倫撞哏泰勒絲 苦惱心聲全說了 - 噓！星聞",
+      "category": "新歌",
+      "analyzed": 1
     },
     {
       "id": 2744,
@@ -38410,11 +38410,11 @@
       "snippet": "周杰倫新歌《最偉大的故事》投震撼彈！聲量爆炸帶動關鍵字 點燃歌迷火熱：回到最初的周董神｜熱門話題  網路溫度計 DailyView",
       "published_at": "2022-07-07T07:00:00.000Z",
       "collected_at": "2026-11-12 07:37:14",
-      "sentiment": null,
-      "sentiment_score": null,
-      "summary": null,
-      "category": null,
-      "analyzed": 0
+      "sentiment": "中性",
+      "sentiment_score": 0.6,
+      "summary": "周杰倫新歌《最偉大的故事》投震撼彈！聲量爆炸帶動關鍵字 點燃歌迷火熱：回到最初的周董神｜熱門話題 - 網路溫度計 DailyView",
+      "category": "新歌",
+      "analyzed": 1
     },
     {
       "id": 2745,
@@ -38424,11 +38424,11 @@
       "snippet": "商周-周杰倫新歌上線2小時賺5千萬！曾說不用靠專輯賺錢，周杰倫商業王國大起底- 商業周刊  www.businessweekly.com.tw",
       "published_at": "2019-09-18T07:00:00.000Z",
       "collected_at": "2026-11-12 07:37:14",
-      "sentiment": null,
-      "sentiment_score": null,
-      "summary": null,
-      "category": null,
-      "analyzed": 0
+      "sentiment": "正面",
+      "sentiment_score": 0.9,
+      "summary": "周杰倫新歌上線2小時吸金5千萬，商業王國實力驚人備受關注。",
+      "category": "新歌",
+      "analyzed": 1
     },
     {
       "id": 2746,
@@ -38438,11 +38438,11 @@
       "snippet": "周杰倫新歌〈粉色海洋〉MV 釋出！5歲兒子 Romeo 超可愛入鏡  Vogue Taiwan",
       "published_at": "2022-08-16T07:00:00.000Z",
       "collected_at": "2026-11-12 07:37:14",
-      "sentiment": null,
-      "sentiment_score": null,
-      "summary": null,
-      "category": null,
-      "analyzed": 0
+      "sentiment": "中性",
+      "sentiment_score": 0.6,
+      "summary": "周杰倫新歌〈粉色海洋〉MV 釋出！5歲兒子 Romeo 超可愛入鏡 - Vogue Taiwan",
+      "category": "新歌",
+      "analyzed": 1
     },
     {
       "id": 2747,
@@ -38452,11 +38452,11 @@
       "snippet": "終於等到周杰倫！新歌〈最偉大的作品〉MV上線 邀郎朗「鬥琴」  台視新聞網",
       "published_at": "2022-07-06T07:00:00.000Z",
       "collected_at": "2026-11-12 07:37:14",
-      "sentiment": null,
-      "sentiment_score": null,
-      "summary": null,
-      "category": null,
-      "analyzed": 0
+      "sentiment": "正面",
+      "sentiment_score": 0.9,
+      "summary": "周杰倫新歌〈最偉大的作品〉MV正式上線並邀請郎朗共同鬥琴。",
+      "category": "新歌",
+      "analyzed": 1
     },
     {
       "id": 2748,
@@ -38466,11 +38466,11 @@
       "snippet": "周杰倫新歌《我是如此相信》MV釋出！「最後的戰役+周董以往的旋律」網友狂讚：2019最好聽  Cosmopolitan",
       "published_at": "2019-12-15T08:00:00.000Z",
       "collected_at": "2026-11-12 07:37:14",
-      "sentiment": null,
-      "sentiment_score": null,
-      "summary": null,
-      "category": null,
-      "analyzed": 0
+      "sentiment": "中性",
+      "sentiment_score": 0.6,
+      "summary": "周杰倫新歌《我是如此相信》MV釋出！「最後的戰役+周董以往的旋律」網友狂讚：2019最好聽 - Cosmopolitan",
+      "category": "新歌",
+      "analyzed": 1
     },
     {
       "id": 2749,
@@ -38480,11 +38480,11 @@
       "snippet": "周杰倫新歌《我是如此相信》MV造型紀念出道首張專輯！被粉絲調侃：「還以為是阿信」  Cosmopolitan",
       "published_at": "2019-12-13T08:00:00.000Z",
       "collected_at": "2026-11-12 07:37:14",
-      "sentiment": null,
-      "sentiment_score": null,
-      "summary": null,
-      "category": null,
-      "analyzed": 0
+      "sentiment": "中性",
+      "sentiment_score": 0.6,
+      "summary": "周杰倫新歌《我是如此相信》MV造型紀念出道首張專輯！被粉絲調侃：「還以為是阿信」 - Cosmopolitan",
+      "category": "新歌",
+      "analyzed": 1
     },
     {
       "id": 2750,
@@ -38494,11 +38494,11 @@
       "snippet": "周杰倫新歌《說好不哭》MV首播上線！離別情歌驚喜找來五月天阿信合唱  Harper's BAZAAR",
       "published_at": "2019-09-16T07:00:00.000Z",
       "collected_at": "2026-11-12 07:37:14",
-      "sentiment": null,
-      "sentiment_score": null,
-      "summary": null,
-      "category": null,
-      "analyzed": 0
+      "sentiment": "正面",
+      "sentiment_score": 0.7,
+      "summary": "周杰倫新歌《說好不哭》MV首播上線！離別情歌驚喜找來五月天阿信合唱 - Harper's BAZAAR",
+      "category": "新歌",
+      "analyzed": 1
     },
     {
       "id": 2751,
@@ -52149,6 +52149,48 @@
       "summary": "周杰倫推出新歌與專輯，但網友留言一面倒認為新歌品質不如以往的經典作品如《晴天》，並質疑其創作能力與聲音狀態。",
       "category": "新歌",
       "analyzed": 1
+    },
+    {
+      "id": 3726,
+      "title": "Before you continue to YouTube",
+      "link": "https://www.youtube.com/@jaychou/videos",
+      "source": "Tavily (www.youtube.com)",
+      "snippet": "We use cookies and data, including IP addresses, to\n\nIf you choose to “Accept all,” we will also use cookies and data, including IP addresses, to\n\nIf you choose to “Reject all,” we will not use cookies or IP addresses for these additional purposes. [...] Non-personalized content and ads are influenced by things like the content you’re currently viewing and your location (ad serving is based on general location). Personalized content and ads can also include things like video recommendations, a customized YouTube homepage, and tailored ads based on past activity, like the videos you watch and the things you search for on YouTube. We also use cookies and data to tailor the experience to be age-appropriate, if relevant. [...] Select “More options” to see additional information, including details about managing your privacy settings. You can also visit g.co/privacytools at any time.",
+      "published_at": "Sun, 13 Dec 2026 19:00:00 GMT",
+      "collected_at": "2026-12-20 05:32:52",
+      "sentiment": "中性",
+      "sentiment_score": 0.5,
+      "summary": "獲取的是 YouTube 的隱私權政策與 Cookie 同意畫面，與周杰倫無實質關聯。",
+      "category": "其他",
+      "analyzed": 1
+    },
+    {
+      "id": 3727,
+      "title": "Jay Chou Didn't Make Jolin Tsai a Star. The Timeline Proves It. | Journal",
+      "link": "https://vocal.media/journal/jay-chou-didnt-make-jolin-tsai-a-star-the-timeline-proves-it",
+      "source": "Tavily (vocal.media)",
+      "snippet": "# Jay Chou Didn't Make Jolin Tsai a Star. The Timeline Proves It.\n## Jolin was already commercially established before Jay Chou debuted\nHer second album, Don't Stop, continued that momentum in 2000. Historical Taiwanese year-end sales compilations place it sixth, with approximately 280,000 copies sold.\n\nJay Chou's debut album, Jay, was released on November 6, 2000, according to his own record label, JVR Music.\n\nThe chronology matters. Jolin had already established a substantial commercial audience before Jay released his first record. [...] \n## Jay helped create a comeback record, not Jolin's entire career\nThat is a career built through repeated reinvention, not dependence on one songwriter.\n\n## Why Jay Chou's protégés haven't automatically become superstars\n\nThis is a more interesting question than whether Jay helped Jolin.\n\nJay has extraordinary compositional ability, but writing successful songs and developing independent recording artists are different businesses. [...] His work with Nan Quan Mama illustrates the distinction. When the group released The Summer of Nan Quan Mama in 2004, its members wrote most of the album's music. Jay contributed arrangements and production, while Vincent Fang supplied lyrics for several tracks. It was a collaborative creative project, rather than simply Jay writing songs and handing them to a group to perform.\n\nYet association with Jay did not automatically give the group the same audience reach as S.H.E, Mayday or F.I.R.",
+      "published_at": "Sat, 19 Dec 2026 05:00:00 GMT",
+      "collected_at": "2026-12-20 05:32:52",
+      "sentiment": "中性",
+      "sentiment_score": 0.5,
+      "summary": "文章分析周杰倫與蔡依林早期事業的時間軸，指出周杰倫並非造就蔡依林的唯一推手，並探討周杰倫製作能力與培育新人成效的差異。",
+      "category": "其他",
+      "analyzed": 1
+    },
+    {
+      "id": 3728,
+      "title": "周杰倫太狂！254萬人搶看廣州演唱會現場民眾強闖圍欄驚動警方、畫面曝光- 鏡報",
+      "link": "https://www.mirrordaily.news/story/102186",
+      "source": "Tavily (www.mirrordaily.news)",
+      "snippet": "68歲傳奇歌后陳淑樺淡出歌壇28年，近日罕見現身掀起外界熱議。曾唱紅〈夢醒時分〉、〈一生守候〉、〈問〉等無數經典情歌的她，唱盡世間男女的愛恨離合，",
+      "published_at": "Sun, 06 Dec 2026 05:00:00 GMT",
+      "collected_at": "2026-12-20 05:32:52",
+      "sentiment": "正面",
+      "sentiment_score": 0.8,
+      "summary": "周杰倫廣州演唱會吸引254萬人搶票，展現出極高的人氣與號召力。",
+      "category": "演唱會",
+      "analyzed": 1
     }
   ],
   "analysis_reports": [
@@ -55779,6 +55821,17 @@
       "daily_summary": "今日共搜集 50 篇周杰倫相關新聞。",
       "key_events": "周杰倫天王地位無人撼動！年度50大熱門歌曲一人獨占20首 23年前神曲播放量破億、周杰倫官方IP「周同學」現身花蓮？重慶路原夢館驚見大型字樣 網友熱議期待、Spotify – Jay Chou - Discography",
       "created_at": "2026-12-19 05:40:17"
+    },
+    {
+      "id": 271,
+      "report_date": "2026-12-20",
+      "total_articles": 3,
+      "positive_count": 1,
+      "negative_count": 0,
+      "neutral_count": 2,
+      "daily_summary": "今日共搜集 50 篇周杰倫相關新聞。",
+      "key_events": "Before you continue to YouTube、Jay Chou Didn't Make Jolin Tsai a Star. The Timeline Proves It. | Journal、周杰倫太狂！254萬人搶看廣州演唱會現場民眾強闖圍欄驚動警方、畫面曝光- 鏡報",
+      "created_at": "2026-12-20 05:33:23"
     }
   ],
   "notification_logs": [
@@ -59645,11 +59698,25 @@
       "message": "每日報告",
       "status": "成功",
       "sent_at": "2026-12-19 05:40:19"
+    },
+    {
+      "id": 553,
+      "channel": "Line",
+      "message": "每日報告",
+      "status": "成功",
+      "sent_at": "2026-12-20 05:33:24"
+    },
+    {
+      "id": 554,
+      "channel": "Telegram",
+      "message": "每日報告",
+      "status": "成功",
+      "sent_at": "2026-12-20 05:33:25"
     }
   ],
   "_meta": {
-    "nextArticleId": 3726,
-    "nextReportId": 271,
-    "nextLogId": 553
+    "nextArticleId": 3729,
+    "nextReportId": 272,
+    "nextLogId": 555
   }
 }

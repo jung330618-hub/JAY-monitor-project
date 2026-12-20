@@ -1,26 +1,18 @@
 {
   "todayStats": {
-    "total": 6,
-    "positive": 5,
-    "negative": 1,
-    "neutral": 0
+    "total": 3,
+    "positive": 1,
+    "negative": 0,
+    "neutral": 2
   },
   "allTimeStats": {
-    "total": 3681,
-    "positive": 1425,
-    "negative": 152,
-    "neutral": 2104,
+    "total": 3711,
+    "positive": 1447,
+    "negative": 153,
+    "neutral": 2111,
     "avg_score": 0.64
   },
   "trend": [
-    {
-      "date": "2026-12-05",
-      "total": 7,
-      "positive": 7,
-      "negative": 0,
-      "neutral": 0,
-      "avg_score": 0.83
-    },
     {
       "date": "2026-12-06",
       "total": 3,
@@ -132,9 +124,59 @@
       "negative": 1,
       "neutral": 0,
       "avg_score": 0.73
+    },
+    {
+      "date": "2026-12-20",
+      "total": 3,
+      "positive": 1,
+      "negative": 0,
+      "neutral": 2,
+      "avg_score": 0.6
     }
   ],
   "recentArticles": [
+    {
+      "id": 3726,
+      "title": "Before you continue to YouTube",
+      "link": "https://www.youtube.com/@jaychou/videos",
+      "source": "Tavily (www.youtube.com)",
+      "snippet": "We use cookies and data, including IP addresses, to\n\nIf you choose to “Accept all,” we will also use cookies and data, including IP addresses, to\n\nIf you choose to “Reject all,” we will not use cookies or IP addresses for these additional purposes. [...] Non-personalized content and ads are influenced by things like the content you’re currently viewing and your location (ad serving is based on general location). Personalized content and ads can also include things like video recommendations, a customized YouTube homepage, and tailored ads based on past activity, like the videos you watch and the things you search for on YouTube. We also use cookies and data to tailor the experience to be age-appropriate, if relevant. [...] Select “More options” to see additional information, including details about managing your privacy settings. You can also visit g.co/privacytools at any time.",
+      "published_at": "Sun, 13 Dec 2026 19:00:00 GMT",
+      "collected_at": "2026-12-20 05:32:52",
+      "sentiment": "中性",
+      "sentiment_score": 0.5,
+      "summary": "獲取的是 YouTube 的隱私權政策與 Cookie 同意畫面，與周杰倫無實質關聯。",
+      "category": "其他",
+      "analyzed": 1
+    },
+    {
+      "id": 3727,
+      "title": "Jay Chou Didn't Make Jolin Tsai a Star. The Timeline Proves It. | Journal",
+      "link": "https://vocal.media/journal/jay-chou-didnt-make-jolin-tsai-a-star-the-timeline-proves-it",
+      "source": "Tavily (vocal.media)",
+      "snippet": "# Jay Chou Didn't Make Jolin Tsai a Star. The Timeline Proves It.\n## Jolin was already commercially established before Jay Chou debuted\nHer second album, Don't Stop, continued that momentum in 2000. Historical Taiwanese year-end sales compilations place it sixth, with approximately 280,000 copies sold.\n\nJay Chou's debut album, Jay, was released on November 6, 2000, according to his own record label, JVR Music.\n\nThe chronology matters. Jolin had already established a substantial commercial audience before Jay released his first record. [...] \n## Jay helped create a comeback record, not Jolin's entire career\nThat is a career built through repeated reinvention, not dependence on one songwriter.\n\n## Why Jay Chou's protégés haven't automatically become superstars\n\nThis is a more interesting question than whether Jay helped Jolin.\n\nJay has extraordinary compositional ability, but writing successful songs and developing independent recording artists are different businesses. [...] His work with Nan Quan Mama illustrates the distinction. When the group released The Summer of Nan Quan Mama in 2004, its members wrote most of the album's music. Jay contributed arrangements and production, while Vincent Fang supplied lyrics for several tracks. It was a collaborative creative project, rather than simply Jay writing songs and handing them to a group to perform.\n\nYet association with Jay did not automatically give the group the same audience reach as S.H.E, Mayday or F.I.R.",
+      "published_at": "Sat, 19 Dec 2026 05:00:00 GMT",
+      "collected_at": "2026-12-20 05:32:52",
+      "sentiment": "中性",
+      "sentiment_score": 0.5,
+      "summary": "文章分析周杰倫與蔡依林早期事業的時間軸，指出周杰倫並非造就蔡依林的唯一推手，並探討周杰倫製作能力與培育新人成效的差異。",
+      "category": "其他",
+      "analyzed": 1
+    },
+    {
+      "id": 3728,
+      "title": "周杰倫太狂！254萬人搶看廣州演唱會現場民眾強闖圍欄驚動警方、畫面曝光- 鏡報",
+      "link": "https://www.mirrordaily.news/story/102186",
+      "source": "Tavily (www.mirrordaily.news)",
+      "snippet": "68歲傳奇歌后陳淑樺淡出歌壇28年，近日罕見現身掀起外界熱議。曾唱紅〈夢醒時分〉、〈一生守候〉、〈問〉等無數經典情歌的她，唱盡世間男女的愛恨離合，",
+      "published_at": "Sun, 06 Dec 2026 05:00:00 GMT",
+      "collected_at": "2026-12-20 05:32:52",
+      "sentiment": "正面",
+      "sentiment_score": 0.8,
+      "summary": "周杰倫廣州演唱會吸引254萬人搶票，展現出極高的人氣與號召力。",
+      "category": "演唱會",
+      "analyzed": 1
+    },
     {
       "id": 3720,
       "title": "周杰倫天王地位無人撼動！年度50大熱門歌曲一人獨占20首 23年前神曲播放量破億",
@@ -512,62 +554,31 @@
       "summary": "周杰倫於2026年推出全新專輯《太陽之子》，包含13首曲目，已在Spotify上架。",
       "category": "新歌",
       "analyzed": 1
-    },
-    {
-      "id": 3695,
-      "title": "雖然也喜歡周杰倫 但也沒喜歡到買26800的太陽之子 詐騙別煩。",
-      "link": "https://www.threads.com/@roskeon_/post/DgcpMycEhYG/%E9%9B%96%E7%84%B6%E4%B9%9F%E5%96%9C%E6%AD%A1%E5%91%A8%E6%9D%B0%E5%80%AB-%E4%BD%86%E4%B9%9F%E6%B2%92%E5%96%9C%E6%AD%A1%E5%88%B0%E8%B2%B726800%E7%9A%84%E5%A4%AA%E9%99%BD%E4%B9%8B%E5%AD%90-%E8%A9%90%E9%A8%99%E5%88%A5%E7%85%A9",
-      "source": "Tavily (www.threads.com)",
-      "snippet": "Home New thread Search Messages Activity Profile Insights Log in More Thread 314 views roskeon_ 12/02/26 雖然也喜歡周杰倫 但也沒喜歡到買26800的太陽之子 詐騙別煩。 Translate 11 1 Log in or sign up for Threads See what people are talking about and join the conversation. Log in with username instead",
-      "published_at": "Wed, 02 Dec 2026 13:18:03 GMT",
-      "collected_at": "2026-12-13 13:46:42",
-      "sentiment": "負面",
-      "sentiment_score": 0.2,
-      "summary": "民眾表示雖喜歡周杰倫但不會買高價票，並抱怨遇到詐騙。",
-      "category": "演唱會",
-      "analyzed": 1
-    },
-    {
-      "id": 3696,
-      "title": "M",
-      "link": "https://m.youtube.com/playlist?list=PL26a_F7HDuLSZ2kkMvxAu7bpRE1WlN4wd",
-      "source": "Tavily (m.youtube.com)",
-      "snippet": "... play this video. Learn more. M. Home. Shorts. Library. M. Telia Christin. Playlist•1 video•1 view. Play all · 4:30. 晴天. 周杰倫 Jay Chou. 74M views • 7 years",
-      "published_at": "2026-12-13T13:46:35.433Z",
-      "collected_at": "2026-12-13 13:46:42",
-      "sentiment": "中性",
-      "sentiment_score": 0.5,
-      "summary": "YouTube 平台上周杰倫歌曲《晴天》的播放數據與相關影片資訊",
-      "category": "其他",
-      "analyzed": 1
-    },
-    {
-      "id": 3697,
-      "title": "周",
-      "link": "https://www.youtube.com/playlist?list=PLUg6rtHrZuAo",
-      "source": "Tavily (www.youtube.com)",
-      "snippet": "Share your videos with friends, family, and the world.",
-      "published_at": "2026-12-13T13:46:35.433Z",
-      "collected_at": "2026-12-13 13:46:42",
-      "sentiment": "中性",
-      "sentiment_score": 0.5,
-      "summary": "與周杰倫相關的YouTube影片分享連結，內容資訊極少。",
-      "category": "其他",
-      "analyzed": 1
     }
   ],
   "latestReport": {
-    "id": 270,
-    "report_date": "2026-12-19",
-    "total_articles": 6,
-    "positive_count": 5,
-    "negative_count": 1,
-    "neutral_count": 0,
+    "id": 271,
+    "report_date": "2026-12-20",
+    "total_articles": 3,
+    "positive_count": 1,
+    "negative_count": 0,
+    "neutral_count": 2,
     "daily_summary": "今日共搜集 50 篇周杰倫相關新聞。",
-    "key_events": "周杰倫天王地位無人撼動！年度50大熱門歌曲一人獨占20首 23年前神曲播放量破億、周杰倫官方IP「周同學」現身花蓮？重慶路原夢館驚見大型字樣 網友熱議期待、Spotify – Jay Chou - Discography",
-    "created_at": "2026-12-19 05:40:17"
+    "key_events": "Before you continue to YouTube、Jay Chou Didn't Make Jolin Tsai a Star. The Timeline Proves It. | Journal、周杰倫太狂！254萬人搶看廣州演唱會現場民眾強闖圍欄驚動警方、畫面曝光- 鏡報",
+    "created_at": "2026-12-20 05:33:23"
   },
   "recentReports": [
+    {
+      "id": 271,
+      "report_date": "2026-12-20",
+      "total_articles": 3,
+      "positive_count": 1,
+      "negative_count": 0,
+      "neutral_count": 2,
+      "daily_summary": "今日共搜集 50 篇周杰倫相關新聞。",
+      "key_events": "Before you continue to YouTube、Jay Chou Didn't Make Jolin Tsai a Star. The Timeline Proves It. | Journal、周杰倫太狂！254萬人搶看廣州演唱會現場民眾強闖圍欄驚動警方、畫面曝光- 鏡報",
+      "created_at": "2026-12-20 05:33:23"
+    },
     {
       "id": 270,
       "report_date": "2026-12-19",
@@ -645,17 +656,6 @@
         "痛心發聲悼念紐約廚師"
       ],
       "created_at": "2026-12-14 14:51:06"
-    },
-    {
-      "id": 264,
-      "report_date": "2026-12-13",
-      "total_articles": 6,
-      "positive_count": 3,
-      "negative_count": 1,
-      "neutral_count": 2,
-      "daily_summary": "今日共搜集 50 篇周杰倫相關新聞。",
-      "key_events": "Listen to 太陽之子 - Album by Jay Chou、雖然也喜歡周杰倫 但也沒喜歡到買26800的太陽之子 詐騙別煩。、M",
-      "created_at": "2026-12-13 13:47:14"
     }
   ]
 }
