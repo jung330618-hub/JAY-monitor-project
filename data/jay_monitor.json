@@ -55861,6 +55861,21 @@
         "年度熱門歌曲獨占20首"
       ],
       "created_at": "2026-12-21 06:08:53"
+    },
+    {
+      "id": 273,
+      "report_date": "2026-12-22",
+      "total_articles": 0,
+      "positive_count": 0,
+      "negative_count": 0,
+      "neutral_count": 0,
+      "daily_summary": "天王周杰倫近期話題不斷，除舉辦「嘉年華II」世界巡迴演唱會吸引254萬人搶看、三亞與廣州場熱鬧開唱外，也推出新專輯《太陽之子》與全新MV引發熱議。不過人氣火熱也伴隨亂象，廣州場傳出粉絲強闖圍欄及內部票詐騙事件，官方IP旗艦店則確認將落戶北京，持續拓展商業版圖。",
+      "key_events": [
+        "嘉年華II演唱會火熱開唱",
+        "新專輯太陽之子與MV引關注",
+        "廣州場傳出強闖與票務詐騙"
+      ],
+      "created_at": "2026-12-22 06:58:54"
     }
   ],
   "notification_logs": [
@@ -59755,11 +59770,25 @@
       "message": "每日報告",
       "status": "成功",
       "sent_at": "2026-12-21 06:08:56"
+    },
+    {
+      "id": 557,
+      "channel": "Line",
+      "message": "每日報告",
+      "status": "成功",
+      "sent_at": "2026-12-22 06:58:55"
+    },
+    {
+      "id": 558,
+      "channel": "Telegram",
+      "message": "每日報告",
+      "status": "成功",
+      "sent_at": "2026-12-22 06:58:56"
     }
   ],
   "_meta": {
     "nextArticleId": 3730,
-    "nextReportId": 273,
-    "nextLogId": 557
+    "nextReportId": 274,
+    "nextLogId": 559
   }
 }

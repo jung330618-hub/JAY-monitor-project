@@ -1,7 +1,7 @@
 {
   "todayStats": {
-    "total": 1,
-    "positive": 1,
+    "total": 0,
+    "positive": 0,
     "negative": 0,
     "neutral": 0
   },
@@ -13,14 +13,6 @@
     "avg_score": 0.64
   },
   "trend": [
-    {
-      "date": "2026-12-07",
-      "total": 8,
-      "positive": 4,
-      "negative": 0,
-      "neutral": 4,
-      "avg_score": 0.67
-    },
     {
       "date": "2026-12-08",
       "total": 4,
@@ -557,21 +549,36 @@
     }
   ],
   "latestReport": {
-    "id": 272,
-    "report_date": "2026-12-21",
-    "total_articles": 1,
-    "positive_count": 1,
+    "id": 273,
+    "report_date": "2026-12-22",
+    "total_articles": 0,
+    "positive_count": 0,
     "negative_count": 0,
     "neutral_count": 0,
-    "daily_summary": "天王周杰倫近期話題不斷，除舉辦「嘉年華II」世界巡迴演唱會，吸引254萬人搶看、廣州場驚傳民眾強闖場地與代購詐騙外，其全新專輯《太陽之子》與新歌也掀起熱烈討論。此外，官方IP旗艦店落戶北京，且個人在年度熱門歌曲榜中獨占20首，天王地位依然無人撼動。",
+    "daily_summary": "天王周杰倫近期話題不斷，除舉辦「嘉年華II」世界巡迴演唱會吸引254萬人搶看、三亞與廣州場熱鬧開唱外，也推出新專輯《太陽之子》與全新MV引發熱議。不過人氣火熱也伴隨亂象，廣州場傳出粉絲強闖圍欄及內部票詐騙事件，官方IP旗艦店則確認將落戶北京，持續拓展商業版圖。",
     "key_events": [
-      "廣州演唱會爆發搶票與闖場",
-      "新專輯太陽之子引發熱議",
-      "年度熱門歌曲獨占20首"
+      "嘉年華II演唱會火熱開唱",
+      "新專輯太陽之子與MV引關注",
+      "廣州場傳出強闖與票務詐騙"
     ],
-    "created_at": "2026-12-21 06:08:53"
+    "created_at": "2026-12-22 06:58:54"
   },
   "recentReports": [
+    {
+      "id": 273,
+      "report_date": "2026-12-22",
+      "total_articles": 0,
+      "positive_count": 0,
+      "negative_count": 0,
+      "neutral_count": 0,
+      "daily_summary": "天王周杰倫近期話題不斷，除舉辦「嘉年華II」世界巡迴演唱會吸引254萬人搶看、三亞與廣州場熱鬧開唱外，也推出新專輯《太陽之子》與全新MV引發熱議。不過人氣火熱也伴隨亂象，廣州場傳出粉絲強闖圍欄及內部票詐騙事件，官方IP旗艦店則確認將落戶北京，持續拓展商業版圖。",
+      "key_events": [
+        "嘉年華II演唱會火熱開唱",
+        "新專輯太陽之子與MV引關注",
+        "廣州場傳出強闖與票務詐騙"
+      ],
+      "created_at": "2026-12-22 06:58:54"
+    },
     {
       "id": 272,
       "report_date": "2026-12-21",
@@ -649,17 +656,6 @@
         "痛心發聲關注社會命案"
       ],
       "created_at": "2026-12-16 11:57:04"
-    },
-    {
-      "id": 266,
-      "report_date": "2026-12-15",
-      "total_articles": 3,
-      "positive_count": 1,
-      "negative_count": 0,
-      "neutral_count": 2,
-      "daily_summary": "今日共搜集 50 篇周杰倫相關新聞。",
-      "key_events": "周杰倫廣州演唱會粉絲擠爆！多人強闖場地保全攔不住 警方緊急介入 | 娛樂星聞、Before you continue to YouTube、周杰倫演唱會 - 粉絲安全代購演唱會、熱門活動門票之平台",
-      "created_at": "2026-12-15 19:48:15"
     }
   ]
 }
