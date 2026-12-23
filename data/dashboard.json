@@ -1,26 +1,18 @@
 {
   "todayStats": {
-    "total": 0,
-    "positive": 0,
+    "total": 2,
+    "positive": 2,
     "negative": 0,
     "neutral": 0
   },
   "allTimeStats": {
-    "total": 3729,
-    "positive": 1463,
+    "total": 3731,
+    "positive": 1465,
     "negative": 153,
     "neutral": 2113,
     "avg_score": 0.64
   },
   "trend": [
-    {
-      "date": "2026-12-08",
-      "total": 4,
-      "positive": 3,
-      "negative": 0,
-      "neutral": 1,
-      "avg_score": 0.79
-    },
     {
       "date": "2026-12-09",
       "total": 8,
@@ -124,9 +116,45 @@
       "negative": 0,
       "neutral": 0,
       "avg_score": 0.9
+    },
+    {
+      "date": "2026-12-23",
+      "total": 2,
+      "positive": 2,
+      "negative": 0,
+      "neutral": 0,
+      "avg_score": 0.88
     }
   ],
   "recentArticles": [
+    {
+      "id": 3730,
+      "title": "周杰倫 Jay Chou",
+      "link": "https://www.facebook.com/jay?locale=my_MM",
+      "source": "Tavily (www.facebook.com)",
+      "snippet": "# 周杰倫 Jay Chou\n- Category: Musician/band\n- Audience: 4.2M followers\n- Audience: 4 following\n- Website: \n- Email: jvrservice@jvrmusic.com\n- Followers: 4200000\n- Following: 4\n## Posts\n\n### 周杰倫 Jay Chou · 2026-11-27T04:00:03+00:00\n\n周杰倫「湘女多情」該詞典故源自娥皇、女英尋夫的《楚辞·九歌》傳說，象徵堅貞的愛情與對理想的追求，作詞者方文山以此為主題，細膩地揉出中國古典與現代的委婉難言的愁緒。整首歌像一幅古代工筆畫般，將湘女的惆悵思念之情、戲曲班和鳥的熱鬧喧嘩、落花繽紛的浪漫，加上暮色渲染，成為一幅情長卷軸，讓周氏中國風再添一曲佳作。\n\n▼湘女多情 'The Girl from Hunan' Official Music Video▼\n\n#周杰倫 #jaychou #湘女多情 [...] \n### 周杰倫 Jay Chou · 2026-07-08T12:36:33+00:00\n- Author: 周杰倫 Jay Chou\n- Posted: 2026-07-08T12:36:33+00:00\n- Reactions: 824\n- Comment count: 461\n- Shares: 465\n### 周杰倫 Jay Chou · 2026-05-20T06:00:51+00:00\n\n周杰倫「七月的極光」\n整支MV充滿了公路電影的自由感與追尋幸福的浪漫情懷，是周杰倫獻給所有歌迷最真摯的520告白。「所有的願望我都留給你許，我知道我會在你的願望裡。」\n\n▼七月的極光 'Aurora in July' ▼\n\n#jaychou #周杰倫 #七月的極光\n- Author: 周杰倫 Jay Chou\n- Posted: 2026-05-20T06:00:51+00:00\n- Links: \n- Reactions: 5356\n- Comment count: 781\n- Shares: 792 [...] \n### 周杰倫 Jay Chou · 2026-04-24T05:30:07+00:00\n【誰稀罕】\n這是周杰倫推出最新專輯「太陽之子」以來的第6支MV，發片一個月的時間就釋出6支MV，以飛快的節奏創下樂壇打歌速度的紀錄！也讓歌迷看到了他對每支MV花心思的細膩程度！MV在有150年歷史的古蹟拍攝，周杰倫以live band的形式讓整支MV的搖滾骨架更清晰，不僅視覺上更有層次，也增強了歌曲本身的生命力。在整張專輯中，「誰稀罕」這首歌討論度很高，也被歌迷票選為整張專輯最有共鳴的情歌之一!\n\n誰稀罕 'Who Cares' Official Music Video\n➤\n- Author: 周杰倫 Jay Chou\n- Posted: 2026-04-24T05:30:07+00:00\n- Links: \n- Reactions: 5431\n- Comment count: 847\n- Shares: 1266",
+      "published_at": "2026-12-23T06:26:35.963Z",
+      "collected_at": "2026-12-23 06:26:54",
+      "sentiment": "正面",
+      "sentiment_score": 0.9,
+      "summary": "周杰倫近期持續推出新專輯《太陽之子》的系列MV與中國風新歌，展現高產量與精緻製作，深受歌迷喜愛與熱烈討論。",
+      "category": "新歌",
+      "analyzed": 1
+    },
+    {
+      "id": 3731,
+      "title": "李佳薇殺出重圍！與周杰倫、王力宏並列破億榜單 2026年唯一破億新歌就是她的 - 鏡報",
+      "link": "https://www.mirrordaily.news/story/105175",
+      "source": "Tavily (www.mirrordaily.news)",
+      "snippet": "「鐵肺歌后」李佳薇今年憑藉一首〈甲乙丙丁〉再創歌唱事業高峰！中國音樂串流平台QQ音樂近日公布2026年度單曲播放量TOP50榜單，其中僅有9首歌曲播放量突破1億次，李佳薇的〈甲乙丙丁〉不僅成功躋身前10名，更是9首破億歌曲中唯一一首於2026年發行的新歌，在周杰倫、王力宏、孫燕姿等華語樂壇天王天后的經典作品包圍下殺出重圍，成績傲人。\n\n李佳薇殺出重圍！與周杰倫、王力宏並列破億榜單　2026年唯一破億新歌就是她的\n\n2026/12/21 09:58:00最後更新 2026/12/21 10:10:37\n\n記者：\n\n## 突破經典神曲包圍 締造年度唯一新歌紀錄\n\n攤開這份年度排行榜，李榮浩〈戀人〉位居榜首，周杰倫傳唱超過20年的〈晴天〉、王力宏〈愛錯〉、孫燕姿〈我不難過〉、〈我懷念的〉以及鄧紫棋〈唯一〉等歌曲也都名列破億榜單。值得注意的是，這些歌曲皆已發行多年，唯獨李佳薇今年推出的〈甲乙丙丁〉，在今年上線後短短5個月13天的時間，便達成1億次播放量的里程碑，成為今年新歌中的一大亮點。 [...] \n# 歌唱事業再攀高峰 大年初二唱進拉斯維加斯\n加好友\n\n追蹤\n\n追蹤\n\n訂閱\n\n### 延伸閱讀\n\n張惠妹唱進建中「驚人唱酬」傳出！千萬身價竟只收這個數字 2027大巨蛋跨年計畫也曝光\n\n即時\n\n張惠妹唱進建中「驚人唱酬」傳出！千萬身價竟只收這個數字　2027大巨蛋跨年計畫也曝光\n\n周杰倫天王地位無人撼動！年度50大熱門歌曲一人獨占20首 23年前神曲播放量破億\n\n即時\n\n周杰倫天王地位無人撼動！年度50大熱門歌曲一人獨占20首　23年前神曲播放量破億\n\n劉德華結婚18年罕見高調放閃！首度公開朱麗蒨「大婚紅袍照」 夫妻十指緊扣畫面曝光\n\n即時\n\n劉德華結婚18年罕見高調放閃！首度公開朱麗蒨「大婚紅袍照」　夫妻十指緊扣畫面曝光\n\n缺德屁孩！為流量惡搞街友家當「狂噴辣椒水」 姑姑幫拍攝3人全慘了\n\n社會\n\n缺德屁孩！為流量惡搞街友家當「狂噴辣椒水」　姑姑幫拍攝3人全慘了\n\n劉德華藏了14年的愛女罕露全臉！台下陪伴朱麗蒨 天王突吐心酸心聲\n\n娛樂\n\n劉德華藏了14年的愛女罕露全臉！台下陪伴朱麗蒨　天王突吐心酸心聲\n\n高雄角頭遭槍殺／名號源自同綽號大哥 「細漢達達」曾兩度逃過死劫今遭伏擊身亡\n\n社會 [...] \n\n高雄角頭遭槍殺／名號源自同綽號大哥　「細漢達達」曾兩度逃過死劫今遭伏擊身亡",
+      "published_at": "Mon, 21 Dec 2026 01:58:00 GMT",
+      "collected_at": "2026-12-23 06:26:54",
+      "sentiment": "正面",
+      "sentiment_score": 0.85,
+      "summary": "周杰倫經典神曲〈晴天〉在QQ音樂播放量突破億次，其天王地位與強大號召力再度受到肯定。",
+      "category": "新歌",
+      "analyzed": 1
+    },
     {
       "id": 3729,
       "title": "周杰倫 Jay-MS 歌迷組織 on Facebook: \"周杰倫《太陽之子》嘉年華II · 陽光三亞演唱會Day1！ Jay Chou 周杰倫 #周杰倫 #嘉年華II #陽光三亞 #太陽之子\"",
@@ -518,52 +546,31 @@
       "summary": "整理了周杰倫多場世界巡迴演唱會的資訊與門票代購狀態，包含新加坡、廣州及香港等場次。",
       "category": "演唱會",
       "analyzed": 1
-    },
-    {
-      "id": 3700,
-      "title": "😛 - YouTube",
-      "link": "https://www.youtube.com/playlist?list=PLCNApomDucwc",
-      "source": "Tavily (www.youtube.com)",
-      "snippet": "珊瑚海. 周杰倫 Jay Chou. 33M views · 7 years ago ; colors. Gareth.T · 6.4M views · 1 year ago ; glass. Gareth.T · 10M views · 6 months ago.",
-      "published_at": "2026-12-14T14:48:07.535Z",
-      "collected_at": "2026-12-14 14:48:16",
-      "sentiment": "中性",
-      "sentiment_score": 0.5,
-      "summary": "😛 - YouTube",
-      "category": "其他",
-      "analyzed": 1
-    },
-    {
-      "id": 3701,
-      "title": "Before you continue to YouTube",
-      "link": "https://m.youtube.com/playlist?list=PL18OfZAGVKuXX_0x39LF8bLhChNHqsau1",
-      "source": "Tavily (m.youtube.com)",
-      "snippet": "- EnglishUnited States\n- Deutsch\n- English\n- Español\n- Français\n- Italiano\n- All languages\n- Afrikaans\n- azərbaycan\n- bosanski\n- català\n- Čeština\n- Cymraeg\n- Dansk\n- Deutsch\n- eesti\n- EnglishUnited Kingdom\n- EspañolEspaña\n- EspañolLatinoamérica\n- euskara\n- Filipino\n- FrançaisCanada\n- FrançaisFrance\n- Gaeilge\n- galego\n- Hrvatski\n- Indonesia\n- isiZulu\n- íslenska\n- Italiano\n- Kiswahili\n- latviešu\n- lietuvių\n- magyar\n- Melayu\n- Nederlands\n- norsk\n- o‘zbek\n- polski\n- PortuguêsBrasil [...] \n- PortuguêsPortugal\n- română\n- shqip\n- Slovenčina\n- slovenščina\n- srpski (latinica)\n- Suomi\n- Svenska\n- Tiếng Việt\n- Türkçe\n- Ελληνικά\n- беларуская\n- български\n- кыргызча\n- қазақ тілі\n- македонски\n- монгол\n- Русский\n- српски\n- Українська\n- ქართული\n- հայերեն\n- עברית\n- اردو\n- العربية\n- فارسی\n- አማርኛ\n- नेपाली\n- मराठी\n- हिन्दी\n- অসমীয়া\n- বাংলা\n- ਪੰਜਾਬੀ\n- ગુજરાતી\n- ଓଡ଼ିଆ\n- தமிழ்\n- తెలుగు\n- ಕನ್ನಡ\n- മലയാളം\n- සිංහල\n- ไทย\n- ລາວ\n- မြန်မာ\n- ខ្មែរ\n- 한국어\n- 日本語\n- 简体中文\n- 繁體中文\n- 繁體中文香港 [...] \n\n# Before you continue to YouTube\ndata for advertising.\n\nWe use cookies and data, including IP addresses, to\n- Deliver and maintain Google services\n- Track outages and protect against spam, fraud, and abuse\n- Measure audience engagement and site statistics to understand how our services are used and enhance the quality of those services\nIf you choose to “Accept all,” we will also use cookies and data, including IP addresses, to",
-      "published_at": "2026-12-14T14:48:07.535Z",
-      "collected_at": "2026-12-14 14:48:16",
-      "sentiment": "中性",
-      "sentiment_score": 0.5,
-      "summary": "此內容為YouTube的Cookie與隱私權同意頁面，與周杰倫無實質關聯。",
-      "category": "其他",
-      "analyzed": 1
     }
   ],
   "latestReport": {
-    "id": 273,
-    "report_date": "2026-12-22",
-    "total_articles": 0,
-    "positive_count": 0,
+    "id": 274,
+    "report_date": "2026-12-23",
+    "total_articles": 2,
+    "positive_count": 2,
     "negative_count": 0,
     "neutral_count": 0,
-    "daily_summary": "天王周杰倫近期話題不斷，除舉辦「嘉年華II」世界巡迴演唱會吸引254萬人搶看、三亞與廣州場熱鬧開唱外，也推出新專輯《太陽之子》與全新MV引發熱議。不過人氣火熱也伴隨亂象，廣州場傳出粉絲強闖圍欄及內部票詐騙事件，官方IP旗艦店則確認將落戶北京，持續拓展商業版圖。",
-    "key_events": [
-      "嘉年華II演唱會火熱開唱",
-      "新專輯太陽之子與MV引關注",
-      "廣州場傳出強闖與票務詐騙"
-    ],
-    "created_at": "2026-12-22 06:58:54"
+    "daily_summary": "今日共搜集 50 篇周杰倫相關新聞。",
+    "key_events": "周杰倫 Jay Chou、李佳薇殺出重圍！與周杰倫、王力宏並列破億榜單 2026年唯一破億新歌就是她的 - 鏡報、周杰倫 Jay-MS 歌迷組織 on Facebook: \"周杰倫《太陽之子》嘉年華II · 陽光三亞演唱會Day1！ Jay Chou 周杰倫 #周杰倫 #嘉年華II #陽光三亞 #太陽之子\"",
+    "created_at": "2026-12-23 06:27:02"
   },
   "recentReports": [
+    {
+      "id": 274,
+      "report_date": "2026-12-23",
+      "total_articles": 2,
+      "positive_count": 2,
+      "negative_count": 0,
+      "neutral_count": 0,
+      "daily_summary": "今日共搜集 50 篇周杰倫相關新聞。",
+      "key_events": "周杰倫 Jay Chou、李佳薇殺出重圍！與周杰倫、王力宏並列破億榜單 2026年唯一破億新歌就是她的 - 鏡報、周杰倫 Jay-MS 歌迷組織 on Facebook: \"周杰倫《太陽之子》嘉年華II · 陽光三亞演唱會Day1！ Jay Chou 周杰倫 #周杰倫 #嘉年華II #陽光三亞 #太陽之子\"",
+      "created_at": "2026-12-23 06:27:02"
+    },
     {
       "id": 273,
       "report_date": "2026-12-22",
@@ -641,21 +648,6 @@
         "關切華裔廚師命案"
       ],
       "created_at": "2026-12-17 06:28:49"
-    },
-    {
-      "id": 267,
-      "report_date": "2026-12-16",
-      "total_articles": 3,
-      "positive_count": 2,
-      "negative_count": 0,
-      "neutral_count": 1,
-      "daily_summary": "周杰倫近期話題不斷，新專輯《太陽之子》與MV正式公開掀起熱議，高規格製作與預購周邊也引發粉絲討論。演唱會方面，廣州場因粉絲強闖引起警方介入，而2027年大馬與武漢「嘉年華II」巡演也已官宣。此外，針對紐約華裔廚師遭襲身亡事件，周杰倫罕見發聲痛心呼應舊作，展現對社會議題的關注。",
-      "key_events": [
-        "新專輯太陽之子發行",
-        "廣州演唱會粉絲強闖",
-        "痛心發聲關注社會命案"
-      ],
-      "created_at": "2026-12-16 11:57:04"
     }
   ]
 }
