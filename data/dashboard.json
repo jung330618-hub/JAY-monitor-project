@@ -1,26 +1,18 @@
 {
   "todayStats": {
-    "total": 1,
-    "positive": 1,
+    "total": 5,
+    "positive": 5,
     "negative": 0,
     "neutral": 0
   },
   "allTimeStats": {
-    "total": 3772,
-    "positive": 1501,
+    "total": 3777,
+    "positive": 1506,
     "negative": 153,
     "neutral": 2118,
     "avg_score": 0.64
   },
   "trend": [
-    {
-      "date": "2026-12-14",
-      "total": 2,
-      "positive": 0,
-      "negative": 0,
-      "neutral": 2,
-      "avg_score": 0.5
-    },
     {
       "date": "2026-12-15",
       "total": 3,
@@ -124,9 +116,87 @@
       "negative": 0,
       "neutral": 0,
       "avg_score": 0.9
+    },
+    {
+      "date": "2026-12-29",
+      "total": 5,
+      "positive": 5,
+      "negative": 0,
+      "neutral": 0,
+      "avg_score": 0.91
     }
   ],
   "recentArticles": [
+    {
+      "id": 3773,
+      "title": "標籤 : #周杰倫新專輯 的相關文章 - JUKSY 街星",
+      "link": "https://www.juksy.com/tag/%E5%91%A8%E6%9D%B0%E5%80%AB%E6%96%B0%E5%B0%88%E8%BC%AF",
+      "source": "Tavily (www.juksy.com)",
+      "snippet": "# Tag：#周杰倫新專輯\n周杰倫新專輯 標籤共有 15 篇文章。\n\n文章分類分布： （點擊分類可篩選）\n\n華語樂壇天王周杰倫睽違近 4 年，於 2026 年 3 月 25 日正式推出第 16 張專輯《太陽之子》，一舉掀起樂壇熱潮。這張專輯集結 13 首新歌，發片僅 2 天數位銷量便突破 218 萬張，展現周董依舊強大的號召力。專輯製作規格破億，首波主打〈太陽之子〉MV 融合畢卡索等世界名畫，展現濃厚藝術氣息；第二波主打〈淘金小鎮〉更曝光「先拍 MV 再寫歌」的狂野創作過程。除了音樂成就，周杰倫也在宣傳期間公開珍藏超過 10 年的求婚影片，記錄他在英國古堡為妻子昆凌的浪漫求婚，成為 2026 年最受矚目的話題。與黃金搭檔方文山的再度合作，更讓粉絲見證這位天王級藝人的創作能量持續升級。 [...] \n- 音樂 周杰倫新專輯《太陽之子》完整 MV 正式曝光！專輯發行時間、13 首新歌、巴黎教堂 MV、電影院首映全攻略 ！\n- 音樂 周杰倫新專輯即將釋出！MV 全程親自操刀崩潰噴：「林老師勒！」\n- 音樂 周杰倫宣布展開全新巡演！ 4 月杭州連唱三天，新專輯進度同步曝光 !\n- 音樂 周杰倫新專輯進度曝光！小女兒意外成創作最大阻礙！\n- 音樂 周杰倫新專輯有望唱進大巨蛋？杰威爾回應最新進度！\n- 音樂 周杰倫親曝新專輯 2025 發布時間！不想拖太久坦言：「一有空就錄音！」\n- 音樂 周杰倫新專輯《最偉大的作品》問世！復古西裝化身時空旅人，跟朗朗驚喜尬琴！",
+      "published_at": "2026-12-29T07:36:04.679Z",
+      "collected_at": "2026-12-29 07:36:12",
+      "sentiment": "正面",
+      "sentiment_score": 0.95,
+      "summary": "周杰倫推出第16張專輯《太陽之子》創下銷售佳績，並結合藝術MV與浪漫求婚話題，引爆華語樂壇熱潮。",
+      "category": "新歌",
+      "analyzed": 1
+    },
+    {
+      "id": 3774,
+      "title": "周杰倫:周杰倫（Jay Chou），1979年1月18日出生於台灣新北， -百科知識中文網",
+      "link": "https://www.jendow.com.tw/wiki/%E5%91%A8%E8%91%A3",
+      "source": "Tavily (www.jendow.com.tw)",
+      "snippet": "# 周杰倫\n周杰倫（Jay Chou），1979年1月18日出生於台灣新北，中國台灣流行樂男歌手、音樂人、演員、導演、編劇、監製、企業家等。2000年發行首張個人專輯《Jay》。2001年發行的專輯《范特西》。2002年舉行The One世界巡迴演唱會。2003年登上美國《時代周刊》。2004年獲世界音樂大獎中國區最暢銷藝人獎。2005年憑藉動作片《頭文字D》獲得台灣電影金馬獎、香港電影金像獎最佳新人獎。2006年起連續三年獲得世界音樂大獎中國區最暢銷藝人獎。2007年自編自導的文藝片《不能說的秘密》獲得台灣電影金馬獎年度台灣傑出電影獎。2009年入選美國CNN評出的25位亞洲最具影響力的人物。2010年入選美國《Fast Company》評出的全球百大創意人物。2011年主演好萊塢電影《青蜂俠》。2016年推出專輯《周杰倫的床邊故事》。他還涉足商業、設計等領域。2017年6月，周杰倫妻子昆凌二胎產子。2018年舉行“地表最強2世界巡迴演唱會”，並加盟由D·J·卡盧索執導的電影《極限特工4》。 [...] \n\n## 基本信息\n* 中文名：周杰倫\n* 英文名：Jay Chou\n* 其它外文名：杰倫\n* 別名：周董\n* 性別：男\n* 出生日期：1979年1月18日\n* 國籍：中國\n* 籍貫：台灣\n* 出生地：台灣新北\n* 民族：漢族\n* 畢業院校：淡江中學\n* 身高：175cm\n* 體重：60kg\n* 職業：歌手、音樂人、製作人、導演、商人\n* 主要成就：兩屆台灣金曲獎最佳國語男歌手   \n  獲得十五座金曲獎（獲獎最多）   \n  連續7年獲得IFPI香港唱片銷量大獎十大銷量國語唱片\n* 代表作品：龍捲風、簡單愛、雙截棍、七里香、頭文字D、不能說的秘密、青花瓷、稻香、逆戰、天台、告白氣球\n* 獲得榮譽：入選美國CNN亞洲25位最具影響力人物   \n  《Fast Company》全球百大創意人物   \n  大中華區8次年度唱片銷量冠軍\n* 音樂代表作品：簡單愛、七里香、夜曲、青花瓷、稻香、龍捲風、告白氣球\n* 音樂類型：流行\n* 影視代表作品：頭文字D、不能說的秘密、逆戰、青蜂俠、天台\n* 出道地區：台灣\n* 經紀公司：杰威爾音樂有限公司\n* 星座：魔羯座\n* 血型：O [...] \n## 演藝經歷\n2008年，繼藝人王力宏、張惠妹、金城武、F4後，成為美國新聞網第5位CNN Talk Asia採訪的對象；2008年周杰倫在春晚演唱《青花瓷》；同年《青花瓷》歌詞出現在山東、江蘇兩省的聯考試題中，引起熱議。1月10日，周杰倫自導自演的電影《不能說的秘密》在韓國上映，上映12天影片票房就達到了4萬名，按銀幕平均票房比較絲毫不輸給同期在韓國上映的其他影片。2月16日，在日本武道館連開兩場演唱會，成為繼鄧麗君、王菲之後第三位在武道館開唱的華人歌手，演唱會上演唱的中國風歌曲《千里之外》《霍元甲》受到日本Fans的歡迎；11月，憑藉《我很忙》專輯獲得每年在摩洛哥舉辦的“世界音樂大獎”所頒發的“中國區暢銷專輯”，連獲三屆（2006年、2007年、2008年），打破張學友二連冠的紀錄，加上2004年，周杰倫已先後獲得四次世界音樂大獎“中國區最暢銷藝人”獎。",
+      "published_at": "2026-12-29T07:36:06.307Z",
+      "collected_at": "2026-12-29 07:36:12",
+      "sentiment": "正面",
+      "sentiment_score": 0.9,
+      "summary": "本文為周杰倫的生平與演藝成就百科介紹，詳細列舉其在音樂、電影與國際上的重大榮譽與傑出表現。",
+      "category": "其他",
+      "analyzed": 1
+    },
+    {
+      "id": 3775,
+      "title": "https://hk.trip.com/events/%E4%B8%AD%E5%9C%8B%E9%A6%99%E6%B8%AF++%E5%91%A8%E6%9D%B0%E5%80%AB%E5%98%89%E5%B9%B4%E8%8F%AF%E4%B8%96%E7%95%8C%E5%B7%A1%E8%BF%B4%E6%BC%94%E5%94%B1%E6%9C%832025%E9%A6%99%E6%B8%AF%E7%AB%99-20250108/",
+      "link": "https://hk.trip.com/events/%E4%B8%AD%E5%9C%8B%E9%A6%99%E6%B8%AF++%E5%91%A8%E6%9D%B0%E5%80%AB%E5%98%89%E5%B9%B4%E8%8F%AF%E4%B8%96%E7%95%8C%E5%B7%A1%E8%BF%B4%E6%BC%94%E5%94%B1%E6%9C%832025%E9%A6%99%E6%B8%AF%E7%AB%99-20250108",
+      "source": "Tavily (hk.trip.com)",
+      "snippet": "關於周杰倫2025香港演唱會《嘉年華世界巡迴演唱會》\n\n周杰倫2025《嘉年華世界巡迴演唱會》香港站—全新視聽震撼來襲！即睇票價、座位表、歌單、具體日期\n\n屬於青春的旋律又將回響！2025年6月，周杰倫將再次携《嘉年華世界巡迴演唱會》登陸香港！此次演唱會將在香港啟德體圍園舉行，預計周杰倫Jay Chou成為首位在啟德體圍園開Show的男歌手！\n\n周杰倫演唱會2025活動詳情\n\n・日期 時間：2025年6月27-29日 19:00\n\n・地點：啟德體圍園主場館\n\n・地址：香港九龍啟德承啟道38號\n\n周杰倫演唱會 2025 票務詳情\n\n・票價：HK$1,880 / HK$1,680 / HK$1,380 / HK$980 / HK$680\n\n・官方 售票時間：2025年1月24日 5:00pm\n\n・Trip.com 官方門票售票鏈結：\n\n立即購買周杰倫香港演唱會\n\n・周杰倫演唱會2025香港站｜滙豐信用卡優先訂票\n\n・購票方式： priority.cityline.com 或 致電 3761 6515\n\n優先訂票場次：2025年6月27日至28日 [...] 周杰倫《嘉年華世界巡迴演唱會》是周杰倫第七次個人大型巡迴演唱會，在2019年10月17日於上海的梅賽德斯-奔馳文化中心正式啟動。這次演唱會是繼「魔天倫世界巡迴演唱會」和「地表最強世界巡迴演唱會」後，再次選擇此場地作為巡演的首站。第二階段演唱會在GIANTS Stadium震撼回歸，並且睽違16年後再次登上日本的舞台，成為首位於K Arena橫濱開唱的華人歌手。隨後，巡演重心轉向中國大陸，展開多場精彩演出。\n\n2024年6月，周杰倫在活動中透露已經申請於台北大巨蛋舉行演唱會，然而當時尚未有具體的演唱會消息。到了8月，傳聞他將於同年12月在台北大巨蛋舉辦嘉年華演唱會。此消息最終於2024年9月6日，獲得杰威爾音樂的正式確認。\n\n### 嘉年華世界巡迴演唱會巡演地點\n\n場次 日期 城市 場館 嘉賓\n第一階段：嘉年華（54場）\n1 2019年10月17日 上海 梅賽德斯-奔馳文化中心 紀凌塵\n2 2019年10月18日 陶喆\n3 2019年10月19日—\n4 2019年10月20日 林更新\n5 2019年10月26日 濟南 濟南奧林匹克體育中心體育場—\n6 2019年10月27日",
+      "published_at": "2026-12-29T07:36:09.630Z",
+      "collected_at": "2026-12-29 07:36:12",
+      "sentiment": "正面",
+      "sentiment_score": 0.9,
+      "summary": "周杰倫將於2025年6月在香港啟德體育園舉辦《嘉年華世界巡迴演唱會》香港站，成為首位在該場館開唱的男歌手，備受粉絲期待。",
+      "category": "演唱會",
+      "analyzed": 1
+    },
+    {
+      "id": 3776,
+      "title": "標籤 : #jay chou 新歌 的相關文章 - JUKSY 街星",
+      "link": "https://www.juksy.com/tag/jay%20chou%20%E6%96%B0%E6%AD%8C",
+      "source": "Tavily (www.juksy.com)",
+      "snippet": "周杰倫 新專輯 新歌MV JUKSY\\_MAG 2026-03-16 搜尋：#jay chou 新歌 相關文章 阿 Ken 客串周杰倫〈女兒殿下〉MV！扮 Elsa 超犧牲引網笑：「欠周董多大人情？」 周杰倫（Jay Chou）為小女兒 Jacinda 量身打造的新歌〈女兒殿下〉MV 於 6 月 15 日正式上線，以輕快 Funk 曲風描繪父女相處的日常點滴。MV 由好友阿 Ken（林暐恆）擔綱演出，一人分飾多角挑戰各種誇張造型，成功製造 ... 周杰倫 Jay Chou 女兒殿下 JUKSY\\_MAG 2026-06-17 周杰倫杭州演唱會狂砸5億台幣！14公尺機甲王者歸來、7首新歌首唱！ 出道 25 年的樂壇天王周杰倫，第9次世界巡迴演唱會「煙花杭州嘉年華II周杰倫2026世界巡迴演唱會」於杭州奧體中心體育場（大蓮花）正式起跑。首場即吸引5萬名歌迷湧入，製作成本粗估突破5億台幣，不僅是上一套巡演的翻倍投入，更刷新了周杰倫演唱 ... [...] 周杰倫 Jay Chou 嘉年華II JUKSY\\_HOT 2026-04-05 更新 周杰倫〈那天下雨了〉歌詞神呼應〈晴天〉，粉絲狂讚：「這是 23 年後的續集吧！」 亞洲天王周杰倫推出全新專輯《太陽之子》後話題不斷，其中收錄的新歌〈那天下雨了〉更被歌迷發現，歌詞疑似呼應經典名曲〈晴天〉，掀起一波「回憶殺」。不少樂迷直呼，這首歌不僅延續青春遺憾的主題，更像是對過去作品的一次深情致敬。 ... 周杰倫 那天下雨了 晴天 Iris 2026-03-25 周杰倫新專輯《太陽之子》完整 MV 正式曝光！專輯發行時間、13 首新歌、巴黎教堂 MV、電影院首映全攻略 ！ 睽違 3 年 8 個月，周杰倫終於宣布推出第 16 張個人專輯《太陽之子》！就在剛剛，最新 MV 上線，各大平台討論聲浪不斷。專輯預計 3 月 25 日全球數位發行，3 月 19 日下午 1:00 起開放預購，4 月 10 日實體專輯正式取 ... [...] 周杰倫 太陽之子 新專輯 熊 2026-03-24 更新 周杰倫新專輯即將釋出！MV 全程親自操刀崩潰噴：「林老師勒！」 華語樂壇倒數計時！天王周杰倫（Jay Chou）睽違近 4 年的全新專輯即將問世。3 月 15 日，他在 IG 透露自己白色情人節竟在瘋狂「剪片」，為了因應各大平台多種短版 MV 規格，忍不住自嘲「能者多勞」甚至噴出台式國罵「林老師勒！」 ... 周杰倫 新專輯 新歌MV JUKSY\\_MAG 2026-03-16 F4 與周杰倫、阿信夢幻聯動推出新曲〈恆星不忘 Forever Forever〉，復出確定排除朱孝天！ 華語樂壇炸出世紀級震撼彈！天王周杰倫（Jay Chou）攜手五月天阿信，以及 F4 成員言承旭、吳建豪、周渝民，共同打造全新單曲〈恆星不忘 Forever Forever〉，於 12 月 5 日下午 5 點全球同步數位上線。這首由周杰倫作曲 ...",
+      "published_at": "2026-12-29T07:36:11.090Z",
+      "collected_at": "2026-12-29 07:36:12",
+      "sentiment": "正面",
+      "sentiment_score": 0.9,
+      "summary": "周杰倫近期推出新專輯《太陽之子》與多首新歌MV，並展開全新世界巡迴演唱會，展現強大音樂創作力與話題熱度。",
+      "category": "新歌",
+      "analyzed": 1
+    },
+    {
+      "id": 3777,
+      "title": "新专辑终于来了！周杰伦发文：今晚0点准备_歌曲_新歌_音乐",
+      "link": "https://www.sohu.com/a/997744623_163726",
+      "source": "Tavily (www.sohu.com)",
+      "snippet": "快科技3月17日消息，周杰伦今日发文官宣“今晚0点准备”，为暌违四年的全新专辑开启倒计时预热。\n\n周杰伦此次的25周年新专辑早已定档3月24日全球上线，同日还将在台北小巨蛋旁的音乐殿堂举办全球发片记者会，这一日期更是对应其2001年首张专辑《Jay》的发行日期。\n\n作为出道25周年的献礼之作，这张新专辑也是他的第16张录音室专辑，全程无老歌、无Demo，收录13首全新原创歌曲，涵盖青春回忆、爱情浪漫、复古旋律三大核心主题，其中还专门创作了一首写给昆凌的“纪念日情歌”。\n\n专辑制作阵容堪称黄金班底，老搭档方文山重磅回归，操刀至少5首中国风歌曲，还大胆尝试敦煌古韵与赛博朋克的创新融合，林迈可、黄雨勋联手负责编曲。\n\n据悉，周杰伦上一张专辑《最伟大的作品》在2022年7月发行，上线前QQ音乐单平台预售量就达到300万量级，非常夸张。\n\n不过《最伟大的作品》也出现不少争议，最主要争议点就是在于新专辑中居然只有6首新歌，其他都是之前已经发布过，又被收录进了这次的专辑中，而这次的新专辑则收录的全是新歌。\n\n返回搜狐，查看更多",
+      "published_at": "Tue, 17 Mar 2026 20:22:00 GMT",
+      "collected_at": "2026-12-29 07:36:12",
+      "sentiment": "正面",
+      "sentiment_score": 0.9,
+      "summary": "周杰倫官宣睽違四年的全新專輯將於今晚0點開始倒計時預熱，3月24日全球上線，收錄13首全創新曲引發歌迷高度期待。",
+      "category": "新歌",
+      "analyzed": 1
+    },
     {
       "id": 3772,
       "title": "周杰倫 - 翻譯 — The Movie Database (TMDB)",
@@ -476,94 +546,39 @@
       "summary": "本文介紹周杰倫的生平背景、音樂歷程與輝煌成就，肯定其在華語流行樂壇的貢獻與影響力。",
       "category": "其他",
       "analyzed": 1
-    },
-    {
-      "id": 3746,
-      "title": "周杰倫 | 中国好声音 维基 | Fandom",
-      "link": "https://thevoice.fandom.com/zh/wiki/%E5%91%A8%E6%9D%B0%E4%BC%A6?variant=zh-hk",
-      "source": "Tavily (thevoice.fandom.com)",
-      "snippet": "# 周杰倫\n周杰倫（Jay Chou），1979年1月18日生於台灣新北，祖籍福建泉州，是知名台灣男歌手、填詞人、作曲家、導演、演員及電視節目主持人等。於2000年發行個人首張同名音樂專輯《Jay》出道，並在隨後的第12屆金曲獎上奪得「最佳流行音樂演唱專輯獎」。隔年2001年發行第二張音樂專輯《范特西》，其融合多元的主題與素材，創造出多變的風格，尤以融合中西元素的嘻哈、節奏布魯斯、饒舌和中國風而受歡迎。在2003年被美國時代雜誌(TIME)稱為亞洲流行新天王。。繼於2005年首次演出《頭文字D》進入電影界後，於2009年自導自演電視劇《熊貓人》跨足電視界。。2014年7月5日與相戀四年的藝人女友昆凌登記結婚，並於英國、台灣、澳大利亞舉辦三次婚禮。\n\n2015年參加中國好聲音第四季，成為導師之一。\n\n分類\n\n除非另有註明，否則社區內容均使用CC-BY-SA授權條款。",
-      "published_at": "2026-12-24T06:37:10.025Z",
-      "collected_at": "2026-12-24 06:37:15",
-      "sentiment": "正面",
-      "sentiment_score": 0.8,
-      "summary": "本文介紹周杰倫的生平背景、音樂與電影成就及其擔任中國好聲音導師的經歷。",
-      "category": "其他",
-      "analyzed": 1
-    },
-    {
-      "id": 3747,
-      "title": "Jay Chou Evolution: How He Became the King of Mandopop",
-      "link": "https://chinamusicsphere.com/the-evolution-of-jay-chou",
-      "source": "Tavily (chinamusicsphere.com)",
-      "snippet": "Jay Chou (born 1979, Taiwan) is the King of Mandopop — the most influential Chinese-language music artist of the 21st century. Starting with his debut album Jay in 2000, he fused R  first Mandarin artist to top it |\n| TBA | Upcoming Album (2025/2026) | Rumored new material; fans await next era |",
-      "published_at": "Tue, 15 Apr 2025 17:40:45 GMT",
-      "collected_at": "2026-12-24 06:37:15",
-      "sentiment": "正面",
-      "sentiment_score": 0.9,
-      "summary": "本文回顧了周杰倫作為華語流行音樂之王的演藝進化史與其巨大的音樂影響力。",
-      "category": "其他",
-      "analyzed": 1
-    },
-    {
-      "id": 3748,
-      "title": "周杰倫 (Jay Chou) Lyrics, Songs, and Albums | Genius",
-      "link": "https://www.genius.com/artists/Jay-chou",
-      "source": "Tavily (www.genius.com)",
-      "snippet": "Jay Chou (周杰倫), born in Taipei City, Taiwan on January 18, 1979, is a Taiwanese singer-songwriter and actor. He debuted as a singer on November 6, 2000, with his album “Jay”.\n\nMost of his songs featured Pop, R&B, and Hip-Hop style. He is well-known for composing all his own songs and songs for other singers. His popular songs include “告白氣球 (Love Confession)”, “安靜 (Silence)”, and “不該 (Shouldn’t Be)”.",
-      "published_at": "2026-12-24T06:37:11.524Z",
-      "collected_at": "2026-12-24 06:37:15",
-      "sentiment": "中性",
-      "sentiment_score": 0.5,
-      "summary": "周杰倫 (Jay Chou) Lyrics, Songs, and Albums | Genius",
-      "category": "其他",
-      "analyzed": 1
-    },
-    {
-      "id": 3749,
-      "title": "Jay Chou(周杰倫) | A-Sketch Official Site",
-      "link": "https://www.a-sketch.com/artist/jay-chou%E5%91%A8%E6%9D%B0%E5%80%AB",
-      "source": "Tavily (www.a-sketch.com)",
-      "snippet": "閉じる\n\n# Jay Chou(周杰倫)\n\n### Official SNS\n\nJay Chou(ジェイ・チョウ1979年1月18日)は台湾出身の著名シンガーソングライター、音楽プロデューサー、俳優、監督でもある。幼少よりピアノとチェロを習い始め、クラシック音楽を学ぶ。２０００年にアルバム「周 杰倫/Jay（００年）」でデビュー、中華圏音楽シーンに大きな旋風を巻き起こした。全タイトルでアジアでは３０００万枚を超える巨大ヒットセールスを記録する、人気No.1カリスマ・ミュージシャン。  \n ２００３年《TIME 雑誌アジアの表紙にも飾り、「アジアポップ音楽の新カリスマ」と呼ばれた。  \n   \n 日本においては、2005年８月にジェイのヒット曲と、「頭文字D THE MOVIE」の主題曲、挿入曲を収録した日本デビュー・アルバム「Initial J」（SICP887）をリリース。ジェイ・チョウ主演の「頭文字D THE MOVIE」は２００５年に日本公開され大成功を納める。 [...] コン・リー、チョウ・ユンファという2大俳優と共演をしたチャン・イーモウ監督の「満城尽帯黄金甲 （Curse of the Gold Flower）」が０６年U.S.A、アジアで公開。ミュージシャンのみでなく、俳優としてのジェイ・チョウとしても高い評価を受ける。０７年には初監督映画「不能説的秘密」を製作し、自ら主役も演じる。アジアで公開され大ヒット映画となった。  \n   \n 2006年の東京国際フォーラムでの日本初コンサートでは、日本のファン1万人を動員し、熱狂的なパフォーマンスで、アジアのカリスマ・ミュージシャンの実力を披露し大成功を納める。アジアツアーの一環として日本でも０８年に武道館コンサートを行なう。  \n   \n またハイセンスな歌詞と高い音楽性から、アンディ・ラウ、イーソン・チャン、ワン・リーホン、ビビアン・スー、Jolinなど台湾のトップアーティストに楽曲を提供し作曲家としても高く評価されている。",
-      "published_at": "2026-12-24T06:37:11.524Z",
-      "collected_at": "2026-12-24 06:37:15",
-      "sentiment": "正面",
-      "sentiment_score": 0.9,
-      "summary": "日本官方網站介紹周杰倫在音樂、電影與創作上的輝煌成就與亞洲巨大影響力。",
-      "category": "其他",
-      "analyzed": 1
-    },
-    {
-      "id": 3750,
-      "title": "Jay Chou Facts for Kids",
-      "link": "https://kids.kiddle.co/Jay_Chou",
-      "source": "Tavily (kids.kiddle.co)",
-      "snippet": "# Jay Chou facts for kids\nJay Chou Chieh-lun (traditional Chinese: 周杰倫; simplified Chinese: 周杰伦; pinyin: Zhōu Jiélún; born January 18, 1979) is a famous Taiwanese singer, songwriter, actor, and director. Many people call him the \"King of Mandopop\" because he is so important in the Chinese-speaking music world. He is known for blending traditional Chinese music with modern styles like R&B and hip-hop.\n\nChou started his music career in 2000 with his first album, Jay. [...] He became very popular with his second album, Fantasy, in 2001. He has created many hit songs and albums, selling over 30 million albums worldwide. He also acts in movies, including Hollywood films like The Green Hornet and Now You See Me 2. Jay Chou is one of the most awarded singers at the Golden Melody Awards, Taiwan's biggest music awards. His music videos are also incredibly popular online, with many having over 100 million views. [...] \n## Jay Chou's Music Career and Success\n### Starting His Journey: 2000–2002\nIn 2000, Jay Chou began singing his own songs. His boss, Jacky Wu, promised to release an album if Jay wrote 50 songs. Jay already had many songs that other artists had rejected, so he picked 10 for his first album. He released his debut album, Jay, under Alfa Music in November 2000. Jay did everything for the album, from arranging the music to producing it. The album mixed R&B and hip-hop, and its hit song \"Starry Mood\" became very popular.\n\nJay Chou in Starry Mood (1)",
-      "published_at": "2026-12-24T06:37:11.524Z",
-      "collected_at": "2026-12-24 06:37:15",
-      "sentiment": "正面",
-      "sentiment_score": 0.9,
-      "summary": "本文為兒童科普介紹周杰倫的生平、音樂成就及演藝事業，高度肯定其在華語樂壇的「華語流行音樂之王」地位。",
-      "category": "其他",
-      "analyzed": 1
     }
   ],
   "latestReport": {
-    "id": 279,
-    "report_date": "2026-12-28",
-    "total_articles": 1,
-    "positive_count": 1,
+    "id": 280,
+    "report_date": "2026-12-29",
+    "total_articles": 5,
+    "positive_count": 5,
     "negative_count": 0,
     "neutral_count": 0,
-    "daily_summary": "周杰倫近日話題不斷，不僅官宣將推出全新專輯《太陽之子》，該專輯名稱更源自歌神張學友的幽默認證與祝福。同時，周杰倫也正式宣佈展開全新巡迴演唱會，強大號召力吸引數百萬歌迷搶票，足見其天王地位無人撼動，新歌與巡演皆引爆華語樂壇熱潮。",
+    "daily_summary": "天王周杰倫震撼官宣推出全新專輯《太陽之子》，專輯名稱源自歌神張學友的幽默認證與暱稱。這也是他睽違3年8個月再度發片，新歌與專輯一推出便引爆全網熱議。此外，周杰倫也同步展開全新的「嘉年華II」世界巡迴演唱會，強勢席捲各地，掀起新一波華語樂壇狂潮。",
     "key_events": [
-      "官宣全新專輯太陽之子",
-      "張學友幽默命名獲認證",
-      "重磅巡演開跑引爆搶票"
+      "周杰倫官宣新專輯太陽之子",
+      "專輯名稱源自張學友暱稱",
+      "同步展開全新巡迴演唱會"
     ],
-    "created_at": "2026-12-28 07:17:21"
+    "created_at": "2026-12-29 07:36:24"
   },
   "recentReports": [
+    {
+      "id": 280,
+      "report_date": "2026-12-29",
+      "total_articles": 5,
+      "positive_count": 5,
+      "negative_count": 0,
+      "neutral_count": 0,
+      "daily_summary": "天王周杰倫震撼官宣推出全新專輯《太陽之子》，專輯名稱源自歌神張學友的幽默認證與暱稱。這也是他睽違3年8個月再度發片，新歌與專輯一推出便引爆全網熱議。此外，周杰倫也同步展開全新的「嘉年華II」世界巡迴演唱會，強勢席捲各地，掀起新一波華語樂壇狂潮。",
+      "key_events": [
+        "周杰倫官宣新專輯太陽之子",
+        "專輯名稱源自張學友暱稱",
+        "同步展開全新巡迴演唱會"
+      ],
+      "created_at": "2026-12-29 07:36:24"
+    },
     {
       "id": 279,
       "report_date": "2026-12-28",
@@ -641,21 +656,6 @@
       "daily_summary": "今日共搜集 50 篇周杰倫相關新聞。",
       "key_events": "周杰倫 Jay Chou、李佳薇殺出重圍！與周杰倫、王力宏並列破億榜單 2026年唯一破億新歌就是她的 - 鏡報、周杰倫 Jay-MS 歌迷組織 on Facebook: \"周杰倫《太陽之子》嘉年華II · 陽光三亞演唱會Day1！ Jay Chou 周杰倫 #周杰倫 #嘉年華II #陽光三亞 #太陽之子\"",
       "created_at": "2026-12-23 06:27:02"
-    },
-    {
-      "id": 273,
-      "report_date": "2026-12-22",
-      "total_articles": 0,
-      "positive_count": 0,
-      "negative_count": 0,
-      "neutral_count": 0,
-      "daily_summary": "天王周杰倫近期話題不斷，除舉辦「嘉年華II」世界巡迴演唱會吸引254萬人搶看、三亞與廣州場熱鬧開唱外，也推出新專輯《太陽之子》與全新MV引發熱議。不過人氣火熱也伴隨亂象，廣州場傳出粉絲強闖圍欄及內部票詐騙事件，官方IP旗艦店則確認將落戶北京，持續拓展商業版圖。",
-      "key_events": [
-        "嘉年華II演唱會火熱開唱",
-        "新專輯太陽之子與MV引關注",
-        "廣州場傳出強闖與票務詐騙"
-      ],
-      "created_at": "2026-12-22 06:58:54"
     }
   ]
 }
