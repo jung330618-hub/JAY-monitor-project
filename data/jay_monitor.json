@@ -56699,6 +56699,21 @@
         "新歌預告曝光引爆全網"
       ],
       "created_at": "2026-12-31 07:09:20"
+    },
+    {
+      "id": 283,
+      "report_date": "2027-01-01",
+      "total_articles": 0,
+      "positive_count": 0,
+      "negative_count": 0,
+      "neutral_count": 0,
+      "daily_summary": "周杰倫近日話題不斷，不僅釋出新歌前奏引發歌迷花式催歌與熱議，更重磅宣佈睽違3年8個月將推出全新專輯《太陽之子》。此專輯名稱源自歌神張學友對他的幽默認證與暱稱，發片消息一出立刻引爆網路，成為樂壇焦點。",
+      "key_events": [
+        "周杰倫新歌前奏引熱議",
+        "官宣新專輯名為太陽之子",
+        "新專輯源自張學友暱稱"
+      ],
+      "created_at": "2027-01-01 07:31:25"
     }
   ],
   "notification_logs": [
@@ -60733,11 +60748,25 @@
       "message": "每日報告",
       "status": "成功",
       "sent_at": "2026-12-31 07:09:23"
+    },
+    {
+      "id": 577,
+      "channel": "Line",
+      "message": "每日報告",
+      "status": "成功",
+      "sent_at": "2027-01-01 07:31:25"
+    },
+    {
+      "id": 578,
+      "channel": "Telegram",
+      "message": "每日報告",
+      "status": "成功",
+      "sent_at": "2027-01-01 07:31:26"
     }
   ],
   "_meta": {
     "nextArticleId": 3780,
-    "nextReportId": 283,
-    "nextLogId": 577
+    "nextReportId": 284,
+    "nextLogId": 579
   }
 }
